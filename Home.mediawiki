@@ -3,7 +3,7 @@
 '''Pravidla pro validaci SIP, verze 45'''__NOTOC__
 == '''Obsah''' ==
 
-[[#RefHeadingToc33973584926172|Přehled změn]]
+[[#https://github.com/NACR-CZ/Validator_SIP/wiki/Přehled-změn|Přehled změn]]
 
 '''1 [[#RefHeadingToc497911687973178|Kontrola, zda je došlý soubor typu xml]]
 
