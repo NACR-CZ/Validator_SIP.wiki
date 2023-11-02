@@ -1,13 +1,17 @@
 # Vítejte na wiki stránce Validátoru SIP NAČR!
+
+
 ## Pravidla pro validaci SIP dle NSESSS
 Aktuální verze: 46
 [Přehled kontrol včetně posledních změn](https://github.com/NACR-CZ/Validator_SIP/files/13241949/Validace_SIP_II_V44_6_2.pdf)
 
-[ Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
+Národní standard pro elektronické systémy spisové služby
+[Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
 
+## INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě
 [INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
 
-''Pravidla pro validaci SIP, verze 45'''__NOTOC__
+'''Pravidla pro validaci SIP, verze 45'''__NOTOC__
 == '''Obsah''' ==
 
 [[#RefHeadingToc33973584926172|Přehled změn]]
@@ -37,11 +41,3 @@ Aktuální verze: 46
 '''10 [[#RefHeadingToc143212978758429|Element <mets:mets> kontroly přítomnosti atributů a jejich hodnot]]
 
 :10.1 [[#RefHeadingToc143232978758429|Kontrola atributu xsi:schemaLocation]]
-
-:10.2 [[#RefHeadingToc143252978758429|Kontrola atributu xmlns:nsesss]]
-
-:10.3 [[#RefHeadingToc143272978758429|Kontrola atributu xmlns:mets]]
-
-:10.4 [[#RefHeadingToc143292978758429|Kontrola atributu xmlns:xsi]]
-
-:10.5 [[#RefHeadingToc186892978758429|Kontrola atributu xmlns:tns]]
