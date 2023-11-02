@@ -4,10 +4,12 @@
 '''Pravidla pro validaci SIP, verze 45'''__NOTOC__
 
 
-[Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
+Národní standard pro elektronické systémy spisové služby
+https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx
 
 
-[INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
+INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě
+https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list
 
 
 == '''Obsah''' ==
