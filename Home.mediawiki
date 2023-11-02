@@ -5,11 +5,11 @@
 
 
 '''Národní standard pro elektronické systémy spisové služby'''__NOTOC__
-https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx
+'''https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx'''__NOTOC__
 
 
 '''INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě'''__NOTOC__
-https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list
+'''https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list'''__NOTOC__
 
 
 == '''Obsah''' ==
