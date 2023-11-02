@@ -40,4 +40,4 @@ Národní standard pro elektronické systémy spisové služby
 
 '''10 [[#RefHeadingToc143212978758429|Element <mets:mets> kontroly přítomnosti atributů a jejich hodnot]]
 
-:10.1 [[#RefHeadingToc143232978758429|Kontrola atributu xsi:schemaLocation]]
+:10.1 [[#RefHeadingToc143232978758429|Kontrola atributu xsi:schemaLocation]]'''
