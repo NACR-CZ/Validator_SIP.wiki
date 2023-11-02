@@ -1,9 +1,5 @@
 Vítejte na wiki stránce Validátoru SIP NAČR!
 
-
-'''Pravidla pro validaci SIP, verze 45'''__NOTOC__
-
-
 '''Národní standard pro elektronické systémy spisové služby'''__NOTOC__
 '''https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx'''__NOTOC__
 
@@ -11,6 +7,8 @@ Vítejte na wiki stránce Validátoru SIP NAČR!
 '''INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě'''__NOTOC__
 '''https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list'''__NOTOC__
 
+
+'''Pravidla pro validaci SIP, verze 45'''__NOTOC__
 
 == '''Obsah''' ==
 
