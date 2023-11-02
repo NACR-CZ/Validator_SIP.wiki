@@ -1,4 +1,4 @@
-# Vítejte na wiki stránce Validátoru SIP NAČR!
+Vítejte na wiki stránce Validátoru SIP NAČR!
 
 
 '''Pravidla pro validaci SIP, verze 45'''__NOTOC__
