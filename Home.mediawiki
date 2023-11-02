@@ -320,5 +320,3 @@
 '''30 [[#RefHeadingToc197681687973178|Konec]]<div style="margin-left:0cm;margin-right:0cm;"></div>
 
 <div style="margin-left:0cm;margin-right:0cm;"></div>
-
-= {{anchor|RefHeadingToc33973584926172}} Přehled změn =
