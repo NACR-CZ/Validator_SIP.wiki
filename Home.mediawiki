@@ -15,7 +15,7 @@ Vítejte na wiki stránce Validátoru SIP NAČR!
 
 == '''Obsah''' ==
 
-[[!!! Přehled-změn|Přehled změn !!!]]
+[[Přehled-změn|!!!Přehled změn!!!]]
 
 '''1 [[#RefHeadingToc497911687973178|Kontrola, zda je došlý soubor typu xml]]
 
