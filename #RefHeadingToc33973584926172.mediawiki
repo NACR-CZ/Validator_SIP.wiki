@@ -1,0 +1,256 @@
+= {{anchor|RefHeadingToc33973584926172}} Přehled změn =
+
+
+{| style="border-spacing:0;margin:auto;width:25.7cm;"
+|-
+! align=center style="border-top:0.05pt solid #000000;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | verze
+! align=center style="border-top:0.05pt solid #000000;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | datum
+! align=center style="border-top:0.05pt solid #000000;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | změny provedl
+! align=center style="border:0.05pt solid #000000;padding:0.097cm;" | popis změn
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 15
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 8. 1. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Oprava testů elementu <mets:agent>. Povinně musí být uveden element typu CREATOR (role ORGANIZATION i INDIVIDUAL)
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 16
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Do testu 10.8doplněna podmínka pro posouzení validitu SIPu pro skartační řízení (kap. 28). 
+
+Kontrola structMap předřazena kontrole fileSec, protože povinnost fileSec se vztahuje jen na předání digitálních dokumentů do archivu. Po kontrole structMap už bude jasné, zda jsou přiloženy digitální komponenty. Nesoulad structMap a dmdSec se řeší v testu 18
+
+Test existence atributů DMDID a ADMID elementu <mets:div> rozdělen do dvou testů, protože uvedeny musí být oba.
+
+Doplněna kontrola atributů elementu <mets:fileSec>
+
+
+
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 17
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Upraven test 9.8. Vloženy nové testy 12.3 a 12.4. Odstraněna kontrola zda element <mets:xmlData> neobsahuje více dceřiných elementů. Vypuštěna kontrola, zda je vyplněn atribut ID u elementu <mets:digiprovMD>, protože ji řeší validace proti XSD. Obdobně vypuštěna 15.1 Kontrola, zda je v elementu <mets:structMap> uveden alespoň jeden element <mets:div>
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 18
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Opraveny překlepy,
+
+Odstraněny stavy kontrol, které nemohou nastat. Zpravidla se jednalo o kontrolu výskytu atributu, kterou však již byla ověřena validací proti xsd.
+
+Doplněn test 7Kontrola, zda není použit BOM (Byte Order Mark).
+
+Podmínka 13.5zpřísněna. Uveden musí být právě jeden element.
+
+Upraven stav v podmínce 13.7.
+
+Odstraněna kontrola 13.8 <span style="background-color:#ffffff;">Kontrola, zda </span><span style="background-color:#ffffff;">element <mets:agent> obsahuje neprázdný dceřinný </span><span style="background-color:#ffffff;">element <mets:name>, protože je obsažena ve validaci vůči XSD.</span>
+
+<span style="background-color:#ffffff;">Odstraněna podmínka </span><span style="background-color:#ffffff;">14.5</span><span style="background-color:#ffffff;">, neboť v dokumentu může být více elementů Dokument, Spis nebo Díl.</span>
+
+<span style="background-color:#ffffff;">Rozšířena kontrola ADMID elementu DIV (</span><span style="background-color:#ffffff;">17.2</span><span style="background-color:#ffffff;"> </span><span style="background-color:#ffffff;">Kontrola, zda je v elementu <mets:div> obsažen atribut ADMID a jeho hodnoty </span><span style="background-color:#ffffff;">).</span>
+
+<span style="background-color:#ffffff;">Upravena formulace kontroly duplicity identifikátorů - </span><span style="background-color:#ffffff;">23.1</span><span style="background-color:#ffffff;">Kontrola duplicity identifikátorů (včetně zdroje)</span>
+
+<span style="background-color:#ffffff;">Upravena podmínka </span><span style="background-color:#ffffff;">23.7</span><span style="background-color:#ffffff;">- </span><span style="background-color:#ffffff;">Seskupení obsahující analogový dokument musí mít element <nsesss:AnalogovyDokument> s hodnotou ano</span>
+
+<span style="background-color:#ffffff;">Přidána kontrola </span><span style="background-color:#ffffff;">23.8</span><span style="background-color:#ffffff;">- </span><span style="background-color:#ffffff;">Kontrola komponent u digitálního dokumentu</span>
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 19
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Upraveny testy množství analogových dokumentů. 23.4Kontrola vyplnění množství u analogových dokumentů
+
+Upravena formulace podmínky testu 23.8Kontrola komponent u digitálního dokumentu
+
+Vyřazen test 25.9pro duplicitu s testem 23.9Kontrola, zda je uveden obsah vyřízení při vyřízení jiným způsobem
+
+Test 12rozdělen na test dostupnosti schématu mets a na vlastní ověřené validity.
+
+Upraveno znění testu 25.16Kontrola vyplnění IČ
+
+Opraven test 10.3Kontrola atributu xmlns:mets
+
+Upraven test 20Porovnání zda část spisového plánu od entity spisový plán po entitu dokument uvedená v sekci <mets:structMap> se shoduje s částí spisového plánu uvedeného ve jmenném prostoru nsesss v sekci <mets:dmdSec>
+
+Upraven test 17.6Kontrola atributu FILEID v elementu <mets:fptr>
+
+Vyřazen test 21Kontrola, zda jednomu elementu <mets:file> odpovídá jeden element <mets:fptr>
+
+Upraven test 16.1.1, neboť kontola proběhne už v rámci validity podle XSD
+
+Upraveno znění testu 22Kontrola, zda přiložený soubor uvedený v sekci <mets:file> patří do stejné nsesss:Komponenta jako jeho obraz uveden ve strukturální mapě v tagu <mets:div>
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 20
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 7. 3. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Vypořádání dosud nepřijatých změn.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 21
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 13. 3. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas, Procházka
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Opraveny chybové kódy. Opraveny odkazy. Zpět doplněn test 17.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 22
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 14. 3. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Úpravy formátování textu. Doplnění testů 10.8, 16, 22, 23.8a 25.5s ohledem na kontrolu SIP pro skartační řízení
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 23
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 11. 4. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Na základě oprávněné připomínky upraven test 16tak, aby bylo možno předkládat SIP pouze s analogovými dokumenty bez sekce fileSec. Opraveny některé kódy stavu.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 24
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 25. 5. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Opravena chyba při kontrole duplicity hodnoty elementu <nsesss:Identifikator>, test 23.1. Nově se při kontrole duplicity nekontrolují elementy typu <nsesss:tOdkaz>. Odstraněna chyba, kdy nebyl akceptován mimetype „image/jpeg“.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 25
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 12. 6. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Opravena chyba v testu 25.5, při které byl i při posouzení pro skartační řízení kontrolován prvek SkartacniRizeni.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 26
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 15. 6. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Upraven test 25.12. Kontrola souladu datace spouštěcí události a vyřízení dokumentu proběhne jen tehdy, je-li dokument základní entitou.
+
+Upraven test 16.7. Pokud formát souboru neodpovídá deklarovanému mimetype, je nově součástí chybové hlášky doporučená hodnota mimetype.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 27
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 28. 6. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Upraven test 3- Zjištění verze NSeSSS. Nově je použití verze 2 označováno za chybu.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 28
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 10. 7. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Opraven název, formulace výsledků a vyhodnocení výsledků testu 24.2- kontrola roku skartační operace u dokumentu. Rok skartační operace se musí rovnat součtu roku spouštěcí události, skartační lhůty a jedné. Nesprávný výsledek je nově označován jako upozornění, nikoli jako chyba.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 29
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Opravy provozních chyb
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 30
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 13. 9. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | V testu 24.3- kontrola roku skartační operace u dílu a spisu. Chyba 372020 je nově označována jako upozornění.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 31
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 25. 9. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Doplněny testy pro kontrolu spisového znaku; kapitola 26
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 32
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 18. 10. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Změna v testu 26.1Absence jednoduchého spisového znaku je nyní označováno za chybu. Testy 23.4, 23.5, 23.9, 23.10, 25.11, 25.15, 25.20a 26se s ohledem na tzv. přechodné období neaplikují na díly, spisy a dokumenty uzavřené do 31. 7. 2012. 
+
+Dále byl upraven způsob kontroly (plně určeného) spisového znaku. Nově se při kontrole nepředpokládá uzavřená množina oddělovačů.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 33
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 22. 10. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Testy 25.20a 26se uplatní i v přechodném období.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 34
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 18. 2. 2019
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Úprava kontroly pevných křížových odkazů. Zrušen původní test 26.6. Zařazeny nové testy pevných křížových odkazů a spisového znaku: 26.7a 26.8.
+
+Rozšířen byl test 16, kontrola fileSec. Aktuálně se ověřuje komponenta i u analogového dokumentu (je-li předáván např. koncept v digitální podobě).
+
+Upraven výsledek kontroly 1.
+|-
+| style="border:0.05pt solid #000000;padding:0.097cm;" | 35
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 11. 6. 2019
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Doplnění kódu chyby do textů chybových hlášení a varování a drobné úpravy jejich znění.
+
+Oprava chybných hlášení u MIMETYPE application/vnd.rar a image/bmp.
+
+
+
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | 36
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 13. 3. 2020
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Upravena identifikace mimetype pomocí DROID. Ten u některých souborů uvádí několik možných mimetype. V původní verzi byl vyžadován jen první z nich. Upravená verze akceptuje jeden z uvedených. 
+
+Mezi akceptovaná mimetype byly přidány: application/vnd.etsi.asic-e+zip, application/vnd.etsi.asic-s+zip, application/vnd.ms-outlook, video/x-msvideo.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | 37
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 1. 6. 2020
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Opravena chyba při posouzení mimetype application/vnd.gov.sk.e-form+zip a [https://www.iana.org/assignments/media-types/application/vnd.etsi.asic-e+zip application/vnd.etsi.asic-e+zip]. Uvedené mimetype budou akceptovány.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | 38
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 4. 9. 2020
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Úprava kontroly mimetype a znění podmínky v kapitole 16.1.3. Nově jsou akceptovány mimetype application/x-shockwave-flash a application/dbase. Dále byly opraveny drobné technické chyby.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | 39
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 23. 10. 2020
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Žádná změna v pravidlech. Opraveny technické chyby validátoru.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | 40
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 3. 5. 2021
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas, Nimrichtrová, Stodůlka
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Rozšíření kontroly mimetype ([[#16.1.3.Kontrola atributu MIMETYPE elementu <mets:file>|outline|bod 16.1.3]]) nově jsou povoleny mimetype uvedené ve formátovém registru [https://www.nationalarchives.gov.uk/PRONOM/Default.aspx PRONOM]. 
+
+<span style="background-color:transparent;">V</span><span style="background-color:transparent;">y</span><span style="background-color:transparent;">řazena</span><span style="background-color:transparent;"> kapitola </span><span style="background-color:transparent;">4</span><span style="background-color:transparent;">Validace dle verze 2.</span>
+
+<span style="background-color:transparent;">Nově vložena kapitola </span><span style="background-color:transparent;">27</span><span style="background-color:transparent;">Kontrola komponent</span><span style="background-color:transparent;">popisující pravidla kontroly přiložených komponent z hlediska popisných metadat a identifikovaných datových formátů.</span>
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | 41
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas, Nimrichtrová, Stodůlka
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Oprava kontrol v bodě 27.4 u analogových dokumentů; přečíslován bod 27.4., vložen nový bod 27.4.1– pravidlo kontroly kontejneru ZFO/FO s označením druhu „kontejner“; upravena kontrola FO souborů (možný MIMETYPE) <nowiki>; </nowiki>odstraněno hlášení identifikace formátu podle extenze; 
+
+'''Formátová pravidla:''' oprava tiskové chyby u fmt/44JPEG File Interchange Format1.02jpe, jpeg, jpgimage/jpeg - ve sloupci Výstupní formát uvedeno „výstupní formát“
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | 42
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas, Nimrichtrová, Stodůlka
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | <span style="background-color:transparent;">Opravena chyba při kontrol</span><span style="background-color:transparent;">e</span><span style="background-color:transparent;"> dle bodu </span><span style="background-color:transparent;">27.4.1</span><span style="background-color:transparent;">. K</span><span style="background-color:transparent;">o</span><span style="background-color:transparent;">ntrola </span><span style="background-color:transparent;">již </span><span style="background-color:transparent;">neprobíhá u analogových dokumentů. </span>
+
+<span style="background-color:transparent;">Upraveny kontroly v</span><span style="background-color:transparent;"> bodu </span><span style="background-color:transparent;">27.4.1</span><span style="background-color:transparent;">.</span>
+
+<span style="background-color:transparent;">U</span><span style="background-color:transparent;">praveno použití aplikace DROID při identifikaci formátů.</span>
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | 43
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 11.8.2021
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas, Nimrichtrová, Stodůlka
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Aktualizována formátová pravidla. Změna se týká zejména zpracování formátů ZFO/FO.
+
+Upravena návaznost kontrol v bodu 27.4.1. a 27.4.2a jejich znění v návaznosti na úprafu formátových pravidel.
+
+<span style="background-color:transparent;">Stav </span><span style="background-color:transparent;color:#000000;">380220 v bodě </span><span style="background-color:transparent;color:#000000;">27.4.1</span><span style="background-color:transparent;color:#000000;">umožňuje v rámci dokumentu </span><span style="background-color:transparent;color:#000000;">v</span><span style="background-color:transparent;color:#000000;">ý</span><span style="background-color:transparent;color:#000000;">skyt </span><span style="background-color:transparent;color:#000000;">alespoň jedn</span><span style="background-color:transparent;color:#000000;">é</span><span style="background-color:transparent;color:#000000;"> další komponent</span><span style="background-color:transparent;color:#000000;">y</span><span style="background-color:transparent;color:#000000;"> odpovídající </span><span style="background-color:transparent;color:#000000;">Formátovým pravidlům</span><span style="background-color:transparent;color:#000000;">.</span>
+
+Kontrola 16.2.2rozšířena o kontrolu přítomnosti rezervovaných znaků v URI.
+
+Nově jsou akceptovány mimetype "application/x-tar", „application/vnd.ms-publisher“ a 
+
+application/x-mspublisher. 
+
+<div style="color:#000000;">Stav 371140 v testu 23.6byl změněn z upozornění na chybu. Digitální dokument musí obsahovat komponenty.</div>
+
+Opravena chyba při identifikaci mimetype pomocí DROID.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | 44
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 17. 1. 2022
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Oprava chyb při validaci XML a při oznamování výsledku validace.
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | 45
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Odstraněno podbarvení u starších změn. Upraveno pojmenování tagů (<fileSec> na <mets:fileSec>, <mets:Komponenta> na <nsesss:Komponenta>.
+
+Navrácen test 13.8Kontrola, zda element <mets:name> obsahuje hodnotu, nebo dosavadní kontrola umožňovala chybný stav: element <mets:name> má prázdnou hodnotu.
+|-
+|}
