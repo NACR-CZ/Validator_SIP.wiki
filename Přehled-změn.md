@@ -1,0 +1,1 @@
+= {{anchor|RefHeadingToc33973584926172}} Přehled změn =
