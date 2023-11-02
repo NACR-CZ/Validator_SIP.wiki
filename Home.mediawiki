@@ -1,0 +1,404 @@
+# Vítejte na wiki stránce Validátoru SIP NAČR!
+
+Pravidla pro validaci SIP dle NSESSS
+Aktuální verze: 46
+[Přehled kontrol včetně posledních změn](https://github.com/NACR-CZ/Validator_SIP/files/13241949/Validace_SIP_II_V44_6_2.pdf)
+
+Národní standard pro elektronické systémy spisové služby
+[Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
+
+INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě
+[INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
+
+'''Pravidla pro validaci SIP, verze 45'''__NOTOC__
+== '''Obsah''' ==
+
+[[#RefHeadingToc33973584926172|Přehled změn]]
+
+'''1 [[#RefHeadingToc497911687973178|Kontrola, zda je došlý soubor typu xml]]
+
+'''2 [[#RefHeadingToc119061604854354|Kontrola, zda je došlý soubor typu zip]]
+
+:2.1 [[#RefHeadingToc65012978758429|Kontrola, zda zip obsahuje xml]]
+
+'''3 [[#RefHeadingToc143112978758429|Zjištění verze NSeSSS dle XML]]
+
+'''4 [[#RefHeadingToc415124134516571|vyřazena]]
+
+'''5 [[#RefHeadingToc11563673925625|Kontrola, zda je při verzi 3 došlý soubor typu zip]]
+
+:5.1 [[#RefHeadingToc497931687973178|Rozbalení zip a kontrola jeho struktury]]
+
+'''6 [[#RefHeadingToc143152978758429|Načtení XML]]
+
+'''7 [[#RefHeadingToc68421439631637|Kontrola, zda není použit BOM (Byte Order Mark)]]
+
+'''8 [[#RefHeadingToc143172978758429|Kontrola, zda je deklarováno kódování (znaková sada) xml dokumentu v UTF-8]]
+
+'''9 [[#RefHeadingToc143192978758429|Kontrola, zda XML obsahuje právě jeden kořenový element <mets:mets>]]
+
+'''10 [[#RefHeadingToc143212978758429|Element <mets:mets> kontroly přítomnosti atributů a jejich hodnot]]
+
+:10.1 [[#RefHeadingToc143232978758429|Kontrola atributu xsi:schemaLocation]]
+
+:10.2 [[#RefHeadingToc143252978758429|Kontrola atributu xmlns:nsesss]]
+
+:10.3 [[#RefHeadingToc143272978758429|Kontrola atributu xmlns:mets]]
+
+:10.4 [[#RefHeadingToc143292978758429|Kontrola atributu xmlns:xsi]]
+
+:10.5 [[#RefHeadingToc186892978758429|Kontrola atributu xmlns:tns]]
+
+:10.6 [[#RefHeadingToc186912978758429|Kontrola atributu xmlns:tp]]
+
+:10.7 [[#RefHeadingToc186932978758429|Kontrola atributu xmlns:xlink]]
+
+:10.8 [[#RefHeadingToc186952978758429|Kontrola atributu LABEL]]
+
+:10.9 [[#RefHeadingToc186972978758429|Kontrola atributu OBJID]]
+
+'''11 [[#RefHeadingToc143312978758429|Kontrola zda potomci elementu<mets:mets>, kromě elementu <nssess:jineudaje> neobsahují atribut xmlns]]
+
+'''12 [[#RefHeadingToc143332978758429|Kontrola validity xml dokumentu proti schématům mets.xsd a nsesss.xsd]]
+
+:12.1 [[#RefHeadingToc537231795861371|Kontrola dostupnosti schématu mets.xsd]]
+
+:12.2 [[#RefHeadingToc537251795861371|Ověření validity]]
+
+'''13 [[#RefHeadingToc143352978758429|Kontroly podle pravidel uvedených v příloze č. 3, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající]]
+
+:13.1 [[#RefHeadingToc143372978758429|Kontrola zda element <mets:mets> obsahuje dceřiný element <mets:metsHdr>]]
+
+:13.2 [[#RefHeadingToc186992978758429|Kontrola atributů v <mets:metsHdr>]]
+
+::13.2.1 [[#RefHeadingToc196961687973178|Kontrola atributu LASTMODDATE, zda je v elementu <mets:metsHdr> uveden.]]
+
+::13.2.2 [[#RefHeadingToc196981687973178|Kontrola atributu CREATEDATE, zda je v elementu <mets:metsHdr> uveden.]]
+
+:13.3 [[#RefHeadingToc68423439631637|Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo „INDIVIDUAL“]]
+
+:13.4 [[#RefHeadingToc68425439631637|Kontrola atributu ROLE, že jeho hodnota je „CREATOR“]]
+
+:13.5 [[#RefHeadingToc197001687973178|Kontrola, zda element <mets:metsHdr> obsahuje právě jeden dceřiný element <mets:agent> s atributy TYPE=“ORGANIZATION“ a ROLE=“CREATOR“]]
+
+:13.6 [[#RefHeadingToc36395584926172|Kontrola, zda element <mets:metsHdr> obsahuje dceřiný element <mets:agent> s atributy TYPE=“INDIVIDUAL“ a ROLE=“CREATOR“]]
+
+:13.7 [[#RefHeadingToc197021687973178|Kontrola atributu ID, zda je v elementu <mets:agent> uveden a jeho hodnota není prázdný řetězec]]
+
+:13.8 [[#RefHeadingToc68427439631637|vyřazen]]
+
+'''14 [[#RefHeadingToc143392978758429|Kontroly logických chyb obsahu xml dokumentu]]
+
+:14.1 [[#RefHeadingToc33975584926172|Kontrola, zda element <mets:mets> obsahuje právě jeden dceřiný element <mets:dmdSec>]]
+
+:14.2 [[#RefHeadingToc33977584926172|Kontrola, zda element <mets:dmdSec> obsahuje právě jeden dceřiný element <mets:mdWrap>]]
+
+:14.3 [[#RefHeadingToc33979584926172|Element <mets:mdWrap> - kontrola přítomnosti atributů a jejich hodnot ]]
+
+::14.3.1 [[#RefHeadingToc33981584926172|Kontrola atributu MDTYPEVERSION, zda je v elementu <mets:mdWrap> uveden a jeho hodnota je "3.0"]]
+
+::14.3.2 [[#RefHeadingToc271662721303823|Kontrola atributu OTHERMDTYPE, zda je v elementu <mets:mdWrap> uveden a jeho hodnota je "NSESSS"]]
+
+::14.3.3 [[#RefHeadingToc271682721303823|Kontrola atributu MDTYPE, zda je jeho hodnota "OTHER"]]
+
+::14.3.4 [[#RefHeadingToc286432721303823|Kontrola atributu MIMETYPE, zda je v elementu <mets:mdWrap> uveden a jeho hodnota je "text/xml"]]
+
+:14.4 [[#RefHeadingToc286452721303823|Kontrola, zda element <mets:mdWrap> obsahuje právě jeden dceřiný element <mets:xmlData>]]
+
+:14.5 [[#RefHeadingToc68429439631637| vyřazen]]
+
+:14.6 [[#RefHeadingToc537271795861371|Kontrola, zda element <mets:xmlData> obsahuje pouze elementy <nsesss:Dokument> nebo <nsesss:Spis> nebo <nsesss:Dil>]]
+
+'''15 [[#RefHeadingToc212932706622409|Kontrola, zda element <mets:mets> obsahuje alespoň jeden dceřiný element <mets:amdSec>]]
+
+:15.1 [[#RefHeadingToc212952706622409|Kontrola, zda je atribut ID TAGu <mets:amdSec> vyplněn]]
+
+:15.2 [[#RefHeadingToc212972706622409|Kontrola, zda element <mets:amdSec> obsahuje právě jeden dceřiný element <mets:digiprovMD>]]
+
+:15.3 [[#RefHeadingToc213012706622409|Kontrola, zda element <mets:digiprovMD> obsahuje právě jeden dceřiný element <mets:mdWrap>]]
+
+::15.3.1 [[#RefHeadingToc213032706622409|Kontrola atributu MDTYPEVERSION, zda je v elementu <mets:mdWrap> uveden a jeho hodnota je "1.0"]]
+
+::15.3.2 [[#RefHeadingToc213052706622409|Kontrola atributu OTHERMDTYPE, zda je v elementu <mets:mdWrap> uveden a jeho hodnota je "TP"]]
+
+::15.3.3 [[#RefHeadingToc213072706622409|Kontrola atributu MDTYPE, zda je jeho hodnota "OTHER"]]
+
+::15.3.4 [[#RefHeadingToc213092706622409|Kontrola atributu MIMETYPE, zda je v elementu <mets:mdWrap> uveden a jeho hodnota je "text/xml"]]
+
+:15.4 [[#RefHeadingToc213112706622409|Kontrola, zda je obsažen transakční protokol]]
+
+'''16 [[#RefHeadingToc68431439631637|Kontrola, zda se v <mets:mets> vyskytuje element <mets:fileSec>]]
+
+:16.1 [[#RefHeadingToc170604091241178|Kontrola, zda element <mets:fileGrp> obsahuje alespoň jeden element <mets:file>]]
+
+::16.1.1 [[#RefHeadingToc170624091241178|Kontrola atributu ID elementu <mets:file>]]
+
+::16.1.2 [[#RefHeadingToc170644091241178|Kontrola atributu DMDID elementu <mets:file>]]
+
+::16.1.3 [[#RefHeadingToc170664091241178|Kontrola atributu MIMETYPE elementu <mets:file>]]
+
+::16.1.4 [[#RefHeadingToc68433439631637|Kontrola atributu CHECKSUMTYPE elementu <mets:file>]]
+
+::16.1.5 [[#RefHeadingToc170704091241178|Kontrola atributu CHECKSUM elementu <mets:file>]]
+
+::16.1.6 [[#RefHeadingToc170724091241178|Kontrola atributu SIZE elementu <mets:file>]]
+
+::16.1.7 [[#RefHeadingToc170744091241178|Kontrola atributu CREATED elementu <mets:file>]]
+
+:16.2 [[#RefHeadingToc170764091241178|Kontrola, zda element <mets:file> obsahuje právě jeden dceřinný element <mets:FLocat>]]
+
+::16.2.1 [[#RefHeadingToc170784091241178|Kontrola atributu xlink:type]]
+
+::16.2.2 [[#RefHeadingToc170804091241178|Kontrola atributu xlink:href]]
+
+::16.2.3 [[#RefHeadingToc170824091241178|Kontrola atributu LOCTYPE]]
+
+:16.3 [[#RefHeadingToc170844091241178|Kontrola, zda soubor uvedený v atributu xlink:href elementu FLocat existuje]]
+
+:16.4 [[#RefHeadingToc170864091241178|Kontrola, zda je na soubor v adresáři komponenty odkazováno v atributu xlink:href některého z elementů <mets:FLocat>]]
+
+:16.5 [[#RefHeadingToc170884091241178|Ověření kontrolních součtů souborů]]
+
+:16.6 [[#RefHeadingToc170904091241178|Ověření, zda je velikost souboru shodná s hodnotou v atributu SIZE]]
+
+:16.7 [[#RefHeadingToc170924091241178|Ověření, zda formát souboru odpovídá mimetype]]
+
+'''17 [[#RefHeadingToc33983584926172|Kontrola, zda element <mets:mets> obsahuje právě jeden dceřiný element <mets:structMap>]]
+
+:17.1 [[#RefHeadingToc213222706622409|Kontrola, zda je v elementu <mets:div> obsažen atribut DMDID]]
+
+:17.2 [[#RefHeadingToc213242706622409|Kontrola, zda je v elementu <mets:div> obsažen atribut ADMID a jeho hodnoty]]
+
+:17.3 [[#RefHeadingToc170484091241178|Kontrola, zda je v elementu <mets:div> obsažen atribut Type a obsahuje přípustnou hodnotu "spisový plán", "věcná skupina", "typový spis", "součást", "dil", "spis", "dokument", "komponenta"]]
+
+:17.4 [[#RefHeadingToc170504091241178|Kontrola, zda se ve structMap vyskytuje element <mets:fprt>]]
+
+:17.5 [[#RefHeadingToc170524091241178|Kontrola, zda mateřskou entitou elementu <mets:fprt> je element <mets:div> s atributem Type=“komponenta“]]
+
+:17.6 [[#RefHeadingToc170544091241178|Kontrola atributu FILEID v elementu <mets:fptr>]]
+
+'''18 [[#RefHeadingToc213132706622409|Kontrola, zda zanoření elementů v sekci <mets:structMap> odpovídá NS. Spisový plán má více věcných skupin. Věcné skupiny maj spisy nebo typové spisy nebo dokumenty. Typové spisy mají díly. Spisy a díly mají dokumenty. Dokumenty mají bin. komponenty]]
+
+'''19 [[#RefHeadingToc68435439631637|Kontrola, zda element <nsesss:Dokument>, jehož předkem je element <nsesss:Spis> nebo <nsesss:Dil> neobsahuje v sekci <nsesss:Trideni> element <nsesss:MaterskeEntity>]]
+
+'''20 [[#RefHeadingToc68437439631637|Porovnání zda část spisového plánu od entity spisový plán po entitu dokument uvedená v sekci <mets:structMap> se shoduje s částí spisového plánu uvedeného ve jmenném prostoru nsesss v sekci <mets:dmdSec>]]
+
+'''21 [[#RefHeadingToc68439439631637|Vyřazeno]]
+
+'''22 [[#RefHeadingToc537291795861371|Kontrola, zda přiložený soubor uvedený v sekci <mets:file> patří do stejné nsesss:Komponenta jako jeho obraz uveden ve strukturální mapě v tagu <mets:div>]]
+
+'''23 [[#RefHeadingToc197121687973178|Testy obsahu]]
+
+:23.1 [[#RefHeadingToc18291121532968|Kontrola duplicity identifikátorů (včetně zdroje)]]
+
+:23.2 [[#RefHeadingToc18311121532968|Kontrola vyplnění identifikátorů]]
+
+:23.3 [[#RefHeadingToc187012978758429|Kontrola vyplnění zdroje u <nsesss:Identifikator>]]
+
+:23.4 [[#RefHeadingToc187032978758429|Kontrola vyplnění množství u analogových dokumentů]]
+
+::23.4.1 [[#RefHeadingToc187052978758429|Kontrola vyplnění elementu <nsesss:VytvoreneMnozstvi> u vlastního dokumentu]]
+
+::23.4.2 [[#RefHeadingToc187072978758429|Kontrola vyplnění elementu <nsesss:OdeslaneMnozstvi>, <nsesss:DatumOdeslání a <nsesss:Prijemce>]]
+
+::23.4.3 [[#RefHeadingToc187092978758429|Kontrola vyplnění elementu <nsesss:DoruceneMnozstvi> u doručeného dokumentu]]
+
+::23.4.4 [[#RefHeadingToc187112978758429|Kontrola vyplnění elementu <nsesss:Mnozstvi>]]
+
+:23.5 [[#RefHeadingToc197141687973178|Kontrola ukládací jednotky u analogových dokumentů]]
+
+:23.6 [[#RefHeadingToc18351121532968|Dokument bez komponent musí být označen jako analogový]]
+
+:23.7 [[#RefHeadingToc18371121532968|Seskupení obsahující analogový dokument musí mít element <nsesss:AnalogovyDokument> s hodnotou ano]]
+
+:23.8 [[#RefHeadingToc68443439631637|Kontrola komponent u digitálního dokumentu]]
+
+:23.9 [[#RefHeadingToc197161687973178|Kontrola, zda je uveden obsah vyřízení při vyřízení jiným způsobem]]
+
+:23.10 [[#RefHeadingToc537311795861371|Kontrola, zda je uvedeno odůvodnění při vyřízení jiným způsobem]]
+
+'''24 [[#RefHeadingToc197201687973178|Kontroly související se skartační lhůtou]]
+
+:24.1 [[#RefHeadingToc537331795861371|Kontrola, zda je u základní entity uveden tag <nsesss:DataceVyrazeni>]]
+
+:24.2 [[#RefHeadingToc197221687973178|Kontrola, zda je správně uveden rok skartační operace Dokumentu]]
+
+:24.3 [[#RefHeadingToc197241687973178|Kontrola, zda je správně uveden rok skartační operace Dílu nebo Spisu]]
+
+:24.4 [[#RefHeadingToc197261687973178|Kontrola, zda nastal rok skartační operace základní entity]]
+
+'''25 [[#RefHeadingToc537351795861371|Kontroly související se skartačním řízením]]
+
+:25.1 [[#RefHeadingToc197281687973178|Kontrola, zda jsou vyřešeny konflikty skartačních režimů – skartační znaky]]
+
+:25.2 [[#RefHeadingToc197301687973178|Kontrola, zda mateřská entita obsahuje skartační režim]]
+
+:25.3 [[#RefHeadingToc197321687973178|Kontrola, zda dokument jako základní entita obsahuje element Vyřízení]]
+
+:25.4 [[#RefHeadingToc197341687973178|Kontrola souslednosti data otevření a uzavření entity]]
+
+:25.5 [[#RefHeadingToc197361687973178|Kontrola použití elementu SkartacniRizeni u základní entity]]
+
+:25.6 [[#RefHeadingToc197381687973178|Kontrola souladu datace elementu SkartacniRizeni vs. RokSkartacniOperace]]
+
+:25.7 [[#RefHeadingToc197401687973178|Kontrola roku skartačního řízení]]
+
+:25.8 [[#RefHeadingToc197421687973178|Kontrola časových údajů Určeného časového období]]
+
+::25.8.1 [[#RefHeadingToc638213243952077|Pokud je v elementu <nsesss:UrceneCasoveObdobi> uveden dětský element <nsesss:DatumDo>, potom je jeho hodnota větší než <nsesss:DatumOd>.]]
+
+::25.8.2 [[#RefHeadingToc638233243952077|Pokud je v elementu <nsesss:UrceneCasoveObdobi> uveden dětský element <nsesss:MesicDo>, potom je jeho hodnota větší než <nsesss:MesicOd>.]]
+
+::25.8.3 [[#RefHeadingToc638253243952077|Pokud je v elementu <nsesss:UrceneCasoveObdobi> uveden dětský element <nsesss:RokDo>, potom je jeho hodnota větší než <nsesss:RokOd>.]]
+
+:25.9 [[#RefHeadingToc197441687973178|vyřazen]]
+
+:25.10 [[#RefHeadingToc197461687973178|Kontrola, zda je Dokument jako základní entita zatříděn]]
+
+:25.11 [[#RefHeadingToc197481687973178|Kontrola vyplnění příjemce u odeslaného dokumentu]]
+
+::25.11.1 [[#RefHeadingToc638273243952077|Pokud existuje element <nsesss:Vyrizeni> a obsahuje dětský element <nsesss:DatumOdeslani>, pak současně obsahuje i element <nsesss:Prijemce>.]]
+
+::25.11.2 [[#RefHeadingToc638293243952077|Pokud existuje element <nsesss:Vyrizeni> a obsahuje dětský element <nsesss:Prijemce>, je uveden i element <nsesss:DatumOdeslani>.]]
+
+:25.12 [[#RefHeadingToc197501687973178|Kontrola souladu datace spouštěcí události a vyřízení dokumentu]]
+
+:25.13 [[#RefHeadingToc197521687973178|Kontrola souladu spouštěcí události a data vyřízení nebo datum uzavření spisu]]
+
+:25.14 [[#RefHeadingToc197541687973178|Kontrola souladu spouštěcí události a data uzavření dílu]]
+
+:25.15 [[#RefHeadingToc197561687973178|Kontrola ověření autentizačních prvků]]
+
+::25.15.1 [[#RefHeadingToc638313243952077|Kontrola přítomnosti strojového zápisu času opatření komponenty (počítačového souboru) elektronickým podpisem, elektronickou značkou nebo časovým razítkem.]]
+
+::25.15.2 [[#RefHeadingToc638333243952077|Kontrola přítomnosti strojový zápis času ověření elektronického podpisu, elektronické značky nebo časového razítka.]]
+
+::25.15.3 [[#RefHeadingToc638353243952077|Kontrola přítomnosti strojového zápisu času, k němuž je vztaženo posuzování platnosti elektronického podpisu, elektronické značky nebo časového razítka.]]
+
+::25.15.4 [[#RefHeadingToc638373243952077|Kontrola souladu rozsahu platnosti certifikátu elektronického podpisu, elektronické značky nebo časového razítka.]]
+
+:25.16 [[#RefHeadingToc197581687973178|Kontrola vyplnění IČ]]
+
+:25.17 [[#RefHeadingToc197601687973178|Kontrola vyplnění hodnot názvu]]
+
+:25.18 [[#RefHeadingToc197621687973178|Upozornění na použití prvku neevidence]]
+
+:25.19 [[#RefHeadingToc197641687973178|Kontrola, zda jsou vyřešeny konflikty skartačních režimů – skartační lhůty]]
+
+:25.20 [[#RefHeadingToc197661687973178|Kontrola spisových znaků v seskupení]]
+
+'''26 [[#RefHeadingToc1991511622069679|Kontrola spisového znaku]]
+
+:26.1 [[#RefHeadingToc1991531622069679|Kontrola vyplnění jednoduchého spisového znaku u věcných skupin]]
+
+:26.2 [[#RefHeadingToc1991551622069679|Kontrola plně určeného spisového znaku u věcné skupiny]]
+
+::26.2.1 [[#RefHeadingToc269364049285487|Kontrola spisového znaku u nejvýše postavené věcné skupiny]]
+
+::26.2.2 [[#RefHeadingToc269384049285487|Kontrola spisového znaku dceřinné věcné skupiny]]
+
+:26.3 [[#RefHeadingToc1991571622069679|Kontrola struktury spisového znaku u součásti]]
+
+:26.4 [[#RefHeadingToc1991591622069679|Kontrola spisového znaku u typového spisu]]
+
+:26.5 [[#RefHeadingToc1991611622069679|Kontrola spisového znaku u základní entity]]
+
+:26.6 [[#RefHeadingToc1991631622069679|Kontrola souladu věcných skupin u entit propojených pevným křížovým odkazem - zrušen]]
+
+:26.7 [[#RefHeadingToc264232995305414|Kontrola existence křížového odkazu]]
+
+:26.8 [[#RefHeadingToc264252995305414|Kontrola spisového znaku entit spojených křížovým odkazem]]
+
+'''27 [[#RefHeadingToc316712037256604|Kontrola komponent]]
+
+:27.1 [[#RefHeadingToc316732037256604|Pořadí komponent]]
+
+:27.2 [[#RefHeadingToc316752037256604|Pořadí a verze komponenty]]
+
+:27.3 [[#RefHeadingToc316772037256604|Pořadí a druh komponenty]]
+
+:27.4 [[#RefHeadingToc316792037256604|Forma uchování a identifikace Výstupních datových formátů]]
+
+::27.4.1 [[#RefHeadingToc15437141662595|Kontejner ZFO v SIPU]]
+
+::27.4.2 [[#RefHeadingToc14090141662595|Kontrola formy uchování]]
+
+'''28 [[#RefHeadingToc316552721303823|Validace pro potřeby skartačního řízení]]
+
+'''29 [[#RefHeadingToc638393243952077|SIP je validní]]
+
+'''30 [[#RefHeadingToc197681687973178|Konec]]<div style="margin-left:0cm;margin-right:0cm;"></div>
+
+<div style="margin-left:0cm;margin-right:0cm;"></div>
+
+= {{anchor|RefHeadingToc33973584926172}} Přehled změn =
+
+
+{| style="border-spacing:0;margin:auto;width:25.7cm;"
+|-
+! align=center style="border-top:0.05pt solid #000000;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | verze
+! align=center style="border-top:0.05pt solid #000000;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | datum
+! align=center style="border-top:0.05pt solid #000000;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | změny provedl
+! align=center style="border:0.05pt solid #000000;padding:0.097cm;" | popis změn
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 15
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 8. 1. 2018
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | Bernas
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Oprava testů elementu <mets:agent>. Povinně musí být uveden element typu CREATOR (role ORGANIZATION i INDIVIDUAL)
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 16
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Do testu 10.8doplněna podmínka pro posouzení validitu SIPu pro skartační řízení (kap. 28). 
+
+Kontrola structMap předřazena kontrole fileSec, protože povinnost fileSec se vztahuje jen na předání digitálních dokumentů do archivu. Po kontrole structMap už bude jasné, zda jsou přiloženy digitální komponenty. Nesoulad structMap a dmdSec se řeší v testu 18
+
+Test existence atributů DMDID a ADMID elementu <mets:div> rozdělen do dvou testů, protože uvedeny musí být oba.
+
+Doplněna kontrola atributů elementu <mets:fileSec>
+
+
+
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 17
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Upraven test 9.8. Vloženy nové testy 12.3 a 12.4. Odstraněna kontrola zda element <mets:xmlData> neobsahuje více dceřiných elementů. Vypuštěna kontrola, zda je vyplněn atribut ID u elementu <mets:digiprovMD>, protože ji řeší validace proti XSD. Obdobně vypuštěna 15.1 Kontrola, zda je v elementu <mets:structMap> uveden alespoň jeden element <mets:div>
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 18
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Opraveny překlepy,
+
+Odstraněny stavy kontrol, které nemohou nastat. Zpravidla se jednalo o kontrolu výskytu atributu, kterou však již byla ověřena validací proti xsd.
+
+Doplněn test 7Kontrola, zda není použit BOM (Byte Order Mark).
+
+Podmínka 13.5zpřísněna. Uveden musí být právě jeden element.
+
+Upraven stav v podmínce 13.7.
+
+Odstraněna kontrola 13.8 <span style="background-color:#ffffff;">Kontrola, zda </span><span style="background-color:#ffffff;">element <mets:agent> obsahuje neprázdný dceřinný </span><span style="background-color:#ffffff;">element <mets:name>, protože je obsažena ve validaci vůči XSD.</span>
+
+<span style="background-color:#ffffff;">Odstraněna podmínka </span><span style="background-color:#ffffff;">14.5</span><span style="background-color:#ffffff;">, neboť v dokumentu může být více elementů Dokument, Spis nebo Díl.</span>
+
+<span style="background-color:#ffffff;">Rozšířena kontrola ADMID elementu DIV (</span><span style="background-color:#ffffff;">17.2</span><span style="background-color:#ffffff;"> </span><span style="background-color:#ffffff;">Kontrola, zda je v elementu <mets:div> obsažen atribut ADMID a jeho hodnoty </span><span style="background-color:#ffffff;">).</span>
+
+<span style="background-color:#ffffff;">Upravena formulace kontroly duplicity identifikátorů - </span><span style="background-color:#ffffff;">23.1</span><span style="background-color:#ffffff;">Kontrola duplicity identifikátorů (včetně zdroje)</span>
+
+<span style="background-color:#ffffff;">Upravena podmínka </span><span style="background-color:#ffffff;">23.7</span><span style="background-color:#ffffff;">- </span><span style="background-color:#ffffff;">Seskupení obsahující analogový dokument musí mít element <nsesss:AnalogovyDokument> s hodnotou ano</span>
+
+<span style="background-color:#ffffff;">Přidána kontrola </span><span style="background-color:#ffffff;">23.8</span><span style="background-color:#ffffff;">- </span><span style="background-color:#ffffff;">Kontrola komponent u digitálního dokumentu</span>
+|-
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 19
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | 
+| style="border-top:none;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:0.05pt solid #000000;padding:0.097cm;" | Upraveny testy množství analogových dokumentů. 23.4Kontrola vyplnění množství u analogových dokumentů
+
+Upravena formulace podmínky testu 23.8Kontrola komponent u digitálního dokumentu
+
+Vyřazen test 25.9pro duplicitu s testem 23.9Kontrola, zda je uveden obsah vyřízení při vyřízení jiným způsobem
+
+Test 12rozdělen na test dostupnosti schématu mets a na vlastní ověřené validity.
+
+Upraveno znění testu 25.16Kontrola vyplnění IČ
