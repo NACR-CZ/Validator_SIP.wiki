@@ -8,7 +8,11 @@
 
 [Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
 
+[Github schéma NSESSS](https://github.com/nsessl/schema)
+
 [Nástroje digi archivu NA](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/nastroje-narodniho-digitalniho-archivu)
 
 [Předarchivní péče](https://www.nacr.cz/verejnost/2-predarchivni-pece)
+
+[INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
 
