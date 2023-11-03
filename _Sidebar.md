@@ -6,8 +6,9 @@
 
 [Archivní portál - školící instance](https://portaltest.nacr.cz/cro)
 
+[Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
+
 [Nástroje digi archivu NA](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/nastroje-narodniho-digitalniho-archivu)
 
 [Předarchivní péče](https://www.nacr.cz/verejnost/2-predarchivni-pece)
 
-[Archivace prostorových dat](https://portal.nacr.cz/cro/transformace-digitalnich-prostorovych-dat-pro-ucely-trvaleho-ulozeni-v-digitalnim-archivu/)
