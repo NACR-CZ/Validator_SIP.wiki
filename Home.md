@@ -452,7 +452,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#12---kontrola-zda-xml-obsahuje-právě-jeden-kořenový-element>12</a></td>
+<td><a href="#12---kontrola-zda-xml-obsahuje-právě-jeden-kořenový-element">12</a></td>
 </tr>
 <tr class="odd">
 <td>Deklarováno je jiné kódování než UTF-8</td>
