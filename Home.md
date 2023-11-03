@@ -10,7 +10,7 @@ Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/
 
 [INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
 
-## <span id="anchor"></span>Přehled změn
+## <span id="anchor"></span>Změny ve validátori
 
 <table>
 <tbody>
@@ -42,7 +42,7 @@ včetně</td>
 </tbody>
 </table>
 
-# <span id="anchor"></span>Přehled prováděných kontrol
+# <span id="anchor"></span>Kontroly prováděné validátorem SIP
 
 ## <span id="anchor-1"></span><span id="anchor-2"></span>1   Kontrola, zda je posuzovaný SIP adresář nebo ZIP
 
@@ -84,7 +84,7 @@ Požadavek NSESSS 9.2.11.
 </tbody>
 </table>
 
-# <span id="anchor-3"></span><span id="anchor-5"></span>2   Kontrola, zda lze ZIP rozbalit
+## <span id="anchor-3"></span><span id="anchor-5"></span>2   Kontrola, zda lze ZIP rozbalit
 
 <td>Kontroluje se, zda je došlý soubor typu zip. Zároveň se kontroluje, zda přípona souboru odpovídá formátu.</td>
 
@@ -114,7 +114,7 @@ Požadavek NSESSS 9.2.11.
 </tbody>
 </table>
 
-# <span id="anchor-6"></span><span id="anchor-7"></span>3   Kontrola, zda ZIP obsahuje právě jeden adresář
+## <span id="anchor-6"></span><span id="anchor-7"></span>3   Kontrola, zda ZIP obsahuje právě jeden adresář
 
 <td>Požadavek NSESSS 9.2.11.</td>
 
@@ -154,7 +154,7 @@ souboru až na extenzi. Není tomu tak.</td>
 </tbody>
 </table>
 
-# <span id="anchor-8"></span>4   Kontrola, zda SIP obsahuje soubor mets.xml
+## <span id="anchor-8"></span>4   Kontrola, zda SIP obsahuje soubor mets.xml
 
 <td>Požadavek NSESSS 9.2.6.</td>
 
@@ -184,7 +184,7 @@ souboru až na extenzi. Není tomu tak.</td>
 </tbody>
 </table>
 
-# <span id="anchor-9"></span>5   Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než mets.xml
+## <span id="anchor-9"></span>5   Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než mets.xml
 
 <td>Požadavek NSESSS 9.2.10.</td>
 
