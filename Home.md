@@ -101,14 +101,14 @@ Požadavek NSESSS 9.2.11.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-6">[7](https://github.com/NACR-CZ/Validator_SIP/wiki#7---kontrola-zda-nen%C3%AD-pou%C5%BEit-bom-byte-order-mark)</a></td>
+<td><a href="#7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
 </tr>
 <tr class="odd">
 <td>ZIP se nepodařilo rozbalit</td>
 <td>chyba</td>
 <td>400120</td>
 <td>Soubor ZIP se nepodařilo rozbalit.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -139,7 +139,7 @@ je shodné s názvem ZIP souboru</td>
 <td>chyba</td>
 <td>400130</td>
 <td>Obsah zip souboru není v jediném adresáři.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Zip po rozbalení obsahuje v kořeni právě jeden adresář, jehož jméno
@@ -148,7 +148,7 @@ není shodné s názvem ZIP souboru</td>
 <td>400140</td>
 <td>Jméno root adresáře v zip souboru musí být shodné se jménem zip
 souboru až na extenzi. Není tomu tak.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
