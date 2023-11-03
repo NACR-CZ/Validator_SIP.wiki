@@ -171,7 +171,7 @@ souboru až na extenzi. Není tomu tak.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>5</td>
+<td><a href="#5---kontrola-zda-sip-obsahuje-mimo-podadresář-komponenty-jiný-soubor-než-metsxml">5</a></td>
 </tr>
 <tr class="odd">
 <td>SIP neobsahuje mets.xml</td>
