@@ -1,4 +1,4 @@
-Vítejte na wiki stránce Validátoru SIP Národního archivu!
+# Vítejte na wiki stránce Validátoru SIP Národního archivu!
 
 Aktuální verze 44.7.
 
@@ -10,7 +10,7 @@ Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/
 
 [INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
 
-# <span id="anchor"></span>Přehled změn
+## <span id="anchor"></span>Přehled změn
 
 <table>
 <tbody>
@@ -42,7 +42,9 @@ včetně</td>
 </tbody>
 </table>
 
-# <span id="anchor-1"></span><span id="anchor-2"></span>1   Kontrola, zda je posuzovaný SIP adresář nebo ZIP
+# <span id="anchor"></span>Přehled prováděných kontrol
+
+## <span id="anchor-1"></span><span id="anchor-2"></span>1   Kontrola, zda je posuzovaný SIP adresář nebo ZIP
 
 <td>Kontroluje se, zda má posuzovaný SIP podobu adresáře nebo je zabalen
 metodou ZIP.</td>
