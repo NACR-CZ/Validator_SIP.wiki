@@ -10,7 +10,6 @@ Aktuální informace dostupné z [NArP](https://portal.nacr.cz/cro/kategorie/inf
 
 ## Užitečné odkazy
 
-[Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
 
 [Github schéma NSESSS](https://github.com/nsessl/schema)
 
