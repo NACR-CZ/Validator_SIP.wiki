@@ -10,7 +10,7 @@ Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/
 
 [INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
 
-## <span id="anchor"></span>Změny ve validátori
+## <span id="anchor"></span>Změny ve validátoru NA
 
 <table>
 <tbody>
