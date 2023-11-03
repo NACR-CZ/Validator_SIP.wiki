@@ -8,12 +8,6 @@ Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/
 
 Aktuální informace dostupné z [NArP](https://portal.nacr.cz/cro/kategorie/informace-a-oznameni/)
 
-## Užitečné odkazy
-
-
-[Github schéma NSESSS](https://github.com/nsessl/schema)
-
-[INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
 
 ## <span id="anchor"></span>Změny ve validátoru NA
 
