@@ -211,6 +211,8 @@ komponenty.</td>
 </tbody>
 </table>
 
+# <span id="anchor"></span>Kontroly souboru mets.xml uvnitř SIP
+
 ## <span id="anchor-11"></span><span id="anchor-12"></span>7   Kontrola, zda není použit BOM (Byte Order Mark)
 
 <td>Požadavek NSESSS 9.2.9.</td>
