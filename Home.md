@@ -202,6 +202,7 @@ mets.xml</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
+<td><a href="#6---kontrola-zda-sip-obsahuje-pouze-jeden-podadresář-a-zda-se-jmenuje-komponenty">6</a></td>
 <td>6</td>
 </tr>
 <tr class="odd">
@@ -211,7 +212,7 @@ mets.xml</td>
 <td>400160</td>
 <td>Na adresářové úrovni souboru mets.xml je jiný soubor nežli
 mets.xml.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -234,14 +235,14 @@ mets.xml.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>7</td>
+<td><a href="#7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
 </tr>
 <tr class="odd">
 <td>SIP obsahuje právě jeden podadresář komponenty</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>7</td>
+<td><a href="#7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
 </tr>
 <tr class="even">
 <td>SIP obsahuje jiný podadresář než komponenty</td>
@@ -249,7 +250,7 @@ mets.xml.</td>
 <td>400170</td>
 <td>Na adresářové úrovni souboru mets.xml je jiný adresář nežli
 komponenty.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
