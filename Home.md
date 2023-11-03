@@ -5,7 +5,7 @@ Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/
 
 [Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
 
-[Schéma NSESSS](https://github.com/nsessl/schema)
+[GitHub schéma NSESSS](https://github.com/nsessl/schema)
 
 [INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
 
