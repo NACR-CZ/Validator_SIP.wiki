@@ -5,14 +5,7 @@ Vítejte na wiki stránce Validátoru SIP NA!
 
 [Schéma NSESSS](https://github.com/nsessl/schema)
 
-'''https://github.com/nsessl'''__NOTOC__
-
-
-'''INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě'''__NOTOC__
-'''https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list'''__NOTOC__
-
-
-'''Pravidla pro validaci SIP, verze 45'''__NOTOC__
+[INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
 
 # <span id="anchor"></span>Přehled změn
 
