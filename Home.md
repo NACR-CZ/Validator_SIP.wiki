@@ -178,7 +178,7 @@ souboru až na extenzi. Není tomu tak.</td>
 <td>chyba</td>
 <td>400150</td>
 <td>Soubor mets.xml na očekávaném místě nebyl nalezen.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -203,7 +203,6 @@ mets.xml</td>
 <td></td>
 <td></td>
 <td><a href="#6---kontrola-zda-sip-obsahuje-pouze-jeden-podadresář-a-zda-se-jmenuje-komponenty">6</a></td>
-<td>6</td>
 </tr>
 <tr class="odd">
 <td>SIP obsahuje mimo podadresář komponenty jiný soubor než
