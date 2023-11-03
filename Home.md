@@ -2,7 +2,7 @@ Vítejte na wiki stránce Validátoru SIP Národního archivu!
 
 Aktuální verze 44.7.
 
-Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/NACR-CZ/Validator_SIP/issues). K nahlášení akutních problémů validátoru nebo Národního archivního portálu slouží helpdesk [helpnda(at)nacr.cz](helpnda@nacr.cz)
+Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/NACR-CZ/Validator_SIP/issues). K nahlášení akutních problémů validátoru nebo Národního archivního portálu slouží helpdesk [helpnda(at)nacr.cz](mailto:helpnda@nacr.cz)
 
 [Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
 
