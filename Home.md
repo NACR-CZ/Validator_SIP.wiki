@@ -5243,11 +5243,11 @@ individuální posouzení archivářem.</td>
 </tbody>
 </table>
 
-# <span id="anchor-275"></span><span id="anchor-276"></span>Validace pro potřeby skartačního řízení
+# <span id="anchor-275"></span><span id="anchor-276"></span>28   Validace pro potřeby skartačního řízení
 
 > Samostatná validace pro potřeby skartačního řízení vypuštěna. Odchylky
 > od celé validace byly zapracovány do existujících testů.
 
-# <span id="anchor-277"></span><span id="anchor-267"></span>SIP je validní
+# <span id="anchor-277"></span><span id="anchor-267"></span>29   SIP je validní
 
 # <span id="anchor-278"></span><span id="anchor-4"></span>30   Konec
