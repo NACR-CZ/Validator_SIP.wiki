@@ -153,7 +153,7 @@ souboru až na extenzi. Není tomu tak.</td>
 </tbody>
 </table>
 
-# <span id="anchor-8"></span>Kontrola, zda SIP obsahuje soubor mets.xml
+# <span id="anchor-8"></span>4   Kontrola, zda SIP obsahuje soubor mets.xml
 
 > Požadavek NSESSS 9.2.6.
 
@@ -183,7 +183,7 @@ souboru až na extenzi. Není tomu tak.</td>
 </tbody>
 </table>
 
-# <span id="anchor-9"></span>4   Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než mets.xml
+# <span id="anchor-9"></span>5   Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než mets.xml
 
 > Požadavek NSESSS 9.2.10.
 
@@ -216,7 +216,7 @@ mets.xml.</td>
 </tbody>
 </table>
 
-# <span id="anchor-10"></span>Kontrola zda SIP obsahuje pouze jeden podadresář a zda se jmenuje komponenty
+# <span id="anchor-10"></span>6   Kontrola zda SIP obsahuje pouze jeden podadresář a zda se jmenuje komponenty
 
 > Požadavek NSESSS 9.2.10.
 
@@ -254,7 +254,7 @@ komponenty.</td>
 </tbody>
 </table>
 
-# <span id="anchor-11"></span><span id="anchor-12"></span>Kontrola, zda není použit BOM (Byte Order Mark)
+# <span id="anchor-11"></span><span id="anchor-12"></span>7   Kontrola, zda není použit BOM (Byte Order Mark)
 
 > Dle NSeSSS je znakovou sadou souboru XML Unicode/UCS v kódování UTF 8
 > bez BOM (Byte order mark). Ověřuje se, zda soubor nezačíná skvencí
@@ -361,7 +361,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 </tbody>
 </table>
 
-# <span id="anchor-15"></span>Kontrola délky názvu SIP
+# <span id="anchor-15"></span>8   Kontrola délky názvu SIP
 
 > <span id="anchor-16"></span><span id="anchor-17"></span>Kontrola názvu
 > SIP, že obsahuje pouze pouze písmena latinské abecedy bez diakritiky,
