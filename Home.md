@@ -8,7 +8,7 @@ Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/
 
 Aktuální informace dostupné z [NArP](https://portal.nacr.cz/cro/kategorie/informace-a-oznameni/)
 
-# [Kontroly - detailní popis](kontroly-prováděné-validátorem-SIP)
+## [Kontroly - detailní popis](kontroly-prováděné-validátorem-SIP)
 
 
 ## <span id="anchor"></span>Změny ve validátoru NA
