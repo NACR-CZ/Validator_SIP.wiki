@@ -1,4 +1,4 @@
-# <span id="anchor"></span>Kontroly prováděné validátorem SIP
+# <span id="anchor"></span>Kontroly struktury SIP
 
 ## <span id="anchor-1"></span><span id="anchor-2"></span>1   Kontrola, zda je posuzovaný SIP adresář nebo ZIP
 
