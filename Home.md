@@ -44,8 +44,8 @@ včetně</td>
 
 # <span id="anchor-1"></span><span id="anchor-2"></span>1   Kontrola, zda je posuzovaný SIP adresář nebo ZIP
 
-Kontroluje se, zda má posuzovaný SIP podobu adresáře nebo je zabalen
-metodou ZIP.
+<td>Kontroluje se, zda má posuzovaný SIP podobu adresáře nebo je zabalen
+metodou ZIP.</td>
 
 Požadavek NSESSS 9.2.11.
 
@@ -406,9 +406,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 
 # <span id="anchor-19"></span><span id="anchor-20"></span>10   Načtení XML
 
-> Spolu s načtením dojde k validaci proti XSD. Pokud je ve
-> schemaLocation správný odkaz, použijí se soubory z lokálního disku. V
-> opačném případě se pokusí načíst soubory z odkazů.
+<td>Spolu s načtením dojde k validaci proti XSD. Pokud je ve schemaLocation správný odkaz, použijí se soubory z lokálního disku. V opačném případě se pokusí načíst soubory z odkazů.</td>
 
 <table>
 <tbody>
