@@ -70,14 +70,14 @@ Požadavek NSESSS 9.2.11.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-3">7</a></td>
+<td><a href="#7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
 </tr>
 <tr class="even">
 <td>Posuzovaný SIP má jinou podobu</td>
 <td>chyba</td>
 <td>400110</td>
 <td>Předložený SIP nemá podobu adresáře nebo ZIP balíku.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30  konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -5250,4 +5250,4 @@ individuální posouzení archivářem.</td>
 
 # <span id="anchor-277"></span><span id="anchor-267"></span>SIP je validní
 
-# <span id="anchor-278"></span><span id="anchor-4"></span>Konec
+# <span id="anchor-278"></span><span id="anchor-4"></span>3   Konec
