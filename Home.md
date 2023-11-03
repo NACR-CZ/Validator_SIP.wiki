@@ -63,7 +63,7 @@ Požadavek NSESSS 9.2.11.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
+<td><a href="#7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
 </tr>
 <tr class="odd">
 <td>Posuzovaný SIP je ZIP</td>
