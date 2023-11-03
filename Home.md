@@ -277,7 +277,7 @@ komponenty.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>8</td>
+<td><a href="#8---zjištění-verze-nsesss-dle-xm">8</a></td>
 </tr>
 <tr class="odd">
 <td>Nalezen BOM</td>
@@ -285,7 +285,7 @@ komponenty.</td>
 <td>400310</td>
 <td>Nalezen BOM (Byte Order Mark). Dle NSeSSS (požadavek 9.2.9 ) je
 znakovou sadou souboru XML Unicode/UCS v kódování UTF 8 bez BOM.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
