@@ -346,7 +346,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="##9---kontrola-délky-názvu-sip">9</a></td>
+<td><a href="#9---kontrola-délky-názvu-sip">9</a></td>
 </tr>
 <tr class="odd">
 <td>XML neobsahuje řetězec xmlns:nsesss=“http://www.mvcr.cz/nsesss/v1“,
