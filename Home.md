@@ -305,14 +305,14 @@ nebo xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“.
 <td>chyba</td>
 <td>400400</td>
 <td>Nepodařilo se načíst mets.xml jako textový soubor.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 <tr class="even">
 <td></td>
 <td>chyba</td>
 <td>400410</td>
 <td>mets.xml neobsahuje element &lt;mets:mets&gt;.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>XML obsahuje řetězec
@@ -320,7 +320,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v1“</td>
 <td>chyba</td>
 <td>400420</td>
 <td>SIP je vytvořen dle verze 1 NSESSS, což není přípustné.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 <tr class="even">
 <td>XML obsahuje řetězec
@@ -330,7 +330,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v2“</td>
 <td>SIP je vytvořen dle verze 2 NSeSSS (VMV 64/2012), což není
 přípustné. Od 4. 7. 2018 musí být SIP tvořen dle aktuální verze NSeSSS
 (VMV 57/2017) nebo MV 42/2023).</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>XML obsahuje řetězec
@@ -346,7 +346,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>9</td>
+<td><a href="##9---kontrola-délky-názvu-sip">9</a></td>
 </tr>
 <tr class="odd">
 <td>XML neobsahuje řetězec xmlns:nsesss=“http://www.mvcr.cz/nsesss/v1“,
@@ -356,7 +356,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>chyba</td>
 <td>400440</td>
 <td>Nepodařilo se zjistit verzi NSeSSS</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -384,7 +384,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>10</td>
+<td><a href="#10---načtení-xml">10</a></td>
 </tr>
 <tr class="odd">
 <td>Název je delší než 64 znaků</td>
