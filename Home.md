@@ -77,7 +77,7 @@ Požadavek NSESSS 9.2.11.
 <td>chyba</td>
 <td>400110</td>
 <td>Předložený SIP nemá podobu adresáře nebo ZIP balíku.</td>
-<td><a href="#30  konec">30</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
