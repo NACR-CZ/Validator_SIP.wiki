@@ -1,8 +1,7 @@
 Vítejte na wiki stránce Validátoru SIP NAČR!
 
-'''Národní standard pro elektronické systémy spisové služby'''__NOTOC__
 
-'''https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx'''__NOTOC__
+'''[Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)'''
 
 '''https://github.com/nsessl'''__NOTOC__
 
