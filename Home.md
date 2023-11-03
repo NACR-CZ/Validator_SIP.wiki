@@ -363,12 +363,12 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 
 # <span id="anchor-15"></span>9   Kontrola délky názvu SIP
 
-> <span id="anchor-16"></span><span id="anchor-17"></span>Kontrola názvu
+<span id="anchor-16"></span><span id="anchor-17"></span>Kontrola názvu
 > SIP, že obsahuje pouze pouze písmena latinské abecedy bez diakritiky,
 > čísla a znaky „\_“ (podtržítko) a „–“ (pomlčka) a jeho délka
 > nepřekročí 64 znaků.
 
-> <span id="anchor-18"></span>Požadavek NSESSS 9.2.12.
+<span id="anchor-18"></span>Požadavek NSESSS 9.2.12.
 
 <table>
 <tbody>
