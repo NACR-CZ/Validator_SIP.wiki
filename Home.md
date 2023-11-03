@@ -290,7 +290,7 @@ znakovou sadou souboru XML Unicode/UCS v kódování UTF 8 bez BOM.</td>
 </tbody>
 </table>
 
-# <span id="anchor-13"></span><span id="anchor-14"></span>Zjištění verze NSeSSS dle XML
+# <span id="anchor-13"></span><span id="anchor-14"></span>9   Zjištění verze NSeSSS dle XML
 
 Zjišťuje se, zda je zaslaný SIP vytvořený dle verze 2, 3 či 4 NSESSS.
 Zjišťuje se výskyt řetězce xmlns:nsesss=“<http://www.mvcr.cz/nses>
@@ -361,7 +361,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 </tbody>
 </table>
 
-# <span id="anchor-15"></span>8   Kontrola délky názvu SIP
+# <span id="anchor-15"></span>9   Kontrola délky názvu SIP
 
 > <span id="anchor-16"></span><span id="anchor-17"></span>Kontrola názvu
 > SIP, že obsahuje pouze pouze písmena latinské abecedy bez diakritiky,
