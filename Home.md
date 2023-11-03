@@ -84,8 +84,7 @@ Požadavek NSESSS 9.2.11.
 
 # <span id="anchor-3"></span><span id="anchor-5"></span>2   Kontrola, zda lze ZIP rozbalit
 
-> Kontroluje se, zda je došlý soubor typu zip. Zároveň se kontroluje,
-> zda přípona souboru odpovídá formátu.
+<td>Kontroluje se, zda je došlý soubor typu zip. Zároveň se kontroluje, zda přípona souboru odpovídá formátu.</td>
 
 <table>
 <tbody>
@@ -115,7 +114,7 @@ Požadavek NSESSS 9.2.11.
 
 # <span id="anchor-6"></span><span id="anchor-7"></span>3   Kontrola, zda ZIP obsahuje právě jeden adresář
 
-> Požadavek NSESSS 9.2.11.
+<td>Požadavek NSESSS 9.2.11.</td>
 
 <table>
 <tbody>
@@ -155,7 +154,7 @@ souboru až na extenzi. Není tomu tak.</td>
 
 # <span id="anchor-8"></span>4   Kontrola, zda SIP obsahuje soubor mets.xml
 
-> Požadavek NSESSS 9.2.6.
+<td>Požadavek NSESSS 9.2.6.</td>
 
 <table>
 <tbody>
@@ -185,7 +184,7 @@ souboru až na extenzi. Není tomu tak.</td>
 
 # <span id="anchor-9"></span>5   Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než mets.xml
 
-> Požadavek NSESSS 9.2.10.
+<td>Požadavek NSESSS 9.2.10.</td>
 
 <table>
 <tbody>
@@ -218,7 +217,7 @@ mets.xml.</td>
 
 # <span id="anchor-10"></span>6   Kontrola zda SIP obsahuje pouze jeden podadresář a zda se jmenuje komponenty
 
-> Požadavek NSESSS 9.2.10.
+<td>Požadavek NSESSS 9.2.10.</td>
 
 <table>
 <tbody>
@@ -256,10 +255,7 @@ komponenty.</td>
 
 # <span id="anchor-11"></span><span id="anchor-12"></span>7   Kontrola, zda není použit BOM (Byte Order Mark)
 
-> Dle NSeSSS je znakovou sadou souboru XML Unicode/UCS v kódování UTF 8
-> bez BOM (Byte order mark). Ověřuje se, zda soubor nezačíná skvencí
-> bytů 0xEF 0xBB 0xBF (UTF-8), 0xFE 0xFF (UTF-16 big endian) nebo 0xFF
-> 0xFE (UTF-16 little endian).
+<td>Dle NSeSSS je znakovou sadou souboru XML Unicode/UCS v kódování UTF 8 bez BOM (Byte order mark). Ověřuje se, zda soubor nezačíná skvencí bytů 0xEF 0xBB 0xBF (UTF-8), 0xFE 0xFF (UTF-16 big endian) nebo 0xFF0xFE (UTF-16 little endian).</td>
 
 > Požadavek NSESSS 9.2.9.
 
@@ -292,11 +288,9 @@ znakovou sadou souboru XML Unicode/UCS v kódování UTF 8 bez BOM.</td>
 
 # <span id="anchor-13"></span><span id="anchor-14"></span>8   Zjištění verze NSeSSS dle XML
 
-Zjišťuje se, zda je zaslaný SIP vytvořený dle verze 2, 3 či 4 NSESSS.
-Zjišťuje se výskyt řetězce xmlns:nsesss=“<http://www.mvcr.cz/nses>
-ss/v1“, xmlns:nsesss=“<http://www.mvcr.cz/nsesss/v2>“,
-xmlns:nsesss=“http://www.mvcr.cz/nsesss/v3“ v elementu &lt;mets:mets&gt;
-nebo xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“.
+<td>Zjišťuje se, zda je zaslaný SIP vytvořený dle verze 2, 3 či 4 NSESSS. Zjišťuje se výskyt řetězce xmlns:nsesss=“<http://www.mvcr.cz/nses>
+ss/v1“, xmlns:nsesss=“<http://www.mvcr.cz/nsesss/v2>“, xmlns:nsesss=“http://www.mvcr.cz/nsesss/v3“ v elementu &lt;mets:mets&gt;
+nebo xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“.</td>
 
 <table>
 <tbody>
@@ -364,9 +358,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 # <span id="anchor-15"></span>9   Kontrola délky názvu SIP
 
 <span id="anchor-16"></span><span id="anchor-17"></span>Kontrola názvu
-> SIP, že obsahuje pouze pouze písmena latinské abecedy bez diakritiky,
-> čísla a znaky „\_“ (podtržítko) a „–“ (pomlčka) a jeho délka
-> nepřekročí 64 znaků.
+<td>SIP, že obsahuje pouze pouze písmena latinské abecedy bez diakritiky, čísla a znaky „\_“ (podtržítko) a „–“ (pomlčka) a jeho délka nepřekročí 64 znaků.<td>
 
 <span id="anchor-18"></span>Požadavek NSESSS 9.2.12.
 
