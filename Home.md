@@ -418,7 +418,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td></td>
 <td></td>
 <td>11</td>
-<td><a href="#11---konec">11</a></td>
+<td><a href="#11---kontrola-zda-je-deklarováno-kódování-znaková-sada-xml-dokumentu-v-utf-8">11</a></td>
 </tr>
 <tr class="even">
 <td>Timeout při načítání</td>
@@ -439,7 +439,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>chyba</td>
 <td>400310</td>
 <td>Nepodařilo se načíst XML</td>
-<td><del><a href="#anchor-4">75</a></del></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
