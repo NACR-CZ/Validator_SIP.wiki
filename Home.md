@@ -42,7 +42,7 @@ včetně</td>
 </tbody>
 </table>
 
-# <span id="anchor-1"></span><span id="anchor-2"></span>Kontrola, zda je posuzovaný SIP adresář nebo ZIP
+# <span id="anchor-1"></span><span id="anchor-2"></span>1 Kontrola, zda je posuzovaný SIP adresář nebo ZIP
 
 Kontroluje se, zda má posuzovaný SIP podobu adresáře nebo je zabalen
 metodou ZIP.
@@ -82,7 +82,7 @@ Požadavek NSESSS 9.2.11.
 </tbody>
 </table>
 
-# <span id="anchor-3"></span><span id="anchor-5"></span>Kontrola, zda lze ZIP rozbalit
+# <span id="anchor-3"></span><span id="anchor-5"></span>2 Kontrola, zda lze ZIP rozbalit
 
 > Kontroluje se, zda je došlý soubor typu zip. Zároveň se kontroluje,
 > zda přípona souboru odpovídá formátu.
