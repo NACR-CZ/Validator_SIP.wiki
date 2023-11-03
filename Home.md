@@ -417,7 +417,6 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>11</td>
 <td><a href="#11---kontrola-zda-je-deklarováno-kódování-znaková-sada-xml-dokumentu-v-utf-8">11</a></td>
 </tr>
 <tr class="even">
