@@ -132,7 +132,7 @@ je shodné s názvem ZIP souboru</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>4</td>
+<td><a href="#4---kontrola-zda-sip-obsahuje-soubor-metsxml">4</td>
 </tr>
 <tr class="odd">
 <td>Zip po rozbalení neobsahuje právě jeden adresář</td>
