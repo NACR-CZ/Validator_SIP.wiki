@@ -5241,4 +5241,4 @@ individuální posouzení archivářem.</td>
 
 # <span id="anchor-278"></span><span id="anchor-4"></span>30   Konec
 
-<td><a href="#wiki">Obsah</a></td>
+<td><a href="wiki">Obsah</a></td>
