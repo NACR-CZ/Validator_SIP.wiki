@@ -277,7 +277,7 @@ komponenty.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#8---zjištění-verze-nsesss-dle-xm">8</a></td>
+<td><a href="#8---zjištění-verze-nsesss-dle-xml">8</a></td>
 </tr>
 <tr class="odd">
 <td>Nalezen BOM</td>
