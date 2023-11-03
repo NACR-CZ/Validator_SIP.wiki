@@ -63,7 +63,7 @@ Požadavek NSESSS 9.2.11.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>[4](https://github.com/NACR-CZ/Validator_SIP/wiki#7---kontrola-zda-nen%C3%AD-pou%C5%BEit-bom-byte-order-mark)</td>
+<td><a href="#anchor-7">(https://github.com/NACR-CZ/Validator_SIP/wiki#7---kontrola-zda-nen%C3%AD-pou%C5%BEit-bom-byte-order-mark</a></td>
 </tr>
 <tr class="odd">
 <td>Posuzovaný SIP je ZIP</td>
