@@ -361,7 +361,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 </tbody>
 </table>
 
-# <span id="anchor-15"></span>10   Kontrola délky názvu SIP
+# <span id="anchor-15"></span>9   Kontrola délky názvu SIP
 
 > <span id="anchor-16"></span><span id="anchor-17"></span>Kontrola názvu
 > SIP, že obsahuje pouze pouze písmena latinské abecedy bez diakritiky,
@@ -404,7 +404,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 </tbody>
 </table>
 
-# <span id="anchor-19"></span><span id="anchor-20"></span>Načtení XML
+# <span id="anchor-19"></span><span id="anchor-20"></span>10   Načtení XML
 
 > Spolu s načtením dojde k validaci proti XSD. Pokud je ve
 > schemaLocation správný odkaz, použijí se soubory z lokálního disku. V
