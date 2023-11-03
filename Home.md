@@ -1,6 +1,6 @@
 # Vítejte na wiki stránce Validátoru SIP Národního archivu!
 
-Aktuální verze 44.6.
+Aktuální verze 44.6
 
 ## Upozornění
 
