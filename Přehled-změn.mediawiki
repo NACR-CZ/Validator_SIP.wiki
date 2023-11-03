@@ -1,5 +1,6 @@
 = {{anchor|RefHeadingToc33973584926172}} Přehled změn =
 
+
 {| style="border-spacing:0;margin:auto;width:25.7cm;"
 |-
 ! align=center style="border-top:0.05pt solid #000000;border-bottom:0.05pt solid #000000;border-left:0.05pt solid #000000;border-right:none;padding:0.097cm;" | verze
