@@ -392,14 +392,14 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>400180</td>
 <td>Délka názvu SIP je delší než povolených 64 znaků (NSESSS
 9.2.12).</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Zip obsahuje znaky s diakritikou</td>
 <td>chyba</td>
 <td>400190</td>
 <td>Jméno názvu SIP obsahuje nepovolené znaky.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -418,20 +418,21 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td></td>
 <td></td>
 <td>11</td>
+<td><a href="#11---konec">11</a></td>
 </tr>
 <tr class="even">
 <td>Timeout při načítání</td>
 <td>chyba</td>
 <td>400330</td>
 <td>Time out při čtení xml souboru.</td>
-<td><del><a href="#anchor-4">75</a></del></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>XML se nepodařilo načíst z důvodu chybné struktury XML</td>
 <td>chyba</td>
 <td>400450</td>
 <td>Nepodařilo se načíst xml z důvodu chybné struktury xml.</td>
-<td><a href="#anchor-4">75</a></td>
+<<td><a href="#30---konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Nepodařilo se načíst XML</td>
@@ -443,7 +444,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 </tbody>
 </table>
 
-# <span id="anchor-21"></span><span id="anchor-22"></span>Kontrola, zda je deklarováno kódování (znaková sada) xml dokumentu v UTF-8
+# <span id="anchor-21"></span><span id="anchor-22"></span>11   Kontrola, zda je deklarováno kódování (znaková sada) xml dokumentu v UTF-8
 
 > Požadavek 9.2.9
 
