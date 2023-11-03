@@ -17,7 +17,7 @@ Vítejte na wiki stránce Validátoru SIP NAČR!
 
 [[Přehled-změn|!!! Přehled změn !!!]]
 
-'''1 [[#RefHeadingToc497911687973178|Kontrola, zda je došlý soubor typu xml]]
+'''1 [[Kontrola,-zda-je-došlý-soubor-typu-xml|Kontrola, zda je došlý soubor typu xml]]
 
 '''2 [[#RefHeadingToc119061604854354|Kontrola, zda je došlý soubor typu zip]]
 
