@@ -1,4 +1,4 @@
-Vítejte na wiki stránce Validátoru SIP NA!
+Vítejte na wiki stránce Validátoru SIP Národního archivu!
 
 Aktuální verze 44.7.
 
