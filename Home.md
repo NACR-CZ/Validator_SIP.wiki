@@ -217,7 +217,7 @@ mets.xml.</td>
 </tbody>
 </table>
 
-# <span id="anchor-10"></span>6   Kontrola zda SIP obsahuje pouze jeden podadresář a zda se jmenuje komponenty
+## <span id="anchor-10"></span>6   Kontrola zda SIP obsahuje pouze jeden podadresář a zda se jmenuje komponenty
 
 <td>Požadavek NSESSS 9.2.10.</td>
 
@@ -255,7 +255,7 @@ komponenty.</td>
 </tbody>
 </table>
 
-# <span id="anchor-11"></span><span id="anchor-12"></span>7   Kontrola, zda není použit BOM (Byte Order Mark)
+## <span id="anchor-11"></span><span id="anchor-12"></span>7   Kontrola, zda není použit BOM (Byte Order Mark)
 
 <td>Požadavek NSESSS 9.2.9.</td>
 
@@ -288,7 +288,7 @@ znakovou sadou souboru XML Unicode/UCS v kódování UTF 8 bez BOM.</td>
 </tbody>
 </table>
 
-# <span id="anchor-13"></span><span id="anchor-14"></span>8   Zjištění verze NSeSSS dle XML
+## <span id="anchor-13"></span><span id="anchor-14"></span>8   Zjištění verze NSeSSS dle XML
 
 <td>Zjišťuje se, zda je zaslaný SIP vytvořený dle verze 2, 3 či 4 NSESSS. Zjišťuje se výskyt řetězce xmlns:nsesss=“<http://www.mvcr.cz/nses>
 ss/v1“, xmlns:nsesss=“<http://www.mvcr.cz/nsesss/v2>“, xmlns:nsesss=“http://www.mvcr.cz/nsesss/v3“ v elementu &lt;mets:mets&gt;
@@ -357,7 +357,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 </tbody>
 </table>
 
-# <span id="anchor-15"></span>9   Kontrola délky názvu SIP
+## <span id="anchor-15"></span>9   Kontrola délky názvu SIP
 
 <td>SIP, že obsahuje pouze pouze písmena latinské abecedy bez diakritiky, čísla a znaky „\_“ (podtržítko) a „–“ (pomlčka) a jeho délka nepřekročí 64 znaků.<td>
 
@@ -397,7 +397,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 </tbody>
 </table>
 
-# <span id="anchor-19"></span><span id="anchor-20"></span>10   Načtení XML
+## <span id="anchor-19"></span><span id="anchor-20"></span>10   Načtení XML
 
 <td>Spolu s načtením dojde k validaci proti XSD. Pokud je ve schemaLocation správný odkaz, použijí se soubory z lokálního disku. V opačném případě se pokusí načíst soubory z odkazů.</td>
 
@@ -434,9 +434,9 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 </tbody>
 </table>
 
-# <span id="anchor-21"></span><span id="anchor-22"></span>11   Kontrola, zda je deklarováno kódování (znaková sada) xml dokumentu v UTF-8
+## <span id="anchor-21"></span><span id="anchor-22"></span>11   Kontrola, zda je deklarováno kódování (znaková sada) xml dokumentu v UTF-8
 
-> Požadavek 9.2.9
+<td>Požadavek NSESSS 9.2.9</td>
 
 <table>
 <tbody>
@@ -452,21 +452,21 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>12</td>
+<td><a href="#12---Kontrola,-zda-XML-obsahuje-právě-jeden-kořenový-element</td>
 </tr>
 <tr class="odd">
 <td>Deklarováno je jiné kódování než UTF-8</td>
 <td>chyba</td>
 <td>400210</td>
 <td>V dokumentu je deklarována jiná znaková sada než UTF8.</td>
-<td><a href="#anchor-4">75</a></td>
+<td><a href="#30---konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-# <span id="anchor-23"></span><span id="anchor-24"></span>Kontrola, zda XML obsahuje právě jeden kořenový element &lt;mets:mets&gt;
+## <span id="anchor-23"></span><span id="anchor-24"></span>12   Kontrola, zda XML obsahuje právě jeden kořenový element
 
-> Požadavek NSESSS, příloha 2
+<td>Požadavek NSESSS, příloha 2</td>
 
 Pakliže jde o elektronicky podepsaný XML soubor, posuzuje se až obsah
 elementu &lt;ds:Object&gt;.
