@@ -42,7 +42,7 @@ včetně</td>
 </tbody>
 </table>
 
-# <span id="anchor-1"></span><span id="anchor-2"></span>1 Kontrola, zda je posuzovaný SIP adresář nebo ZIP
+# <span id="anchor-1"></span><span id="anchor-2"></span>1   Kontrola, zda je posuzovaný SIP adresář nebo ZIP
 
 Kontroluje se, zda má posuzovaný SIP podobu adresáře nebo je zabalen
 metodou ZIP.
@@ -82,7 +82,7 @@ Požadavek NSESSS 9.2.11.
 </tbody>
 </table>
 
-# <span id="anchor-3"></span><span id="anchor-5"></span>2 Kontrola, zda lze ZIP rozbalit
+# <span id="anchor-3"></span><span id="anchor-5"></span>2   Kontrola, zda lze ZIP rozbalit
 
 > Kontroluje se, zda je došlý soubor typu zip. Zároveň se kontroluje,
 > zda přípona souboru odpovídá formátu.
@@ -113,7 +113,7 @@ Požadavek NSESSS 9.2.11.
 </tbody>
 </table>
 
-# <span id="anchor-6"></span><span id="anchor-7"></span>Kontrola, zda ZIP obsahuje právě jeden adresář
+# <span id="anchor-6"></span><span id="anchor-7"></span>3   Kontrola, zda ZIP obsahuje právě jeden adresář
 
 > Požadavek NSESSS 9.2.11.
 
@@ -183,7 +183,7 @@ souboru až na extenzi. Není tomu tak.</td>
 </tbody>
 </table>
 
-# <span id="anchor-9"></span>Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než mets.xml
+# <span id="anchor-9"></span>4   Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než mets.xml
 
 > Požadavek NSESSS 9.2.10.
 
