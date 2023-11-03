@@ -255,9 +255,9 @@ komponenty.</td>
 
 # <span id="anchor-11"></span><span id="anchor-12"></span>7   Kontrola, zda není použit BOM (Byte Order Mark)
 
-<td>Dle NSeSSS je znakovou sadou souboru XML Unicode/UCS v kódování UTF 8 bez BOM (Byte order mark). Ověřuje se, zda soubor nezačíná skvencí bytů 0xEF 0xBB 0xBF (UTF-8), 0xFE 0xFF (UTF-16 big endian) nebo 0xFF0xFE (UTF-16 little endian).</td>
+<td>Požadavek NSESSS 9.2.9.</td>
 
-> Požadavek NSESSS 9.2.9.
+<td>Dle NSeSSS je znakovou sadou souboru XML Unicode/UCS v kódování UTF 8 bez BOM (Byte order mark). Ověřuje se, zda soubor nezačíná skvencí bytů 0xEF 0xBB 0xBF (UTF-8), 0xFE 0xFF (UTF-16 big endian) nebo 0xFF0xFE (UTF-16 little endian).</td>
 
 <table>
 <tbody>
@@ -357,7 +357,6 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 
 # <span id="anchor-15"></span>9   Kontrola délky názvu SIP
 
-<span id="anchor-16"></span><span id="anchor-17"></span>Kontrola názvu
 <td>SIP, že obsahuje pouze pouze písmena latinské abecedy bez diakritiky, čísla a znaky „\_“ (podtržítko) a „–“ (pomlčka) a jeho délka nepřekročí 64 znaků.<td>
 
 <span id="anchor-18"></span>Požadavek NSESSS 9.2.12.
