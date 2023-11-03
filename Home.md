@@ -1,5 +1,7 @@
 Vítejte na wiki stránce Validátoru SIP NA!
 
+Aktuální verze validátoru: 46
+Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/NACR-CZ/Validator_SIP/issues)
 
 [Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
 
