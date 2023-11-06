@@ -452,7 +452,7 @@ elementu &lt;ds:Object&gt;.</td>
 
 <td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 13.1. Kontrola atributu xsi:schemaLocation<td>
 
-## <span id="anchor-27"></span><span id="anchor-28"></span>13.1 Kontrola atributu xsi:schemaLocation
+## <span id="anchor-27"></span><span id="anchor-28"></span>13_1 Kontrola atributu xsi:schemaLocation
 
 <td>Dle přílohy NSESSS č. 2, bod 1.1. má být hodnota atributu:</td>
 
@@ -472,7 +472,7 @@ elementu &lt;ds:Object&gt;.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13.2-kontrola-atributu-xmlns:nsesss">13.2</a></td>
+<td><a href="#13_2-kontrola-atributu-xmlns:nsesss">13_2</a></td>
 </tr>
 <tr class="even">
 <td>SchemaLocation se liší.</td>
@@ -497,7 +497,7 @@ uveden</td>
 </tbody>
 </table>
 
-## <span id="anchor-29"></span><span id="anchor-30"></span>13.2 Kontrola atributu xmlns:nsesss
+## <span id="anchor-29"></span><span id="anchor-30"></span>13_2 Kontrola atributu xmlns:nsesss
 
 <td>Atribut má mít hodnotu: "[http://www.mvcr.cz/nsesss/v4](https://www.mvcr.cz/nsesss/v4)".</td>
 <td>Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
@@ -516,7 +516,7 @@ uveden</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13.3-kontrola-atributu-xmlns:mets">13.3</a></td>
+<td><a href="#13_3-kontrola-atributu-xmlns:mets">13.3</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má jinou hodnotu</td>
@@ -536,7 +536,7 @@ uveden</td>
 </tbody>
 </table>
 
-## <span id="anchor-31"></span><span id="anchor-32"></span>13.3 Kontrola atributu xmlns:mets
+## <span id="anchor-31"></span><span id="anchor-32"></span>13_3 Kontrola atributu xmlns:mets
 
 <td>Atribut má mít hodnotu "<http://www.loc.gov/METS/>".</td>
 
@@ -556,7 +556,7 @@ uveden</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13.4-kontrola-atributu-xmlns:mets">13.4</a></td>
+<td><a href="#13_4-kontrola-atributu-xmlns:mets">13.4</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má jinou hodnotu</td>
@@ -576,7 +576,7 @@ uveden</td>
 </tbody>
 </table>
 
-## <span id="anchor-33"></span><span id="anchor-34"></span>13.4 Kontrola atributu xmlns:tp
+## <span id="anchor-33"></span><span id="anchor-34"></span>13_4 Kontrola atributu xmlns:tp
 
 > Atribut má mít hodnotu " <http://www.mvcr.cz/nsesss/2023/log>".
 
