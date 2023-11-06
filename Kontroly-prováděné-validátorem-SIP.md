@@ -962,7 +962,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#"1615-kontrola-zda-element-metsmetshdr-obsahuje-právě-jeden-dceřiný-element-metsagent-s-atributy-typeorganization-a-rolecreator">16.1.5</a></td>
+<td><a href="#1615-kontrola-zda-element-metsmetshdr-obsahuje-právě-jeden-dceřiný-element-metsagent-s-atributy-typeorganization-a-rolecreator">16.1.5</a></td>
 </tr>
 <tr class="odd">
 <td>V elementu &lt;mets:agent&gt; hodnota atributu ROLE není rovna
