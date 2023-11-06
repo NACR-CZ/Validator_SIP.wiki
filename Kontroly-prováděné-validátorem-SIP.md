@@ -823,11 +823,11 @@ případu.</td>
 
 # <span id="anchor-45"></span><span id="anchor-46"></span>16 Kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající
 
-<td>Kapitola obsahuje podle pravidel uvedených v příloze č. 3, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <td><a href="#161-kontroly-podle-pravidel-uvedených-v-příloze-č-2-jež-upravují-pravidla-uvedená-ve-schématu-metsxsd-a-další-kontroly-z-toho-vyplývající">16.1</a></td>Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;.<td>
+<td>Kapitola obsahuje podle pravidel uvedených v příloze č. 3, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <td><a href="#161-kontroly-podle-pravidel-uvedených-v-příloze-č-2-jež-upravují-pravidla-uvedená-ve-schématu-metsxsd-a-další-kontroly-z-toho-vyplývající">16.1</a></td> kontrolou zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;.<td>
 
 ## <span id="anchor-48"></span><span id="anchor-47"></span>16.1 Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;
 
-Požadavek NSESSS, příloha 2, bod 1.2.
+<td>Požadavek NSESSS, příloha 2, bod 1.2.</td>
 
 <table>
 <tbody>
@@ -843,7 +843,7 @@ Požadavek NSESSS, příloha 2, bod 1.2.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#1621-kontrola-atributu-lastmoddate-zda-je-v-elementu-metsmetshdr-uveden">16.2.1</a></td>
+<td><a href="#1611-kontrola-atributu-lastmoddate-zda-je-v-elementu-metsmetshdr-uveden">16.1.1</a></td>
 </tr>
 <tr class="odd">
 <td>&lt;mets:metsHdr&gt; není obsažen</td>
@@ -856,11 +856,11 @@ Požadavek NSESSS, příloha 2, bod 1.2.
 </tbody>
 </table>
 
-## <span id="anchor-49"></span><span id="anchor-50"></span>16.2 Kontrola atributů v &lt;mets:metsHdr&gt;
+## <span id="anchor-49"></span><span id="anchor-50"></span>16.1.1 Kontrola atributů v &lt;mets:metsHdr&gt;
 
 <td>Požadavek NSESSS, příloha 2, bod 1.2.</td>
 
-### <span id="anchor-51"></span><span id="anchor-52"></span>16.2.1 Kontrola atributu LASTMODDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
+### <span id="anchor-51"></span><span id="anchor-52"></span>16.1.1 Kontrola atributu LASTMODDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
 
 <table>
 <tbody>
@@ -877,7 +877,7 @@ datum je validní dle normy ISO 8601</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#1622-kontrola-atributu-createdate-zda-je-v-elementu-metsmetshdr-uveden">16.2.2</a></td>
+<td><a href="#1612-kontrola-atributu-createdate-zda-je-v-elementu-metsmetshdr-uveden">16.1.2</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut LASTMODDATE není v elementu &lt;mets:metsHdr&gt;
@@ -891,7 +891,7 @@ uveden.</td>
 </tbody>
 </table>
 
-### <span id="anchor-53"></span><span id="anchor-54"></span>16.2.2 Kontrola atributu CREATEDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
+### <span id="anchor-53"></span><span id="anchor-54"></span>16.1.2 Kontrola atributu CREATEDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
 
 <table>
 <tbody>
@@ -900,7 +900,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#163-kontrola-atributu-type-že-jeho-hodnota-je-organization-nebo-individual">16.3</a></td>
+<td><a href="#1613-kontrola-atributu-type-že-jeho-hodnota-je-organization-nebo-individual">16.1.3</a></td>
 </tr>
 <tr class="even">
 <td>Atribut CREATEDATE není v elementu &lt;mets:metsHdr&gt; uveden.</td>
@@ -912,7 +912,7 @@ uveden.</td>
 </tbody>
 </table>
 
-## <span id="anchor-55"></span><span id="anchor-56"></span>16.3 Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo „INDIVIDUAL“
+## <span id="anchor-55"></span><span id="anchor-56"></span>16.1.3 Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo „INDIVIDUAL“
 
 <td>Požadavek NSESSS, příloha 2, bod 1.3.</td>
 
@@ -931,7 +931,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#164-kontrola-atributu-role-že-jeho-hodnota-je-creator">16.4</a></td>
+<td><a href="#164-kontrola-atributu-role-že-jeho-hodnota-je-creator">16.1.4</a></td>
 </tr>
 <tr class="odd">
 <td>V elementu &lt;mets:agent&gt; hodnota atributu TYPE není
@@ -945,7 +945,7 @@ uveden.</td>
 </tbody>
 </table>
 
-## <span id="anchor-57"></span><span id="anchor-58"></span>16.4 Kontrola atributu ROLE, že jeho hodnota je „CREATOR“
+## <span id="anchor-57"></span><span id="anchor-58"></span>16.1.4 Kontrola atributu ROLE, že jeho hodnota je „CREATOR“
 
 <table>
 <tbody>
@@ -962,7 +962,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#"165-kontrola-zda-element-metsmetshdr-obsahuje-právě-jeden-dceřiný-element-metsagent-s-atributy-typeorganization-a-rolecreator">16.5</a></td>
+<td><a href="#"1615-kontrola-zda-element-metsmetshdr-obsahuje-právě-jeden-dceřiný-element-metsagent-s-atributy-typeorganization-a-rolecreator">16.1.5</a></td>
 </tr>
 <tr class="odd">
 <td>V elementu &lt;mets:agent&gt; hodnota atributu ROLE není rovna
@@ -976,7 +976,7 @@ uveden.</td>
 </tbody>
 </table>
 
-## <span id="anchor-60"></span><span id="anchor-59"></span>16.5 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje právě jeden dceřiný element &lt;mets:agent&gt; s atributy TYPE=“ORGANIZATION“ a ROLE=“CREATOR“
+## <span id="anchor-60"></span><span id="anchor-59"></span>16.1.5 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje právě jeden dceřiný element &lt;mets:agent&gt; s atributy TYPE=“ORGANIZATION“ a ROLE=“CREATOR“
 
 <table>
 <tbody>
@@ -986,7 +986,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#166-kontrola-zda-element-metsmetshdr-obsahuje-dceřiný-element-metsagent-s-atributy-typeindividual-a-rolecreator">16.6</a></td>
+<td><a href="#1616-kontrola-zda-element-metsmetshdr-obsahuje-dceřiný-element-metsagent-s-atributy-typeindividual-a-rolecreator">16.1.6</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:metsHdr&gt; neobsahuje dceřiný element
@@ -1000,7 +1000,7 @@ uveden.</td>
 </tbody>
 </table>
 
-## <span id="anchor-62"></span><span id="anchor-61"></span>16.6 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje dceřiný element &lt;mets:agent&gt; s atributy TYPE=“INDIVIDUAL“ a ROLE=“CREATOR“
+## <span id="anchor-62"></span><span id="anchor-61"></span>16.1.6 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje dceřiný element &lt;mets:agent&gt; s atributy TYPE=“INDIVIDUAL“ a ROLE=“CREATOR“
 
 <table>
 <tbody>
@@ -1017,7 +1017,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#167-kontrola-atributu-id-zda-je-v-elementu-metsagent-uveden-a-jeho-hodnota-není-prázdný-řetězec">16.7</td>
+<td><a href="#1617-kontrola-atributu-id-zda-je-v-elementu-metsagent-uveden-a-jeho-hodnota-není-prázdný-řetězec">16.1.7</td>
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:metsHdr&gt; neobsahuje dceřiný element
@@ -1031,7 +1031,7 @@ uveden.</td>
 </tbody>
 </table>
 
-## <span id="anchor-63"></span><span id="anchor-64"></span>16.7 Kontrola atributu ID, zda je v elementu &lt;mets:agent&gt; uveden a jeho hodnota není prázdný řetězec
+## <span id="anchor-63"></span><span id="anchor-64"></span>16.1.7 Kontrola atributu ID, zda je v elementu &lt;mets:agent&gt; uveden a jeho hodnota není prázdný řetězec
 
 <table>
 <tbody>
@@ -1047,7 +1047,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#168-kontrola-zda-element-metsname-obsahuje-hodnotu">16.8</a></td>
+<td><a href="#1618-kontrola-zda-element-metsname-obsahuje-hodnotu">16.1.8</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut ID není v elementu &lt;mets:agent&gt; uveden.</td>
@@ -1074,7 +1074,7 @@ obsahovat neprázdnou hodnotu.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>17.1</td>
+<td><a href="#kontroly-logických-chyb-obsahu-xml-dokumentu"><17></a></td>
 </tr>
 <tr class="even">
 <td>Obsah elementu &lt;mets:name&gt; je prázdný</td>
@@ -1082,21 +1082,18 @@ obsahovat neprázdnou hodnotu.</td>
 <td>422060</td>
 <td>Element &lt;mets:name&gt; není uveden nebo obsahuje prázdnou
 hodnotu.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-# <span id="anchor-67"></span><span id="anchor-68"></span>Kontroly logických chyb obsahu xml dokumentu
+# <span id="anchor-67"></span><span id="anchor-68"></span>17 Kontroly logických chyb obsahu xml dokumentu
 
-> Kapitola obsahuje kontroly podle pravidel uvedených v příloze č. 2,
-> jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z
-> toho vyplývající. Kompletní testování může skončit dvěma výsledky a
-> zahajuje se testem [19](#anchor-69)
+<td>Kapitola obsahuje kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 19<td>
 
 ## <span id="anchor-69"></span><span id="anchor-70"></span>Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;
 
-Požadavek NSESSS, příloha 2, bod 1.6.
+<td>Požadavek NSESSS, příloha 2, bod 1.6.</td>
 
 <table>
 <tbody>
