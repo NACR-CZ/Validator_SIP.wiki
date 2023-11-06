@@ -452,7 +452,7 @@ elementu &lt;ds:Object&gt;.</td>
 
 <td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 13.1. Kontrola atributu xsi:schemaLocation<td>
 
-## <span id="anchor-27"></span><span id="anchor-28"></span>13_1 Kontrola atributu xsi:schemaLocation
+## <span id="anchor-27"></span><span id="anchor-28"></span>13_1 Kontrola atributu "xsi:schemaLocation"
 
 <td>Dle přílohy NSESSS č. 2, bod 1.1. má být hodnota atributu:</td>
 
@@ -496,7 +496,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-29"></span><span id="anchor-30"></span>13_2 Kontrola atributu xmlns:nsesss
+## <span id="anchor-29"></span><span id="anchor-30"></span>13_2 Kontrola atributu "xmlns:nsesss"
 
 <td>Atribut má mít hodnotu: "[http://www.mvcr.cz/nsesss/v4](https://www.mvcr.cz/nsesss/v4)".</td>
 <td>Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
