@@ -1085,7 +1085,9 @@ hodnota je prázdný řetězec</td>
 </tbody>
 </table>
 
-## <span id="anchor-67"></span><span id="anchor-68"></span>17 Kontroly logických chyb obsahu xml dokumentu
+# <span id="anchor-67"></span><span id="anchor-68"></span>17 Kontroly logických chyb obsahu xml dokumentu
+
+## <span id="anchor-69"></span><span id="anchor-70"></span>17.1 Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;
 
 <td>Požadavek NSESSS, příloha 2, bod 1.6.</td>
 
