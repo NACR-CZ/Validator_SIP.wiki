@@ -577,9 +577,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 
 ## <span id="anchor-33"></span><span id="anchor-34"></span>13.4 Kontrola atributu xmlns:tp
 
-> Atribut má mít hodnotu " <http://www.mvcr.cz/nsesss/2023/log>".
-
-> Požadavek NSESSS, příloha č. 2bod 1.1.
+<td>Atribut má mít hodnotu " <http://www.mvcr.cz/nsesss/2023/log>". Požadavek NSESSS, příloha č. 2bod 1.1.<td>
 
 <table>
 <tbody>
@@ -825,7 +823,7 @@ případu.</td>
 
 # <span id="anchor-45"></span><span id="anchor-46"></span>16 Kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající
 
-<td>Kapitola obsahuje podle pravidel uvedených v příloze č. 3, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 16.1 [Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;](#anchor-47).<td>
+<td>Kapitola obsahuje podle pravidel uvedených v příloze č. 3, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <td><a href="#161-kontroly-podle-pravidel-uvedených-v-příloze-č-2-jež-upravují-pravidla-uvedená-ve-schématu-metsxsd-a-další-kontroly-z-toho-vyplývající">16.1</a></td>Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;.<td>
 
 ## <span id="anchor-48"></span><span id="anchor-47"></span>16.1 Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;
 
@@ -845,7 +843,7 @@ Požadavek NSESSS, příloha 2, bod 1.2.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>16.2.1</td>
+<td><a href="#161-kontrola-atributů-v-metsmetshdr">16.2.1</a></td>
 </tr>
 <tr class="odd">
 <td>&lt;mets:metsHdr&gt; není obsažen</td>
@@ -853,16 +851,16 @@ Požadavek NSESSS, příloha 2, bod 1.2.
 <td>420010</td>
 <td>Element&lt;mets:mets&gt;neobsahuje dceřiný element
 &lt;mets:metsHdr&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-49"></span><span id="anchor-50"></span>Kontrola atributů v &lt;mets:metsHdr&gt;
+## <span id="anchor-49"></span><span id="anchor-50"></span>16.1 Kontrola atributů v &lt;mets:metsHdr&gt;
 
-Požadavek NSESSS, příloha 2, bod 1.2.
+<td>Požadavek NSESSS, příloha 2, bod 1.2.</td>
 
-### <span id="anchor-51"></span><span id="anchor-52"></span>Kontrola atributu LASTMODDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
+### <span id="anchor-51"></span><span id="anchor-52"></span>16.2.1 Kontrola atributu LASTMODDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
 
 <table>
 <tbody>
@@ -879,7 +877,7 @@ datum je validní dle normy ISO 8601</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>16.2.2</td>
+<td><a href="#1622">16.2.2</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut LASTMODDATE není v elementu &lt;mets:metsHdr&gt;
@@ -888,36 +886,35 @@ uveden.</td>
 <td>421010</td>
 <td>Atribut LASTMODDATE není v elementu &lt;mets:metsHdr&gt;
 uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-### <span id="anchor-53"></span><span id="anchor-54"></span>Kontrola atributu CREATEDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
+### <span id="anchor-53"></span><span id="anchor-54"></span>16.2.2 Kontrola atributu CREATEDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
 
 <table>
 <tbody>
 <tr class="odd">
-<td>Atribut CREATEDATE je v elementu &lt;mets:metsHdr&gt; uveden a datum
-je validní dle normy ISO 8601</td>
+<td>Atribut CREATEDATE je v elementu &lt;mets:metsHdr&gt; uveden a datum je validní dle normy ISO 8601</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-55">17</a></td>
+<td><a href="#17-kontrola-atributu-type-že-jeho-hodnota-je-organization-nebo-individual">17</a></td>
 </tr>
 <tr class="even">
 <td>Atribut CREATEDATE není v elementu &lt;mets:metsHdr&gt; uveden.</td>
 <td>chyba</td>
 <td>421030</td>
 <td>Atribut CREATEDATE není v elementu &lt;mets:metsHdr&gt; uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-55"></span><span id="anchor-56"></span>Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo „INDIVIDUAL“
+## <span id="anchor-55"></span><span id="anchor-56"></span>17 Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo „INDIVIDUAL“
 
-Požadavek NSESSS, příloha 2, bod 1.3.
+<td>Požadavek NSESSS, příloha 2, bod 1.3.</td>
 
 <table>
 <tbody>
@@ -934,7 +931,7 @@ Požadavek NSESSS, příloha 2, bod 1.3.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-57">17</a></td>
+<td><a href="#18-kontrola-atributu-role-že-jeho-hodnota-je-creator">18</a></td>
 </tr>
 <tr class="odd">
 <td>V elementu &lt;mets:agent&gt; hodnota atributu TYPE není
@@ -943,12 +940,12 @@ Požadavek NSESSS, příloha 2, bod 1.3.
 <td>422030</td>
 <td>V elementu &lt;mets:agent&gt; není hodnota atributu TYPE rovna ani
 „ORGANIZATION“ ani nebo „INDIVIDUAL“.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-57"></span><span id="anchor-58"></span>Kontrola atributu ROLE, že jeho hodnota je „CREATOR“
+## <span id="anchor-57"></span><span id="anchor-58"></span>18 Kontrola atributu ROLE, že jeho hodnota je „CREATOR“
 
 <table>
 <tbody>
