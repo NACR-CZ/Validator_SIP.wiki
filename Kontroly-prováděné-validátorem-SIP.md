@@ -1104,22 +1104,18 @@ hodnotu.</td>
 <td></td>
 <td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec>1.7.2</a></td>
 </tr>
-<tr class="odd">
-<td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
-&lt;mets:dmdSec&gt;.</td>
+<tr class="even">
+<td>Element &lt;mets:mets&gt; neobsahuje dceřiný element&lt;mets:dmdSec&gt;.</td>
 <td>chyba</td>
 <td>423010</td>
-<td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
-&lt;mets:dmdSec&gt;.</td>
+<td>Element &lt;mets:mets&gt; neobsahuje dceřiný element&lt;mets:dmdSec&gt;.</td>
 <td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
-<td>Element &lt;mets:mets&gt; obsahuje více než jeden dceřiný element
-&lt;mets:dmdSec&gt;.</td>
+<td>Element &lt;mets:mets&gt; obsahuje více než jeden dceřiný element &lt;mets:dmdSec&gt;.</td>
 <td>chyba</td>
 <td>423020</td>
-<td>Element &lt;mets:mets&gt; obsahuje více než jeden dceřiný element
-&lt;mets:dmdSec&gt;.</td>
+<td>Element &lt;mets:mets&gt; obsahuje více než jeden dceřiný element &lt;mets:dmdSec&gt;.</td>
 <td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
@@ -1132,29 +1128,24 @@ hodnotu.</td>
 <table>
 <tbody>
 <tr class="odd">
-<td>Element &lt;mets:dmdSec&gt; obsahuje jeden dceřiný element
-&lt;mets:mdWrap&gt;</td>
+<td>Element &lt;mets:dmdSec&gt; obsahuje jeden dceřiný element &lt;mets:mdWrap&gt;</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
 <td><a href="#1731-SIP#element-metsmdwrap---kontrola-přítomnosti-atributů-a-jejich-hodnot">17.3.1</a></td>
 </tr>
 <tr class="even">
-<td>Element &lt;mets:dmdSec&gt; neobsahuje dceřiný element
-&lt;mets:mdWrap&gt;.</td>
+<td>Element &lt;mets:dmdSec&gt; neobsahuje dceřiný element &lt;mets:mdWrap&gt;.</td>
 <td>chyba</td>
 <td>424000</td>
-<td>Element &lt;mets:dmdSec&gt; neobsahuje dceřiný element
-&lt;mets:mdWrap&gt;.</td>
+<td>Element &lt;mets:dmdSec&gt; neobsahuje dceřiný element &lt;mets:mdWrap&gt;.</td>
 <td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
-<td>Element &lt;mets:dmdSec&gt; obsahuje více než jeden dceřiný element
-&lt;mets:mdWrap&gt;</td>
+<td>Element &lt;mets:dmdSec&gt; obsahuje více než jeden dceřiný element &lt;mets:mdWrap&gt;</td>
 <td>chyba</td>
 <td>424010</td>
-<td>Element &lt;mets:dmdSec&gt; obsahuje více než jeden dceřiný element
-&lt;mets:mdWrap&gt;.</td>
+<td>Element &lt;mets:dmdSec&gt; obsahuje více než jeden dceřiný element &lt;mets:mdWrap&gt;.</td>
 <td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
