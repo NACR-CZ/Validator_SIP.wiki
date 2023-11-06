@@ -856,7 +856,7 @@ případu.</td>
 </tbody>
 </table>
 
-## <span id="anchor-49"></span><span id="anchor-50"></span>16.1.1 Kontrola atributů v &lt;mets:metsHdr&gt;
+### <span id="anchor-49"></span><span id="anchor-50"></span>16.1.1 Kontrola atributů v &lt;mets:metsHdr&gt;
 
 <td>Požadavek NSESSS, příloha 2, bod 1.2.</td>
 
@@ -1086,6 +1086,7 @@ hodnota je prázdný řetězec</td>
 </table>
 
 ## <span id="anchor-67"></span><span id="anchor-68"></span>17 Kontroly logických chyb obsahu xml dokumentu
+<td>Kapitola obsahuje podle pravidel uvedených v příloze č. 3, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <td><a href="#161-kontrola-zda-element-metsmets-obsahuje-dceřiný-element-metsmetshdr">16.1</a></td> kontrolou zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;.<td>
 
 <td>Kapitola obsahuje kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <a href="#171-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec>17.1</a>kontrolou zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;</td>
 
