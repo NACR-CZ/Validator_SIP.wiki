@@ -1074,7 +1074,7 @@ obsahovat neprázdnou hodnotu.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#kontroly-logických-chyb-obsahu-xml-dokumentu"><17></a></td>
+<td><a href="#17-kontroly-logických-chyb-obsahu-xml-dokumentu">17</a></td>
 </tr>
 <tr class="even">
 <td>Obsah elementu &lt;mets:name&gt; je prázdný</td>
@@ -1103,7 +1103,7 @@ hodnotu.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-71">19</a></td>
+<td><a href="#18-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
@@ -1126,9 +1126,9 @@ hodnotu.</td>
 </tbody>
 </table>
 
-## <span id="anchor-72"></span><span id="anchor-71"></span>Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
+## <span id="anchor-72"></span><span id="anchor-71"></span>18-Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
 
-Požadavek NSESSS, příloha 2, bod 1.6.
+<td>Požadavek NSESSS, příloha 2, bod 1.6.</td>
 
 <table>
 <tbody>
@@ -1138,7 +1138,7 @@ Požadavek NSESSS, příloha 2, bod 1.6.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-73">20</a></td>
+<td><a href="#19-SIP#element-metsmdwrap---kontrola-přítomnosti-atributů-a-jejich-hodnot">19</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:dmdSec&gt; neobsahuje dceřiný element
@@ -1147,7 +1147,7 @@ Požadavek NSESSS, příloha 2, bod 1.6.
 <td>424000</td>
 <td>Element &lt;mets:dmdSec&gt; neobsahuje dceřiný element
 &lt;mets:mdWrap&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:dmdSec&gt; obsahuje více než jeden dceřiný element
@@ -1156,12 +1156,12 @@ Požadavek NSESSS, příloha 2, bod 1.6.
 <td>424010</td>
 <td>Element &lt;mets:dmdSec&gt; obsahuje více než jeden dceřiný element
 &lt;mets:mdWrap&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-74"></span>Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a jejich hodnot
+## <span id="anchor-74"></span>19 Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a jejich hodnot
 
 Požadavek NSESSS, příloha 2, bod 1.7.
 
