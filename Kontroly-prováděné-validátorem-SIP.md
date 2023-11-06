@@ -1100,7 +1100,7 @@ hodnota je prázdný řetězec</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec">1.7.2</a></td>
+<td><a href="##172-kontrola-zda-element-metsdmdsec-obsahuje-právě-jeden-dceřiný-element-metsmdwrap">17.2</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element&lt;mets:dmdSec&gt;.</td>
@@ -1162,7 +1162,7 @@ hodnota je prázdný řetězec</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#172-kontrola-zda-element-metsdmdsec-obsahuje-právě-jeden-dceřiný-element-metsmdwrap">17.3.2</a></td>
+<td><a href="#1732-kontrola-atributu-othermdtype-zda-je-v-elementu-metsmdwrap-uveden-a-jeho-hodnota-je-nsesss">17.3.2</a></td>
 </tr>
 <tr class="even">
 <td>Atribut MDTYPEVERSION není v elementu &lt;mets:mdWrap&gt;
@@ -1185,7 +1185,7 @@ jeho hodnota není rovna "4.0".</td>
 </tbody>
 </table>
 
-### <span id="anchor-76"></span><span id="anchor-77"></span>Kontrola atributu OTHERMDTYPE, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "NSESSS"
+### <span id="anchor-76"></span><span id="anchor-77"></span>17.3.2 Kontrola atributu OTHERMDTYPE, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "NSESSS"
 
 <table>
 <tbody>
@@ -1195,7 +1195,7 @@ hodnota je "NSESSS"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>17.3.3</td>
+<td><a href="#1733kontrola-atributu-mdtype-zda-je-jeho-hodnota-other"</a>17.3.3</td>
 </tr>
 <tr class="even">
 <td>Atribut OTHERMDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
@@ -1216,7 +1216,7 @@ jeho hodnota není rovna "NSESSS".</td>
 </tbody>
 </table>
 
-### <span id="anchor-78"></span><span id="anchor-79"></span>Kontrola atributu MDTYPE, zda je jeho hodnota "OTHER"
+### <span id="anchor-78"></span><span id="anchor-79"></span>1.7.3.3 Kontrola atributu MDTYPE, zda je jeho hodnota "OTHER"
 
 <table>
 <tbody>
