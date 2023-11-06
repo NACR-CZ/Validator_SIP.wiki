@@ -392,7 +392,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 </tbody>
 </table>
 
-## <span id="anchor-21"></span><span id="anchor-22"></span>11   Kontrola, zda je deklarováno kódování (znaková sada) xml dokumentu v UTF-8
+## <span id="anchor-21"></span><span id="anchor-22"></span>11 Kontrola, zda je deklarováno kódování (znaková sada) xml dokumentu v UTF-8
 
 <td>Požadavek NSESSS 9.2.9</td>
 
