@@ -1,6 +1,6 @@
 # <span id="anchor"></span>Kontroly struktury SIP
 
-## <span id="anchor-1"></span><span id="anchor-2"></span>1   Kontrola, zda je posuzovaný SIP adresář nebo ZIP
+## <span id="anchor-1"></span><span id="anchor-2"></span>1 Kontrola, zda je posuzovaný SIP adresář nebo ZIP
 
 <td>Kontroluje se, zda má posuzovaný SIP podobu adresáře nebo je zabalen
 metodou ZIP.</td>
@@ -21,26 +21,26 @@ Požadavek NSESSS 9.2.11.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
+<td><a href="#7-kontrola-zda-není-použit-bom-byte-order-mark">7</td>
 </tr>
 <tr class="odd">
 <td>Posuzovaný SIP je ZIP</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
+<td><a href="#7-kontrola-zda-není-použit-bom-byte-order-mark">7</td>
 </tr>
 <tr class="even">
 <td>Posuzovaný SIP má jinou podobu</td>
 <td>chyba</td>
 <td>400110</td>
 <td>Předložený SIP nemá podobu adresáře nebo ZIP balíku.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-3"></span><span id="anchor-5"></span>2   Kontrola, zda lze ZIP rozbalit
+## <span id="anchor-3"></span><span id="anchor-5"></span>2 Kontrola, zda lze ZIP rozbalit
 
 <td>Kontroluje se, zda je došlý soubor typu zip. Zároveň se kontroluje, zda přípona souboru odpovídá formátu.</td>
 
@@ -58,19 +58,19 @@ Požadavek NSESSS 9.2.11.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
+<td><a href="#7-kontrola-zda-není-použit-bom-byte-order-mark">7</td>
 </tr>
 <tr class="odd">
 <td>ZIP se nepodařilo rozbalit</td>
 <td>chyba</td>
 <td>400120</td>
 <td>Soubor ZIP se nepodařilo rozbalit.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-6"></span><span id="anchor-7"></span>3   Kontrola, zda ZIP obsahuje právě jeden adresář
+## <span id="anchor-6"></span><span id="anchor-7"></span>3 Kontrola, zda ZIP obsahuje právě jeden adresář
 
 <td>Požadavek NSESSS 9.2.11.</td>
 
@@ -89,14 +89,14 @@ je shodné s názvem ZIP souboru</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#4---kontrola-zda-sip-obsahuje-soubor-metsxml">4</td>
+<td><a href="#4-kontrola-zda-sip-obsahuje-soubor-metsxml">4</td>
 </tr>
 <tr class="odd">
 <td>Zip po rozbalení neobsahuje právě jeden adresář</td>
 <td>chyba</td>
 <td>400130</td>
 <td>Obsah zip souboru není v jediném adresáři.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Zip po rozbalení obsahuje v kořeni právě jeden adresář, jehož jméno
@@ -105,12 +105,12 @@ není shodné s názvem ZIP souboru</td>
 <td>400140</td>
 <td>Jméno root adresáře v zip souboru musí být shodné se jménem zip
 souboru až na extenzi. Není tomu tak.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-8"></span>4   Kontrola, zda SIP obsahuje soubor mets.xml
+## <span id="anchor-8"></span>4 Kontrola, zda SIP obsahuje soubor mets.xml
 
 <td>Požadavek NSESSS 9.2.6.</td>
 
@@ -128,19 +128,19 @@ souboru až na extenzi. Není tomu tak.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#5---kontrola-zda-sip-obsahuje-mimo-podadresář-komponenty-jiný-soubor-než-metsxml">5</a></td>
+<td><a href="#5-kontrola-zda-sip-obsahuje-mimo-podadresář-komponenty-jiný-soubor-než-metsxml">5</a></td>
 </tr>
 <tr class="odd">
 <td>SIP neobsahuje mets.xml</td>
 <td>chyba</td>
 <td>400150</td>
 <td>Soubor mets.xml na očekávaném místě nebyl nalezen.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-9"></span>5   Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než mets.xml
+## <span id="anchor-9"></span>5 Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než mets.xml
 
 <td>Požadavek NSESSS 9.2.10.</td>
 
@@ -159,7 +159,7 @@ mets.xml</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#6---kontrola-zda-sip-obsahuje-pouze-jeden-podadresář-a-zda-se-jmenuje-komponenty">6</a></td>
+<td><a href="#6-kontrola-zda-sip-obsahuje-pouze-jeden-podadresář-a-zda-se-jmenuje-komponenty">6</a></td>
 </tr>
 <tr class="odd">
 <td>SIP obsahuje mimo podadresář komponenty jiný soubor než
@@ -168,12 +168,12 @@ mets.xml</td>
 <td>400160</td>
 <td>Na adresářové úrovni souboru mets.xml je jiný soubor nežli
 mets.xml.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-10"></span>6   Kontrola zda SIP obsahuje pouze jeden podadresář a zda se jmenuje komponenty
+## <span id="anchor-10"></span>6 Kontrola zda SIP obsahuje pouze jeden podadresář a zda se jmenuje komponenty
 
 <td>Požadavek NSESSS 9.2.10.</td>
 
@@ -191,14 +191,14 @@ mets.xml.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
+<td><a href="#7-kontrola-zda-není-použit-bom-byte-order-mark">7</td>
 </tr>
 <tr class="odd">
 <td>SIP obsahuje právě jeden podadresář komponenty</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#7---kontrola-zda-není-použit-bom-byte-order-mark">7</td>
+<td><a href="#7-kontrola-zda-není-použit-bom-byte-order-mark">7</td>
 </tr>
 <tr class="even">
 <td>SIP obsahuje jiný podadresář než komponenty</td>
@@ -206,14 +206,14 @@ mets.xml.</td>
 <td>400170</td>
 <td>Na adresářové úrovni souboru mets.xml je jiný adresář nežli
 komponenty.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
 # <span id="anchor"></span>Kontroly souboru mets.xml uvnitř SIP
 
-## <span id="anchor-11"></span><span id="anchor-12"></span>7   Kontrola, zda není použit BOM (Byte Order Mark)
+## <span id="anchor-11"></span><span id="anchor-12"></span>7 Kontrola, zda není použit BOM (Byte Order Mark)
 
 <td>Požadavek NSESSS 9.2.9.</td>
 
@@ -233,7 +233,7 @@ komponenty.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#8---zjištění-verze-nsesss-dle-xml">8</a></td>
+<td><a href="#8-zjištění-verze-nsesss-dle-xml">8</a></td>
 </tr>
 <tr class="odd">
 <td>Nalezen BOM</td>
@@ -241,12 +241,12 @@ komponenty.</td>
 <td>400310</td>
 <td>Nalezen BOM (Byte Order Mark). Dle NSeSSS (požadavek 9.2.9 ) je
 znakovou sadou souboru XML Unicode/UCS v kódování UTF 8 bez BOM.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-13"></span><span id="anchor-14"></span>8   Zjištění verze NSeSSS dle XML
+## <span id="anchor-13"></span><span id="anchor-14"></span>8 Zjištění verze NSeSSS dle XML
 
 <td>Zjišťuje se, zda je zaslaný SIP vytvořený dle verze 2, 3 či 4 NSESSS. Zjišťuje se výskyt řetězce xmlns:nsesss=“<http://www.mvcr.cz/nses>
 ss/v1“, xmlns:nsesss=“<http://www.mvcr.cz/nsesss/v2>“, xmlns:nsesss=“http://www.mvcr.cz/nsesss/v3“ v elementu &lt;mets:mets&gt;
@@ -259,14 +259,14 @@ nebo xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“.</td>
 <td>chyba</td>
 <td>400400</td>
 <td>Nepodařilo se načíst mets.xml jako textový soubor.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td></td>
 <td>chyba</td>
 <td>400410</td>
 <td>mets.xml neobsahuje element &lt;mets:mets&gt;.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>XML obsahuje řetězec
@@ -274,7 +274,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v1“</td>
 <td>chyba</td>
 <td>400420</td>
 <td>SIP je vytvořen dle verze 1 NSESSS, což není přípustné.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>XML obsahuje řetězec
@@ -284,7 +284,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v2“</td>
 <td>SIP je vytvořen dle verze 2 NSeSSS (VMV 64/2012), což není
 přípustné. Od 4. 7. 2018 musí být SIP tvořen dle aktuální verze NSeSSS
 (VMV 57/2017) nebo MV 42/2023).</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>XML obsahuje řetězec
@@ -300,7 +300,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#9---kontrola-délky-názvu-sip">9</a></td>
+<td><a href="#9-kontrola-délky-názvu-sip">9</a></td>
 </tr>
 <tr class="odd">
 <td>XML neobsahuje řetězec xmlns:nsesss=“http://www.mvcr.cz/nsesss/v1“,
@@ -310,12 +310,12 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>chyba</td>
 <td>400440</td>
 <td>Nepodařilo se zjistit verzi NSeSSS</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-15"></span>9   Kontrola délky názvu SIP
+## <span id="anchor-15"></span>9 Kontrola délky názvu SIP
 
 <td>SIP, že obsahuje pouze pouze písmena latinské abecedy bez diakritiky, čísla a znaky „\_“ (podtržítko) a „–“ (pomlčka) a jeho délka nepřekročí 64 znaků.<td>
 
@@ -335,7 +335,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#10---načtení-xml">10</a></td>
+<td><a href="#10-načtení-xml">10</a></td>
 </tr>
 <tr class="odd">
 <td>Název je delší než 64 znaků</td>
@@ -343,19 +343,19 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>400180</td>
 <td>Délka názvu SIP je delší než povolených 64 znaků (NSESSS
 9.2.12).</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Zip obsahuje znaky s diakritikou</td>
 <td>chyba</td>
 <td>400190</td>
 <td>Jméno názvu SIP obsahuje nepovolené znaky.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-19"></span><span id="anchor-20"></span>10   Načtení XML
+## <span id="anchor-19"></span><span id="anchor-20"></span>10 Načtení XML
 
 <td>Spolu s načtením dojde k validaci proti XSD. Pokud je ve schemaLocation správný odkaz, použijí se soubory z lokálního disku. V opačném případě se pokusí načíst soubory z odkazů.</td>
 
@@ -366,28 +366,28 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#11---kontrola-zda-je-deklarováno-kódování-znaková-sada-xml-dokumentu-v-utf-8">11</a></td>
+<td><a href="#11-kontrola-zda-je-deklarováno-kódování-znaková-sada-xml-dokumentu-v-utf-8">11</a></td>
 </tr>
 <tr class="even">
 <td>Timeout při načítání</td>
 <td>chyba</td>
 <td>400330</td>
 <td>Time out při čtení xml souboru.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>XML se nepodařilo načíst z důvodu chybné struktury XML</td>
 <td>chyba</td>
 <td>400450</td>
 <td>Nepodařilo se načíst xml z důvodu chybné struktury xml.</td>
-<<td><a href="#30---konec">30</a></td>
+<<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Nepodařilo se načíst XML</td>
 <td>chyba</td>
 <td>400310</td>
 <td>Nepodařilo se načíst XML</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -410,19 +410,19 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#12---kontrola-zda-xml-obsahuje-právě-jeden-kořenový-element">12</a></td>
+<td><a href="#12-kontrola-zda-xml-obsahuje-právě-jeden-kořenový-element">12</a></td>
 </tr>
 <tr class="odd">
 <td>Deklarováno je jiné kódování než UTF-8</td>
 <td>chyba</td>
 <td>400210</td>
 <td>V dokumentu je deklarována jiná znaková sada než UTF8.</td>
-<td><a href="#30---konec">30</a></td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-23"></span><span id="anchor-24"></span>12   Kontrola, zda XML obsahuje právě jeden kořenový element
+## <span id="anchor-23"></span><span id="anchor-24"></span>12 Kontrola, zda XML obsahuje právě jeden kořenový element
 
 <td>Požadavek NSESSS, příloha 2</td>
 
@@ -5192,13 +5192,13 @@ individuální posouzení archivářem.</td>
 </tbody>
 </table>
 
-# <span id="anchor-275"></span><span id="anchor-276"></span>28   Validace pro potřeby skartačního řízení
+# <span id="anchor-275"></span><span id="anchor-276"></span>28 Validace pro potřeby skartačního řízení
 
 > Samostatná validace pro potřeby skartačního řízení vypuštěna. Odchylky
 > od celé validace byly zapracovány do existujících testů.
 
-# <span id="anchor-277"></span><span id="anchor-267"></span>29   SIP je validní
+# <span id="anchor-277"></span><span id="anchor-267"></span>29 SIP je validní
 
-# <span id="anchor-278"></span><span id="anchor-4"></span>30   Konec
+# <span id="anchor-278"></span><span id="anchor-4"></span>30 Konec
 
 <td><a href="Home">Nahoru</a></td>
