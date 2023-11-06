@@ -823,7 +823,7 @@ případu.</td>
 
 # <span id="anchor-45"></span><span id="anchor-46"></span>16 Kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající
 
-<td>Kapitola obsahuje podle pravidel uvedených v příloze č. 3, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <td><a href="#161-kontroly-podle-pravidel-uvedených-v-příloze-č-2-jež-upravují-pravidla-uvedená-ve-schématu-metsxsd-a-další-kontroly-z-toho-vyplývající">16.1</a></td> kontrolou zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;.<td>
+<td>Kapitola obsahuje podle pravidel uvedených v příloze č. 3, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <td><a href="#161-kontrola-zda-element-metsmets-obsahuje-dceřiný-element-metsmetshdr">16.1</a></td> kontrolou zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;.<td>
 
 ## <span id="anchor-48"></span><span id="anchor-47"></span>16.1 Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;
 
@@ -931,7 +931,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#164-kontrola-atributu-role-že-jeho-hodnota-je-creator">16.1.4</a></td>
+<td><a href="#1614-kontrola-atributu-role-že-jeho-hodnota-je-creator">16.1.4</a></td>
 </tr>
 <tr class="odd">
 <td>V elementu &lt;mets:agent&gt; hodnota atributu TYPE není
@@ -1060,7 +1060,7 @@ hodnota je prázdný řetězec</td>
 </tbody>
 </table>
 
-## <span id="anchor-66"></span><span id="anchor-65"></span>16.8 Kontrola, zda element &lt;mets:name&gt; obsahuje hodnotu
+## <span id="anchor-66"></span><span id="anchor-65"></span>16.1.8 Kontrola, zda element &lt;mets:name&gt; obsahuje hodnotu
 
 <td>Element &lt;mets:name&gt; je dle NSESSS povinný a jako takový by měl
 obsahovat neprázdnou hodnotu.</td>
