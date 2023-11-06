@@ -1100,7 +1100,7 @@ hodnota je prázdný řetězec</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="##172-kontrola-zda-element-metsdmdsec-obsahuje-právě-jeden-dceřiný-element-metsmdwrap">17.2</a></td>
+<td><a href="#172-kontrola-zda-element-metsdmdsec-obsahuje-právě-jeden-dceřiný-element-metsmdwrap">17.2</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element&lt;mets:dmdSec&gt;.</td>
@@ -1264,7 +1264,7 @@ hodnota je "text/xml"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>17.4</td>
+<td><a href="174-kontrola-zda-element-metsmdwrap-obsahuje-právě-jeden-dceřiný-element-metsxmldata"></a>17.4</td>
 </tr>
 <tr class="even">
 <td>Atribut MIMETYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
@@ -1285,7 +1285,7 @@ hodnota není rovna "text/xml".</td>
 </tbody>
 </table>
 
-## <span id="anchor-82"></span><span id="anchor-83"></span>Kontrola, zda element &lt;mets:mdWrap&gt; obsahuje právě jeden dceřiný element &lt;mets:xmlData&gt;
+## <span id="anchor-82"></span><span id="anchor-83"></span>17.4 Kontrola, zda element &lt;mets:mdWrap&gt; obsahuje právě jeden dceřiný element &lt;mets:xmlData&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.8.
 
