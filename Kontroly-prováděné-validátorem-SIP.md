@@ -450,7 +450,7 @@ elementu &lt;ds:Object&gt;.</td>
 
 ## <span id="anchor-25"></span><span id="anchor-26"></span>13 Element &lt;mets:mets&gt; kontroly přítomnosti atributů a jejich hodnot
 
-<td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 13.1. Kontrola atributu xsi:schemaLocation<td>
+<td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 13_1 Kontrola atributu xsi:schemaLocation<td>
 
 ## <span id="anchor-27"></span><span id="anchor-28"></span>13_1 Kontrola atributu xsi:schemaLocation
 
@@ -515,7 +515,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_3-kontrola-atributu-xmlnsmets">13.3</a></td>
+<td><a href="#13_3-kontrola-atributu-xmlnsmets">13_3</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má jinou hodnotu</td>
@@ -555,7 +555,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_4-kontrola-atributu-xmlns:mets">13.4</a></td>
+<td><a href="#13_4-kontrola-atributu-xmlnstp">13_4</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má jinou hodnotu</td>
@@ -563,14 +563,14 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>410070</td>
 <td>Atribut xmlns:mets je uveden, ale nemá hodnotu
 "http://www.loc.gov/METS/"</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Atribut není uveden</td>
 <td>chyba</td>
 <td>410060</td>
 <td>Atribut xmlns:mets není v elementu &lt;mets:mets&gt; uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -588,7 +588,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13.5-kontrola-atributu-xmlns:xlink">13.5</a></td>
+<td><a href="#13_5-kontrola-atributu-xmlnsxlink">13_5</a></td>
 </tr>
 <tr class="even">
 <td>Atribut má jinou hodnotu</td>
@@ -607,7 +607,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-35"></span><span id="anchor-36"></span>13.5 Kontrola atributu xmlns:xlink
+## <span id="anchor-35"></span><span id="anchor-36"></span>13_5 Kontrola atributu xmlns:xlink
 
 <td>Atribut má mít hodnotu "<http://www.w3.org/1999/xlink>".</td>
 
@@ -621,6 +621,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td></td>
 <td></td>
 <td>13.6</td>
+<td><a href="#13_6-kontrola-atributu-xmlnlabel">13_6</a></td>
 </tr>
 <tr class="even">
 <td>Atribut má jinou hodnotu</td>
@@ -628,23 +629,21 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>410110</td>
 <td>Atribut xmlns:xlink je uveden, ale nemá hodnotu
 "http://www.w3.org/1999/xlink"</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut není uveden</td>
 <td>chyba</td>
 <td>410100</td>
 <td>Atribut xmlns:xlink není v elementu &lt;mets:mets&gt; uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-37"></span><span id="anchor-38"></span>Kontrola atributu LABEL
+## <span id="anchor-37"></span><span id="anchor-38"></span>13_6 Kontrola atributu LABEL
 
-> Atribut má mít hodnotu „Datový balíček pro provedení skartačního
-> řízení" nebo "Datový balíček pro předávání dokumentů a jejich metadat
-> do archivu" . Požadavek NSESSS, příloha č. 2, bod 1.1.
+<td>Atribut má mít hodnotu „Datový balíček pro provedení skartačního řízení" nebo "Datový balíček pro předávání dokumentů a jejich metadat do archivu". Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
 
 <table>
 <tbody>
@@ -654,7 +653,7 @@ metadat do archivu"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>13.7</td>
+<td><a href="#13_7-kontrola-atributu-objid">13_7</a></td>
 </tr>
 <tr class="even">
 <td>Atribut má hodnotu „Datový balíček pro provedení skartačního řízení"
@@ -662,7 +661,7 @@ a jedná o posouzení SIPu pro skartační řízení</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>13.7</td>
+<td><a href="#13_7-kontrola-atributu-objid">13_7</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má hodnotu „Datový balíček pro provedení skartačního řízení"
@@ -672,7 +671,7 @@ a jedná se o předání do archivu</td>
 <td>SIP je kontrolován jako SIP pro předání do archivu, podle hodnoty
 atributu LABEL je to skartační SIP (LABEL="Datový balíček pro provedení
 skartačního řízení").</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Atribut má jinou hodnotu</td>
@@ -681,19 +680,19 @@ skartačního řízení").</td>
 <td>Atribut LABEL je uveden, ale nemá hodnotu „Datový balíček pro
 provedení skartačního řízení" nebo "Datový balíček pro předávání
 dokumentů a jejich metadat do archivu"</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut není uveden</td>
 <td>chyba</td>
 <td>410160</td>
 <td>Atribut LABEL není v elementu &lt;mets:mets&gt; uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-39"></span><span id="anchor-40"></span>Kontrola atributu OBJID
+## <span id="anchor-39"></span><span id="anchor-40"></span>13_7 Kontrola atributu OBJID
 
 > OBJID identifikuje balíček SIP. Jde o jedinečný identifikátor balíčku
 > v rámci původce. Jeho konstrukce není předepsána.
