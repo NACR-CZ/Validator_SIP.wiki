@@ -931,7 +931,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#16.4-kontrola-atributu-role-že-jeho-hodnota-je-creator">16.4</a></td>
+<td><a href="#164-kontrola-atributu-role-že-jeho-hodnota-je-creator">16.4</a></td>
 </tr>
 <tr class="odd">
 <td>V elementu &lt;mets:agent&gt; hodnota atributu TYPE není
@@ -962,7 +962,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-59">17</a></td>
+<td><a href="#"165-kontrola-zda-element-metsmetshdr-obsahuje-právě-jeden-dceřiný-element-metsagent-s-atributy-typeorganization-a-rolecreator">16.5</a></td>
 </tr>
 <tr class="odd">
 <td>V elementu &lt;mets:agent&gt; hodnota atributu ROLE není rovna
@@ -976,7 +976,7 @@ uveden.</td>
 </tbody>
 </table>
 
-## <span id="anchor-60"></span><span id="anchor-59"></span>Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje právě jeden dceřiný element &lt;mets:agent&gt; s atributy TYPE=“ORGANIZATION“ a ROLE=“CREATOR“
+## <span id="anchor-60"></span><span id="anchor-59"></span>16.5 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje právě jeden dceřiný element &lt;mets:agent&gt; s atributy TYPE=“ORGANIZATION“ a ROLE=“CREATOR“
 
 <table>
 <tbody>
@@ -986,7 +986,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-61">18</a></td>
+<td><a href="#166-kontrola-zda-element-metsmetshdr-obsahuje-dceřiný-element-metsagent-s-atributy-typeindividual-a-rolecreator">16.6</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:metsHdr&gt; neobsahuje dceřiný element
@@ -995,12 +995,12 @@ uveden.</td>
 <td>422010</td>
 <td>Element &lt;mets:metsHdr&gt; neobsahuje dceřiný element
 &lt;mets:agent&gt; s atributy TYPE=“ORGANIZATION a ROLE=CREATOR</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-62"></span><span id="anchor-61"></span>Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje dceřiný element &lt;mets:agent&gt; s atributy TYPE=“INDIVIDUAL“ a ROLE=“CREATOR“
+## <span id="anchor-62"></span><span id="anchor-61"></span>16.6 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje dceřiný element &lt;mets:agent&gt; s atributy TYPE=“INDIVIDUAL“ a ROLE=“CREATOR“
 
 <table>
 <tbody>
@@ -1017,7 +1017,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>16.7</td>
+<td><a href="#167-kontrola-atributu-id-zda-je-v-elementu-metsagent-uveden-a-jeho-hodnota-není-prázdný-řetězec">16.7</td>
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:metsHdr&gt; neobsahuje dceřiný element
@@ -1031,7 +1031,7 @@ uveden.</td>
 </tbody>
 </table>
 
-## <span id="anchor-63"></span><span id="anchor-64"></span>Kontrola atributu ID, zda je v elementu &lt;mets:agent&gt; uveden a jeho hodnota není prázdný řetězec
+## <span id="anchor-63"></span><span id="anchor-64"></span>16.7 Kontrola atributu ID, zda je v elementu &lt;mets:agent&gt; uveden a jeho hodnota není prázdný řetězec
 
 <table>
 <tbody>
@@ -1047,7 +1047,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-65">18</a></td>
+<td><a href="#168-kontrola-zda-element-metsname-obsahuje-hodnotu">16.8</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut ID není v elementu &lt;mets:agent&gt; uveden.</td>
@@ -1055,17 +1055,17 @@ uveden.</td>
 <td>422050</td>
 <td>V elementu &lt;mets:agent&gt; není uveden atribut ID nebo jeho
 hodnota je prázdný řetězec</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-66"></span><span id="anchor-65"></span>Kontrola, zda element &lt;mets:name&gt; obsahuje hodnotu
+## <span id="anchor-66"></span><span id="anchor-65"></span>16.8 Kontrola, zda element &lt;mets:name&gt; obsahuje hodnotu
 
-Element &lt;mets:name&gt; je dle NSESSS povinný a jako takový by měl
-obsahovat neprázdnou hodnotu.
+<td>Element &lt;mets:name&gt; je dle NSESSS povinný a jako takový by měl
+obsahovat neprázdnou hodnotu.</td>
 
-Požadavek NSESSS, příloha 2, bod 1.4.
+<td>Požadavek NSESSS, příloha 2, bod 1.4.</td>
 
 <table>
 <tbody>
