@@ -1089,7 +1089,7 @@ hodnotu.</td>
 
 # <span id="anchor-67"></span><span id="anchor-68"></span>17 Kontroly logických chyb obsahu xml dokumentu
 
-<td>Kapitola obsahuje kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 17.1<td>
+<td>Kapitola obsahuje kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <a href="#171-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec>17.1</a></td>
 
 ## <span id="anchor-69"></span><span id="anchor-70"></span>17.1 Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;
 
@@ -1104,14 +1104,14 @@ hodnotu.</td>
 <td></td>
 <td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec>1.7.2</a></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
 &lt;mets:dmdSec&gt;.</td>
 <td>chyba</td>
 <td>423010</td>
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
 &lt;mets:dmdSec&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:mets&gt; obsahuje více než jeden dceřiný element
@@ -1120,7 +1120,7 @@ hodnotu.</td>
 <td>423020</td>
 <td>Element &lt;mets:mets&gt; obsahuje více než jeden dceřiný element
 &lt;mets:dmdSec&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
