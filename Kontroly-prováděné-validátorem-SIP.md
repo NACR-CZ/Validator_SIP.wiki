@@ -1103,7 +1103,7 @@ hodnotu.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec</a></td>
+<td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec<1.7.2></a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
@@ -1138,7 +1138,7 @@ hodnotu.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#1731-SIP#element-metsmdwrap---kontrola-přítomnosti-atributů-a-jejich-hodnot">1731</a></td>
+<td><a href="#1731-SIP#element-metsmdwrap---kontrola-přítomnosti-atributů-a-jejich-hodnot">17.3.1</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:dmdSec&gt; neobsahuje dceřiný element
