@@ -426,8 +426,8 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 
 <td>Požadavek NSESSS, příloha 2</td>
 
-Pakliže jde o elektronicky podepsaný XML soubor, posuzuje se až obsah
-elementu &lt;ds:Object&gt;.
+<td>Pakliže jde o elektronicky podepsaný XML soubor, posuzuje se až obsah
+elementu &lt;ds:Object&gt;.</td>
 
 <table>
 <tbody>
@@ -448,24 +448,22 @@ elementu &lt;ds:Object&gt;.
 </tbody>
 </table>
 
-# <span id="anchor-25"></span><span id="anchor-26"></span>Element &lt;mets:mets&gt; kontroly přítomnosti atributů a jejich hodnot
+## <span id="anchor-25"></span><span id="anchor-26"></span>13 Element &lt;mets:mets&gt; kontroly přítomnosti atributů a jejich hodnot
 
-> Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní
-> testování může skončit dvěma výsledky a zahajuje se testem 13.1
-> [Kontrola atributu xsi:schemaLocation](#anchor-27).
+<td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 13.1. Kontrola atributu xsi:schemaLocation<td>
 
-## <span id="anchor-27"></span><span id="anchor-28"></span>Kontrola atributu xsi:schemaLocation
+## <span id="anchor-27"></span><span id="anchor-28"></span>13.1 Kontrola atributu xsi:schemaLocation
 
-> Dle přílohy NSESSS č. 2, bod 1.1. má být hodnota atributu:
+<td>Dle přílohy NSESSS č. 2, bod 1.1. má být hodnota atributu:</td>
 
-> "<http://www.loc.gov/METS/>
-> <http://www.loc.gov/standards/mets/mets.xsd>
+<td>"<http://www.loc.gov/METS/></td>
+<td><http://www.loc.gov/standards/mets/mets.xsd></td>
 
-> <http://www.mvcr.cz/nsesss/v4>
-> <https://www.mvcr.cz/nsesss/v4/nsesss.xsd>
+<td><http://www.mvcr.cz/nsesss/v4><td>
+<td><https://www.mvcr.cz/nsesss/v4/nsesss.xsd></td>
 
-> http://www.mvcr.cz/nsesss/2023/log
-> <https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd>“
+<td>http://www.mvcr.cz/nsesss/2023/log<td>
+<td><https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd></td>
 
 <table>
 <tbody>
@@ -474,7 +472,7 @@ elementu &lt;ds:Object&gt;.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>13.2</td>
+<td><a href="#13.2-kontrola-atributu-xmlns:nsesss">13.2</a></td>
 </tr>
 <tr class="even">
 <td>SchemaLocation se liší.</td>
@@ -486,7 +484,7 @@ http://www.loc.gov/standards/mets/mets.xsd http://www.mvcr.cz/nsesss/v4
 http://www.mvcr.cz/nsesss/v4/nsesss.xsd
 http://www.mvcr.cz/nsesss/2023/log
 https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>SchemaLocation není uvedeno</td>
@@ -494,17 +492,15 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>410020</td>
 <td>Atribut xsi:schemaLocation není v elementu &lt;mets:mets&gt;
 uveden</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-29"></span><span id="anchor-30"></span>Kontrola atributu xmlns:nsesss
+## <span id="anchor-29"></span><span id="anchor-30"></span>13.2 Kontrola atributu xmlns:nsesss
 
-> Atribut má mít hodnotu
-> "[http://www.mvcr.cz/nsesss/v4](https://www.mvcr.cz/nsesss/v4)".
-
-> Požadavek NSESSS, příloha č. 2, bod 1.1.
+<td>Atribut má mít hodnotu: "[http://www.mvcr.cz/nsesss/v4](https://www.mvcr.cz/nsesss/v4)".</td>
+<td>Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
 
 <table>
 <tbody>
@@ -520,7 +516,7 @@ uveden</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>13.3</td>
+<td><a href="#13.3-kontrola-atributu-xmlns:mets">13.3</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má jinou hodnotu</td>
@@ -528,23 +524,23 @@ uveden</td>
 <td>410050</td>
 <td>Atribut xmlns:nsesss je uveden, ale nemá hodnotu
 "http://www.mvcr.cz/nsesss/v4"</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Atribut není uveden</td>
 <td>chyba</td>
 <td>410040</td>
 <td>Atribut xmlns:nsesss není v elementu &lt;mets:mets&gt; uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-31"></span><span id="anchor-32"></span>Kontrola atributu xmlns:mets
+## <span id="anchor-31"></span><span id="anchor-32"></span>13.3 Kontrola atributu xmlns:mets
 
-> Atribut má mít hodnotu "<http://www.loc.gov/METS/>".
+<td>Atribut má mít hodnotu "<http://www.loc.gov/METS/>".</td>
 
-> Požadavek NSESSS, příloha č. 2, bod 1.1.
+<td>Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
 
 <table>
 <tbody>
@@ -560,7 +556,7 @@ uveden</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>13.4</td>
+<td><a href="#13.4-kontrola-atributu-xmlns:mets">13.4</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má jinou hodnotu</td>
@@ -580,7 +576,7 @@ uveden</td>
 </tbody>
 </table>
 
-## <span id="anchor-33"></span><span id="anchor-34"></span>Kontrola atributu xmlns:tp
+## <span id="anchor-33"></span><span id="anchor-34"></span>13.4 Kontrola atributu xmlns:tp
 
 > Atribut má mít hodnotu " <http://www.mvcr.cz/nsesss/2023/log>".
 
@@ -593,7 +589,7 @@ uveden</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>13.5</td>
+<td><a href="#13.5-kontrola-atributu-xmlns:xlink">13.5</a></td>
 </tr>
 <tr class="even">
 <td>Atribut má jinou hodnotu</td>
@@ -601,23 +597,22 @@ uveden</td>
 <td>410150</td>
 <td>Atribut xmlns:tp je uveden, ale nemá hodnotu
 "http://www.mvcr.cz/nsesss/2023/log"</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut není uveden</td>
 <td>chyba</td>
 <td>410140</td>
 <td>Atribut xmlns:tp není v elementu &lt;mets:mets&gt; uveden.</td>
-<td>34</td>
-</tr>
+<td><a href="#30-konec">30</a></td></tr>
 </tbody>
 </table>
 
-## <span id="anchor-35"></span><span id="anchor-36"></span>Kontrola atributu xmlns:xlink
+## <span id="anchor-35"></span><span id="anchor-36"></span>13.5 Kontrola atributu xmlns:xlink
 
-> Atribut má mít hodnotu "<http://www.w3.org/1999/xlink>".
+<td>Atribut má mít hodnotu "<http://www.w3.org/1999/xlink>".</td>
 
-> Požadavek NSESSS, příloha č. 2,bod 1.1.
+<td>Požadavek NSESSS, příloha č. 2,bod 1.1.</td>
 
 <table>
 <tbody>
@@ -1118,7 +1113,7 @@ Požadavek NSESSS, příloha 2, bod 1.6.
 <tbody>
 <tr class="odd">
 <td>Element &lt;mets:mets&gt; obsahuje jeden dceřiný element
-&lt;mets:dmdSec&gt; </td>
+&lt;mets:dmdSec&gt;</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
@@ -1126,11 +1121,11 @@ Požadavek NSESSS, příloha 2, bod 1.6.
 </tr>
 <tr class="even">
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
-&lt;mets:dmdSec&gt;. </td>
+&lt;mets:dmdSec&gt;.</td>
 <td>chyba</td>
 <td>423010</td>
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
-&lt;mets:dmdSec&gt;. </td>
+&lt;mets:dmdSec&gt;.</td>
 <td>34</td>
 </tr>
 <tr class="odd">
@@ -1169,7 +1164,7 @@ Požadavek NSESSS, příloha 2, bod 1.6.
 <td>34</td>
 </tr>
 <tr class="odd">
-<td>‍Element &lt;mets:dmdSec&gt; obsahuje více než jeden dceřiný element
+<td>Element &lt;mets:dmdSec&gt; obsahuje více než jeden dceřiný element
 &lt;mets:mdWrap&gt;</td>
 <td>chyba</td>
 <td>424010</td>
@@ -1180,7 +1175,7 @@ Požadavek NSESSS, příloha 2, bod 1.6.
 </tbody>
 </table>
 
-## <span id="anchor-74"></span>Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a jejich hodnot 
+## <span id="anchor-74"></span>Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a jejich hodnot
 
 Požadavek NSESSS, příloha 2, bod 1.7.
 
@@ -1268,7 +1263,7 @@ je "OTHER"</td>
 <td>17.3.4</td>
 </tr>
 <tr class="odd">
-<td>‍Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden</td>
+<td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden</td>
 <td>chyba</td>
 <td>424060</td>
 <td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
@@ -1299,10 +1294,10 @@ hodnota je "text/xml"</td>
 <td>17.4</td>
 </tr>
 <tr class="even">
-<td>Atribut MIMETYPE není v elementu &lt;mets:mdWrap&gt; uveden. </td>
+<td>Atribut MIMETYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
 <td>chyba</td>
 <td>424080</td>
-<td>Atribut MIMETYPE není v elementu &lt;mets:mdWrap&gt; uveden. </td>
+<td>Atribut MIMETYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
 <td>34</td>
 </tr>
 <tr class="odd">
@@ -1348,7 +1343,7 @@ Požadavek NSESSS, příloha 2, bod 1.8.
 <td>34</td>
 </tr>
 <tr class="even">
-<td>‍Element &lt;mets:mdWrap&gt; obsahuje více než jeden dceřiný element
+<td>Element &lt;mets:mdWrap&gt; obsahuje více než jeden dceřiný element
 &lt;mets:xmlData&gt;.</td>
 <td>chyba</td>
 <td>425010</td>
@@ -1516,7 +1511,7 @@ Požadavek NSESSS, příloha 2, bod 1.11
 </tr>
 <tr class="even">
 <td>Element &lt;mets:digiprovMD&gt; obsahuje jeden dceřiný element
-&lt;mets:mdWrap&gt;. </td>
+&lt;mets:mdWrap&gt;.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
@@ -1524,20 +1519,20 @@ Požadavek NSESSS, příloha 2, bod 1.11
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:digiprovMD&gt; neobsahuje dceřiný element
-&lt;mets:mdWrap&gt;. </td>
+&lt;mets:mdWrap&gt;.</td>
 <td>chyba</td>
 <td>432000</td>
 <td>Element &lt;mets:digiprovMD&gt; neobsahuje dceřiný element
-&lt;mets:mdWrap&gt;. </td>
+&lt;mets:mdWrap&gt;.</td>
 <td>34</td>
 </tr>
 <tr class="even">
-<td>‍Element &lt;mets:digiprovMD&gt; obsahuje více než jeden dceřiný
-element &lt;mets:mdWrap&gt;. </td>
+<td>Element &lt;mets:digiprovMD&gt; obsahuje více než jeden dceřiný
+element &lt;mets:mdWrap&gt;.</td>
 <td>chyba</td>
 <td>432010</td>
 <td>Element &lt;mets:digiprovMD&gt; obsahuje více než jeden dceřiný
-element &lt;mets:mdWrap&gt;. </td>
+element &lt;mets:mdWrap&gt;.</td>
 <td>34</td>
 </tr>
 </tbody>
@@ -1564,11 +1559,11 @@ jeho hodnota je "4.0".</td>
 </tr>
 <tr class="odd">
 <td>Atribut MDTYPEVERSION není v elementu &lt;mets:mdWrap&gt;
-uveden. </td>
+uveden.</td>
 <td>chyba</td>
 <td>432020</td>
 <td>Atribut MDTYPEVERSION není v elementu &lt;mets:mdWrap&gt;
-uveden. </td>
+uveden.</td>
 <td>34</td>
 </tr>
 <tr class="even">
@@ -1597,20 +1592,20 @@ hodnota je "TP".</td>
 </tr>
 <tr class="even">
 <td>Atribut OTHERMDTYPE není v elementu &lt;mets:mdWrap&gt;
-uveden. </td>
+uveden.</td>
 <td>chyba</td>
 <td>432040</td>
 <td>Atribut OTHERMDTYPE není v elementu &lt;mets:mdWrap&gt;
-uveden. </td>
+uveden.</td>
 <td>34</td>
 </tr>
 <tr class="odd">
 <td>Atribut OTHERMDTYPE je v elementu &lt;mets:mdWrap&gt; uveden, ale
-jeho hodnota není rovna "TP". </td>
+jeho hodnota není rovna "TP".</td>
 <td>chyba</td>
 <td>432050</td>
 <td>Atribut OTHERMDTYPE je v elementu &lt;mets:mdWrap&gt; uveden, ale
-jeho hodnota není rovna "TP". </td>
+jeho hodnota není rovna "TP".</td>
 <td>34</td>
 </tr>
 </tbody>
@@ -1636,7 +1631,7 @@ je "OTHER".</td>
 <td>18.3.4</td>
 </tr>
 <tr class="odd">
-<td>‍Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
+<td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
 <td>chyba</td>
 <td>432060</td>
 <td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
@@ -1804,11 +1799,11 @@ Požadavek NSESSS, příloha 2, body 1.14 a 1.15
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:fileGrp&gt; musí obsahovat alespoň jeden dceřiný
-element &lt;mets:file&gt;. </td>
+element &lt;mets:file&gt;.</td>
 <td>chyba</td>
 <td>441010</td>
 <td>Element &lt;mets:fileGrp&gt; musí obsahovat alespoň jeden dceřiný
-element &lt;mets:file&gt;. </td>
+element &lt;mets:file&gt;.</td>
 <td>34</td>
 </tr>
 </tbody>
@@ -1827,7 +1822,7 @@ element &lt;mets:file&gt;. </td>
 </tr>
 <tr class="even">
 <td>Atribut ID je v elementu &lt;mets:file&gt; uveden a jeho hodnota
-odpovídá hodnotě atributu FILEID v elementu &lt;mets:fptr&gt;. </td>
+odpovídá hodnotě atributu FILEID v elementu &lt;mets:fptr&gt;.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
@@ -1836,7 +1831,7 @@ odpovídá hodnotě atributu FILEID v elementu &lt;mets:fptr&gt;. </td>
 <tr class="odd">
 <td>Atribut ID je v elementu &lt;mets:file&gt; uveden a jeho hodnota
 neodpovídá žádné hodnotě atributu FILEID v elementech
-&lt;mets:fptr&gt;. </td>
+&lt;mets:fptr&gt;.</td>
 <td>chyba</td>
 <td>441015</td>
 <td>Atribut ID elementu &lt;mets:file&gt; neodpovídá žádnému atributu
@@ -1856,7 +1851,7 @@ odpovídat hodnota atributu ID právě jednoho elementu
 <tbody>
 <tr class="odd">
 <td>Atribut DMDID je v elementu &lt;mets:file&gt; uveden a jeho hodnota
-odpovídá hodnotě atributu ID v elementu &lt;nsesss:Komponenta&gt;. </td>
+odpovídá hodnotě atributu ID v elementu &lt;nsesss:Komponenta&gt;.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
@@ -1865,7 +1860,7 @@ odpovídá hodnotě atributu ID v elementu &lt;nsesss:Komponenta&gt;. </td>
 <tr class="even">
 <td>Atribut DMDID je v elementu &lt;mets:file&gt; uveden a jeho hodnota
 neodpovídá hodnotě atributu ID v
-elementech&lt;nsesss:Komponenta&gt;. </td>
+elementech&lt;nsesss:Komponenta&gt;.</td>
 <td>chyba</td>
 <td>441050</td>
 <td>Atribut DMDID elementu &lt;mets:file&gt; neodpovídá žádnému z
@@ -1874,7 +1869,7 @@ atributu ID elementů &lt;nsesss:Komponenta&gt;.</td>
 </tr>
 <tr class="odd">
 <td>Atribut DMDID několika elementů &lt;mets:file&gt; je rovno stejné
-hodnotě ID &lt;nsesss:Komponenta&gt;. </td>
+hodnotě ID &lt;nsesss:Komponenta&gt;.</td>
 <td>chyba</td>
 <td>441055</td>
 <td>Atributy DMDID = ... několika elementů &lt;mets:file&gt; jsou rovny
@@ -1918,7 +1913,7 @@ hodnota odpovídá povoleným hodnotám.</td>
 </tr>
 <tr class="even">
 <td>Atribut MIMETYPE je v elementu &lt;mets:file&gt; uveden a jeho
-hodnota neodpovídá povoleným hodnotám </td>
+hodnota neodpovídá povoleným hodnotám.</td>
 <td>chyba</td>
 <td>441030</td>
 <td>Atribut MIMETYPE elementu &lt;mets:file&gt; neodpovídá žádnému ze
@@ -1947,7 +1942,7 @@ existuje..</td>
 <tbody>
 <tr class="odd">
 <td>Atribut CHECKSUMTYPE je v elementu &lt;mets:file&gt; uveden a jeho
-hodnota je SHA-256 nebo SHA-512. </td>
+hodnota je SHA-256 nebo SHA-512.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
@@ -2209,10 +2204,10 @@ Zakázané sekvence: ../, ./, //
 <td><a href="#anchor-133">31</a></td>
 </tr>
 <tr class="even">
-<td>‍Atribut LOCTYPE není uveden.</td>
+<td>Atribut LOCTYPE není uveden.</td>
 <td>chyba</td>
 <td>443010</td>
-<td>‍Atribut LOCTYPE není uveden.</td>
+<td>Atribut LOCTYPE není uveden.</td>
 <td>34</td>
 </tr>
 <tr class="odd">
@@ -2416,7 +2411,7 @@ Požadavek NSESSS, příloha 2, bod 1.1
 <td><a href="#anchor-144">33</a></td>
 </tr>
 <tr class="odd">
-<td>‍Element &lt;mets:mets&gt; neobsahuje dceřiný element
+<td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
 &lt;mets:structMap&gt;</td>
 <td>chyba</td>
 <td>451000</td>
@@ -2472,7 +2467,7 @@ hodnotě ID objektu v části &lt;dmdSec&gt;.</td>
 <td>34</td>
 </tr>
 <tr class="even">
-<td>Element &lt;mets:div&gt; neobsahuje atribut DMDID. </td>
+<td>Element &lt;mets:div&gt; neobsahuje atribut DMDID.</td>
 <td>chyba</td>
 <td>451020</td>
 <td>Element &lt;mets:div&gt; neobsahuje atribut DMDID.</td>
@@ -2523,7 +2518,7 @@ hodnotě ID amdSecu.</td>
 <td>34</td>
 </tr>
 <tr class="odd">
-<td>Element &lt;mets:div&gt; neobsahuje atribut ADMID. </td>
+<td>Element &lt;mets:div&gt; neobsahuje atribut ADMID./td>
 <td>chyba</td>
 <td>451040</td>
 <td>Element &lt;mets:div&gt; neobsahuje atribut ADMID.</td>
@@ -2556,7 +2551,7 @@ Požadavek NSESSS, příloha 2, bod 1.18
 <td>Element &lt;mets:div&gt; neobsahuje atribut TYPE.</td>
 <td>chyba</td>
 <td>451060</td>
-<td>Element &lt;mets:div&gt; neobsahuje atribut TYPE. </td>
+<td>Element &lt;mets:div&gt; neobsahuje atribut TYPE.</td>
 <td>34</td>
 </tr>
 <tr class="odd">
@@ -2656,10 +2651,10 @@ jediného elementu &lt;mets:file&gt;</td>
 <td>34</td>
 </tr>
 <tr class="odd">
-<td>Element &lt;mets:fptr&gt; neobsahuje atribut FILEID. </td>
+<td>Element &lt;mets:fptr&gt; neobsahuje atribut FILEID.</td>
 <td>chyba</td>
 <td>451080</td>
-<td>Element &lt;mets:fptr&gt; neobsahuje atribut FILEID. </td>
+<td>Element &lt;mets:fptr&gt; neobsahuje atribut FILEID.</td>
 <td>34</td>
 </tr>
 </tbody>
@@ -2675,7 +2670,7 @@ Zejména podle § 65 odst. 1 Zákona; NSESSS, body 1.19, 1.37, 1.39, 1.47,
 <tr class="odd">
 <td>Zanoření elementů &lt;mets:div&gt; dle atributu TYPE a elementů
 &lt;mets:fptr&gt; v sekci &lt;mets:structMap&gt; odpovídá Národnímu
-standardu. </td>
+standardu.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
@@ -2683,20 +2678,20 @@ standardu. </td>
 </tr>
 <tr class="even">
 <td>Hodnota atributu TYPE dceřiného elementu &lt;mets:div&gt; elementu
-&lt;mets:structMap&gt; není rovna "spisový plán". </td>
+&lt;mets:structMap&gt; není rovna "spisový plán".</td>
 <td>chyba</td>
 <td>452010</td>
 <td>Hodnota atributu TYPE dceřiného elementu &lt;mets:div&gt; elementu
-&lt;mets:structMap&gt; není rovna "spisový plán". </td>
+&lt;mets:structMap&gt; není rovna "spisový plán".</td>
 <td>34</td>
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:div&gt; s atributem TYPE="spisový plán" neobsahuje
-žádný dceřiný element. </td>
+žádný dceřiný element.</td>
 <td>chyba</td>
 <td>452020</td>
 <td>Element &lt;mets:div&gt; s atributem TYPE="spisový plán" neobsahuje
-žádný dceřiný element. </td>
+žádný dceřiný element.</td>
 <td>34</td>
 </tr>
 <tr class="even">
@@ -2775,11 +2770,11 @@ element jiného typu než &lt;mets:div&gt;.</td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:div&gt; s atributem TYPE="typový spis" neobsahuje
-žádný dceřiný element. </td>
+žádný dceřiný element.</td>
 <td>chyba</td>
 <td>452110</td>
 <td>Element &lt;mets:div&gt; s atributem TYPE="typový spis" neobsahuje
-žádný dceřiný element. </td>
+žádný dceřiný element.</td>
 <td>34</td>
 </tr>
 <tr class="odd">
@@ -2895,7 +2890,7 @@ dceřiný element jiného typu než &lt;mets:fptr&gt;.</td>
 
 # <span id="anchor-156"></span><span id="anchor-157"></span>Kontrola, zda element &lt;nsesss:Dokument&gt;, jehož předkem je element &lt;nsesss:Spis&gt; nebo &lt;nsesss:Dil&gt; neobsahuje v sekci &lt;nsesss:Trideni&gt; element &lt;nsesss:MaterskeEntity&gt;
 
-Požadavek NSESSS, příloha 2, komentář k prvku MaterskeEntity: Prvek je
+Požadavek NSESSS, příloha 2, komentář k prvku MaterskeEntity: Prvek je
 povinný pouze v případě, že je entita "dokument" použita jako základní
 entita.
 
@@ -2921,13 +2916,13 @@ entita.
 <td>Element &lt;nsesss:Dokument&gt;, jehož předkem je element
 &lt;nsesss:Spis&gt; nebo &lt;nsesss:Dil&gt;, obsahuje v sekci
 &lt;nsesss:Trideni&gt; element &lt;nsesss:MaterskeEntity&gt;. Hodnota
-atributu ID elementu &lt;nsesss:Dokument&gt; je ... </td>
+atributu ID elementu &lt;nsesss:Dokument&gt; je ...</td>
 <td>chyba</td>
 <td>453010</td>
 <td>Element &lt;nsesss:Dokument&gt;, jehož předkem je element
 &lt;nsesss:Spis&gt; nebo &lt;nsesss:Dil&gt;, obsahuje v sekci
 &lt;nsesss:Trideni&gt; element &lt;nsesss:MaterskeEntity&gt;. Hodnota
-atributu ID elementu &lt;nsesss:Dokument&gt; je ... </td>
+atributu ID elementu &lt;nsesss:Dokument&gt; je ...</td>
 <td>34</td>
 </tr>
 </tbody>
@@ -2941,7 +2936,7 @@ atributu ID elementu &lt;nsesss:Dokument&gt; je ... </td>
 <td>Část spisového plánu od entity spisový plán po entitu dokument
 uvedená v sekci &lt;mets:structMap&gt; se shoduje s částí spisového
 plánu uvedeného ve jmenném prostoru nsesss v sekci
-&lt;mets:dmdSec&gt;. </td>
+&lt;mets:dmdSec&gt;.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
@@ -2974,14 +2969,14 @@ v části structMap není.</td>
 atributem ID=... s podřízeným element em &lt;nsesss:...&gt; s atributem
 ID=... v části dmdSec není, element &lt;mets:div&gt; s atributy TYPE=...
 a DMDID=... s podřízeným element em &lt;mets:div&gt; s atributy TYPE=...
-a DMDID=... v části structMap je. </td>
+a DMDID=... v části structMap je.</td>
 <td>chyba</td>
 <td>454030</td>
 <td>Nesoulad mezi dmdSec a structMap. Element &lt;nsesss:...&gt; s
 atributem ID=... s podřízeným element em &lt;nsesss:...&gt; s atributem
 ID=... v části dmdSec není, element &lt;mets:div&gt; s atributy TYPE=...
 a DMDID=... s podřízeným element em &lt;mets:div&gt; s atributy TYPE=...
-a DMDID=... v části structMap je. </td>
+a DMDID=... v části structMap je.</td>
 <td>34</td>
 </tr>
 <tr class="odd">
@@ -2989,14 +2984,14 @@ a DMDID=... v části structMap je. </td>
 atributem ID=... s podřízeným elementem &lt;nsesss:...&gt; s atributem
 ID=... v části dmdSec je, element &lt;mets:div&gt; s atributy TYPE=... a
 DMDID=... s podřízeným elementem &lt;mets:div&gt; s atributy TYPE=... a
-DMDID=... v části structMap není. </td>
+DMDID=... v části structMap není.</td>
 <td>chyba</td>
 <td>454040</td>
 <td>Nesoulad mezi dmdSec a structMap. Element &lt;nsesss:...&gt; s
 atributem ID=... s podřízeným elementem &lt;nsesss:...&gt; s atributem
 ID=... v části dmdSec je, element &lt;mets:div&gt; s atributy TYPE=... a
 DMDID=... s podřízeným elementem &lt;mets:div&gt; s atributy TYPE=... a
-DMDID=... v části structMap není. </td>
+DMDID=... v části structMap není.</td>
 <td>34</td>
 </tr>
 </tbody>
@@ -3155,7 +3150,7 @@ hodnotu.</td>
 
 > U každého identifikátoru by měl být vyplněn zdroj.
 
-Požadavek NSESSS, Příloha 2, komentář k atributu &lt;zdroj&gt;:
+Požadavek NSESSS, Příloha 2, komentář k atributu &lt;zdroj&gt;:
 *„Povinný prvek pro zaznamenání názvu zdroje identifikátoru. V případě
 identifikace entit nebo některých objektů je zdrojem ERMS, v případě
 identifikace subjektů může být zdrojem například rodné číslo, klientské
@@ -3364,8 +3359,8 @@ Požadavek NSESSS, příloha 2 (ManipulaceDokumentu/UkladaciJednotka )
 
 ## <span id="anchor-179"></span>Kontrola umístění u spisu
 
-Pokud jsou ve spisu analogové dokumenty, v části
-Spis/EvidencniUdaje/Manipulace se v prvku &lt;nsesss: Umisteni“&gt;
+Pokud jsou ve spisu analogové dokumenty, v části
+Spis/EvidencniUdaje/Manipulace se v prvku &lt;nsesss: Umisteni“&gt;
 uvádí údaj o ukládací jednotce pro spis.
 
 Požadavek Vyhlášky 259/2012 SB. § 12 odst. 6 písm. i); NSESSS, bod.
@@ -3394,7 +3389,7 @@ Kontrola se provádí pouze, pokud jsou ve spisu analogové dokumenty.
 <td>následující krok</td>
 </tr>
 <tr class="even">
-<td>Prvek &lt;Umisteni&gt; je v hierarchii
+<td>Prvek &lt;Umisteni&gt; je v hierarchii
 Spis/evidencniUdaje/Manipulace uveden a je vyplněn </td>
 <td>v pořádku</td>
 <td></td>
@@ -4517,8 +4512,8 @@ Element &lt;nsesss:JednoduchySpisovyZnak&gt; a nesmí být prázdný.
 <td>Element &lt;nsesss:JednoduchySpisovyZnak&gt; není vyplněn.</td>
 <td>chyba</td>
 <td>476030</td>
-<td>Některá z entit nemá uvedený jednoduchý spisový znak (některý
-z elementů &lt;nsesss:JednoduchySpisovyZnak&gt; není vyplněn).</td>
+<td>Některá z entit nemá uvedený jednoduchý spisový znak (některý
+z elementů &lt;nsesss:JednoduchySpisovyZnak&gt; není vyplněn).</td>
 <td>34</td>
 </tr>
 </tbody>
@@ -4710,7 +4705,7 @@ nebo dokumenty.</td>
 <td><a href="#anchor-4">75</a></td>
 </tr>
 <tr class="even">
-<td>‍Ve věcné skupině jsou typové spisy a není označena tagem
+<td>Ve věcné skupině jsou typové spisy a není označena tagem
 &lt;UrcenoProTypoveSpisy&gt;</td>
 <td>chyba</td>
 <td>nová</td>
@@ -4964,17 +4959,17 @@ hodnotou atributu „poradi“ a různými hodnotami atributu
 ## <span id="anchor-272"></span>Forma uchování a identifikace Výstupních datových formátů
 
 Nejedná-li se o formu uchování „*kontejner*“ nebo „*digitalizát*“
-nejnovější verze komponenty digitálního dokumentu v SIP musí být ve
+nejnovější verze komponenty digitálního dokumentu v SIP musí být ve
 výstupním datovém formátu, pokud je stanoven (srv. Formátová pravidla
-NA), a musí být označena formou uchování jako „*Originál*“ nebo
+NA), a musí být označena formou uchování jako „*Originál*“ nebo
 „*Originál ve výstupním datovém formátu*“.
 
 Jedná-li se o formu uchování „*kontejner*“, pak musí být v dokumentu
 přítomna alespoň jedna další komponenta s jiným pořadím (NSESSS, bod
 2.4.3). (Z kontejneru musí být vždy samostatně zpracovány všechny
 komponenty). Nejnovější verze této další komponenty/komponent
-digitálního dokumentu v SIP musí být ve výstupním datovém formátu, pokud
-je stanoven (srv. Formátová pravidla NA), a musí být označena/označeny
+digitálního dokumentu v SIP musí být ve výstupním datovém formátu, pokud
+je stanoven (srv. Formátová pravidla NA), a musí být označena/označeny
 formou uchování jako „*Originál*“ nebo „*Originál ve výstupním datovém
 formátu*“.
 
@@ -4992,7 +4987,7 @@ Není-li „*Originál*“ ve výstupním datovém formátu, musí existovat
 „*Originál ve výstupním datovém formátu*“.
 
 Jestliže je „*Originál*“ ve výstupním datovém formátu, nemusí být
-přidána verze s formou uchování „*Originál ve výstupním datovém
+přidána verze s formou uchování „*Originál ve výstupním datovém
 formátu*“.
 
 „*Koncept*“ nemusí být ve výstupním datovém formátu.
@@ -5010,9 +5005,9 @@ Odpovídá Formátovým pravidlům = tzn. ve Formátových pravidlech je
 alespoň v jednom ze sloupců „Výstupní formát“ nebo „Výstupní formát
 alternativně“ označeno jako výstupní datový formát nebo možno ponechat.
 
-Neodpovídá Formátovým pravidlům =  tzn. ve Formátových pravidlech je ve
+Neodpovídá Formátovým pravidlům, tzn. ve Formátových pravidlech je ve
 všech sloupcích „Výstupní formát“ a „Výstupní formát alternativně“,
-pokud jsou vyplněny,  uveden odkaz na odstavec §23 vyhlášky 259/2012
+pokud jsou vyplněny, uveden odkaz na odstavec §23 vyhlášky 259/2012
 Sb., podle nějž je nutné daný formát převést na výstupní datový formát;
 nebo je uveden jiný doporučený formát; nebo je vyžadováno rozbalení a
 poté převedení jednotlivých komponent.
@@ -5052,7 +5047,7 @@ formát (srv. Formátová pravidla NA)</td>
 <td>34</td>
 </tr>
 <tr class="odd">
-<td>‍Komponenta má formu uchování „<em>kontejner</em>“ a v dokumentu je
+<td>Komponenta má formu uchování „<em>kontejner</em>“ a v dokumentu je
 alespoň jedna další komponenta s jiným pořadím, formou uchování
 „<em>Originál</em>“ nebo „<em>Originál ve výstupním datovém
 formátu</em>“</td>
@@ -5063,7 +5058,7 @@ formátu</em>“</td>
 odkazu nenalezen</a></td>
 </tr>
 <tr class="even">
-<td>‍‍Komponenta má formu uchování „<em>kontejner</em>“ a v dokumentu není
+<td>Komponenta má formu uchování „<em>kontejner</em>“ a v dokumentu není
 alespoň jedna další komponenta s jiným pořadím, formou uchování
 „<em>Originál</em>“ nebo „<em>Originál ve výstupním datovém
 formátu</em>“</td>
@@ -5134,11 +5129,11 @@ NA se stejným "poradi" a formou uchování „originál“ nebo „originál ve
 výstupním datovém formátu" v dokumentu není.</p>
 <p>identifikovaný formát/očekávaný formát</p>
 <p>popř.</p>
-<p>Komponentu …., poradi = ... nutno rozbalit. </p></td>
+<p>Komponentu …., poradi = ... nutno rozbalit.</p></td>
 <td>34</td>
 </tr>
 <tr class="even">
-<td>‍Hodnota atributu &lt;forma_uchovani&gt; je „<em>digitalizát“,</em>
+<td>Hodnota atributu &lt;forma_uchovani&gt; je „<em>digitalizát“,</em>
 příslušný soubor neodpovídá Formátovým pravidlům a k dané komponentě
 existuje vyšší verze s &lt;formou_uchování&gt; <em>digitalizát</em> nebo
 <em>Originál ve výstupním datovém formátu</em>, která odpovídá
@@ -5149,7 +5144,7 @@ Formátovým pravidlům</td>
 <td></td>
 </tr>
 <tr class="odd">
-<td>‍Hodnota atributu &lt;forma_uchovani&gt; je „<em>digitalizát“,</em>
+<td>Hodnota atributu &lt;forma_uchovani&gt; je „<em>digitalizát“,</em>
 příslušný soubor neodpovídá Formátovým pravidlům a k dané komponentě
 existuje vyšší verze s &lt;formou_uchování&gt; d<em>igitalizát</em> nebo
 <em>Originál ve výstupním datovém formátu</em>, která odpovídá
@@ -5165,7 +5160,7 @@ ve výstupním datovém formátu</em>”</td>
 <td>chyba</td>
 <td>480130</td>
 <td><p>Pro komponentu ..., poradi = ... v dokumentu není komponenta se
-stejným "poradi" a formou uchování  "originál" nebo "originál ve
+stejným "poradi" a formou uchování "originál" nebo "originál ve
 výstupním datovém formátu“.</p>
 <p>identifikovaný formát/očekávaný formát</p></td>
 <td>34</td>
