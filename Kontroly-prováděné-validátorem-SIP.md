@@ -1195,7 +1195,7 @@ hodnota je "NSESSS"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#1733kontrola-atributu-mdtype-zda-je-jeho-hodnota-other"</a>17.3.3</td>
+<td><a href="#1733-kontrola-atributu-mdtype-zda-je-jeho-hodnota-other"</a>17.3.3</td>
 </tr>
 <tr class="even">
 <td>Atribut OTHERMDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
@@ -1211,7 +1211,7 @@ jeho hodnota není rovna "NSESSS".</td>
 <td>424050</td>
 <td>Atribut OTHERMDTYPE je v elementu &lt;mets:mdWrap&gt; uveden, ale
 jeho hodnota není rovna "NSESSS".</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -1233,14 +1233,14 @@ je "OTHER"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>17.3.4</td>
+<td><a href="#1734-kontrola-atributu-mimetype-zda-je-v-elementu-metsmdwrap-uveden-a-jeho-hodnota-je-textxml></a>17.3.4</td>
 </tr>
 <tr class="odd">
 <td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden</td>
 <td>chyba</td>
 <td>424060</td>
 <td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Atribut MDTYPE je v elementu &lt;mets:mdWrap&gt; uveden, ale jeho
@@ -1249,12 +1249,12 @@ hodnota není rovna "OTHER".</td>
 <td>424070</td>
 <td>Atribut MDTYPE je v elementu &lt;mets:mdWrap&gt; uveden, ale jeho
 hodnota není rovna "OTHER".</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-### <span id="anchor-80"></span><span id="anchor-81"></span>Kontrola atributu MIMETYPE, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "text/xml"
+### <span id="anchor-80"></span><span id="anchor-81"></span>17.3.4 Kontrola atributu MIMETYPE, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "text/xml"
 
 <table>
 <tbody>
