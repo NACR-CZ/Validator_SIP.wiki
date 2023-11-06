@@ -650,7 +650,7 @@ metadat do archivu"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#137-kontrola-atributu-objid">13.7</a></td>
+<td>následující krok</td>
 </tr>
 <tr class="even">
 <td>Atribut má hodnotu „Datový balíček pro provedení skartačního řízení"
@@ -658,7 +658,7 @@ a jedná o posouzení SIPu pro skartační řízení</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#137-kontrola-atributu-objid">13-7</a></td>
+<td><a href="#137-kontrola-atributu-objid">13.7</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má hodnotu „Datový balíček pro provedení skartačního řízení"
@@ -843,7 +843,7 @@ Požadavek NSESSS, příloha 2, bod 1.2.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#161-kontrola-atributů-v-metsmetshdr">16.2.1</a></td>
+<td><a href="#1621-kontrola-atributu-lastmoddate-zda-je-v-elementu-metsmetshdr-uveden">16.2.1</a></td>
 </tr>
 <tr class="odd">
 <td>&lt;mets:metsHdr&gt; není obsažen</td>
@@ -856,7 +856,7 @@ Požadavek NSESSS, příloha 2, bod 1.2.
 </tbody>
 </table>
 
-## <span id="anchor-49"></span><span id="anchor-50"></span>16.1 Kontrola atributů v &lt;mets:metsHdr&gt;
+## <span id="anchor-49"></span><span id="anchor-50"></span>16.2 Kontrola atributů v &lt;mets:metsHdr&gt;
 
 <td>Požadavek NSESSS, příloha 2, bod 1.2.</td>
 
@@ -877,7 +877,7 @@ datum je validní dle normy ISO 8601</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#1622">16.2.2</a></td>
+<td><a href="#1622-kontrola-atributu-createdate-zda-je-v-elementu-metsmetshdr-uveden">16.2.2</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut LASTMODDATE není v elementu &lt;mets:metsHdr&gt;
@@ -900,7 +900,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#17-kontrola-atributu-type-že-jeho-hodnota-je-organization-nebo-individual">17</a></td>
+<td><a href="#163-kontrola-atributu-type-že-jeho-hodnota-je-organization-nebo-individual">16.3</a></td>
 </tr>
 <tr class="even">
 <td>Atribut CREATEDATE není v elementu &lt;mets:metsHdr&gt; uveden.</td>
@@ -912,7 +912,7 @@ uveden.</td>
 </tbody>
 </table>
 
-## <span id="anchor-55"></span><span id="anchor-56"></span>17 Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo „INDIVIDUAL“
+## <span id="anchor-55"></span><span id="anchor-56"></span>16.3 Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo „INDIVIDUAL“
 
 <td>Požadavek NSESSS, příloha 2, bod 1.3.</td>
 
@@ -931,7 +931,7 @@ uveden.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#18-kontrola-atributu-role-že-jeho-hodnota-je-creator">18</a></td>
+<td><a href="#16.4-kontrola-atributu-role-že-jeho-hodnota-je-creator">16.4</a></td>
 </tr>
 <tr class="odd">
 <td>V elementu &lt;mets:agent&gt; hodnota atributu TYPE není
@@ -945,7 +945,7 @@ uveden.</td>
 </tbody>
 </table>
 
-## <span id="anchor-57"></span><span id="anchor-58"></span>18 Kontrola atributu ROLE, že jeho hodnota je „CREATOR“
+## <span id="anchor-57"></span><span id="anchor-58"></span>16.4 Kontrola atributu ROLE, že jeho hodnota je „CREATOR“
 
 <table>
 <tbody>
