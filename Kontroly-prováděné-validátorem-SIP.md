@@ -1091,19 +1091,18 @@ hodnotu.</td>
 
 <td>Kapitola obsahuje kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 17.1<td>
 
-## <span id="anchor-69"></span><span id="anchor-70"></span>Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;
+## <span id="anchor-69"></span><span id="anchor-70"></span>17.1 Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;
 
 <td>Požadavek NSESSS, příloha 2, bod 1.6.</td>
 
 <table>
 <tbody>
 <tr class="odd">
-<td>Element &lt;mets:mets&gt; obsahuje jeden dceřiný element
-&lt;mets:dmdSec&gt;</td>
+<td>Element &lt;mets:mets&gt; obsahuje jeden dceřiný element&lt;mets:dmdSec&gt;</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec<1.7.2></a></td>
+<td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec>1.7.2</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
@@ -1126,7 +1125,7 @@ hodnotu.</td>
 </tbody>
 </table>
 
-## <span id="anchor-72"></span><span id="anchor-71"></span>17.2-Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
+## <span id="anchor-72"></span><span id="anchor-71"></span>17.2 Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
 
 <td>Požadavek NSESSS, příloha 2, bod 1.6.</td>
 
@@ -1161,11 +1160,11 @@ hodnotu.</td>
 </tbody>
 </table>
 
-## <span id="anchor-74"></span>17.3.1 Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a jejich hodnot
+## <span id="anchor-74"></span>17.3 Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a jejich hodnot
 
-Požadavek NSESSS, příloha 2, bod 1.7.
+<td>Požadavek NSESSS, příloha 2, bod 1.7.</td>
 
-### <span id="anchor-73"></span><span id="anchor-75"></span>Kontrola atributu MDTYPEVERSION, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "4.0"
+### <span id="anchor-73"></span><span id="anchor-75"></span>17.3.1 Kontrola atributu MDTYPEVERSION, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "4.0"
 
 <table>
 <tbody>
