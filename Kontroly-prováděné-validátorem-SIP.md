@@ -436,7 +436,7 @@ elementu &lt;ds:Object&gt;.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13-kontroly-přítomnosti-atributů-a-jejich-hodnot">13</a></td>
+<td><a href="#13-element-metsmets-kontroly-přítomnosti-atributů-a-jejich-hodnot">13</a></td>
 </tr>
 <tr class="even">
 <td>XML neobsahuje kořenový element &lt;mets:mets&gt;</td>
@@ -452,7 +452,7 @@ elementu &lt;ds:Object&gt;.</td>
 
 <td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 13.1. Kontrola atributu xsi:schemaLocation<td>
 
-## <span id="anchor-27"></span><span id="anchor-28"></span>13_1 Kontrola atributu "xsi:schemaLocation"
+## <span id="anchor-27"></span><span id="anchor-28"></span>13_1 Kontrola atributu xsi:schemaLocation
 
 <td>Dle přílohy NSESSS č. 2, bod 1.1. má být hodnota atributu:</td>
 
@@ -472,7 +472,7 @@ elementu &lt;ds:Object&gt;.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_2-kontrola-atributu-xmlns:nsesss">13_2</a></td>
+<td><a href="#13_2-kontrola-atributu-xmlnsnsesss">13_2</a></td>
 </tr>
 <tr class="even">
 <td>SchemaLocation se liší.</td>
@@ -496,7 +496,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-29"></span><span id="anchor-30"></span>13_2 Kontrola atributu "xmlns:nsesss"
+## <span id="anchor-29"></span><span id="anchor-30"></span>13_2 Kontrola atributu xmlns:nsesss
 
 <td>Atribut má mít hodnotu: "[http://www.mvcr.cz/nsesss/v4](https://www.mvcr.cz/nsesss/v4)".</td>
 <td>Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
@@ -515,7 +515,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_3-kontrola-atributu-xmlns:mets">13.3</a></td>
+<td><a href="#13_3-kontrola-atributu-xmlnsmets">13.3</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má jinou hodnotu</td>
