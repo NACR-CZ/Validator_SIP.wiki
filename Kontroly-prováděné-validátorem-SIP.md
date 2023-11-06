@@ -436,7 +436,7 @@ elementu &lt;ds:Object&gt;.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>13</td>
+<td><a href="#13-kontroly-přítomnosti-atributů-a-jejich-hodnot">13</a></td>
 </tr>
 <tr class="even">
 <td>XML neobsahuje kořenový element &lt;mets:mets&gt;</td>
