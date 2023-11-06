@@ -971,7 +971,7 @@ uveden.</td>
 <td>422040</td>
 <td>V elementu &lt;mets:agent&gt; hodnota atributu ROLE není rovna
 „CREATOR“.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -1026,7 +1026,7 @@ uveden.</td>
 <td>422020</td>
 <td>Element &lt;mets:metsHdr&gt; neobsahuje dceřiný element
 &lt;mets:agent&gt; s atributy TYPE=“INDIVIDUAL“ a ROLE=“CREATOR“</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
@@ -1089,7 +1089,7 @@ hodnotu.</td>
 
 # <span id="anchor-67"></span><span id="anchor-68"></span>17 Kontroly logických chyb obsahu xml dokumentu
 
-<td>Kapitola obsahuje kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 19<td>
+<td>Kapitola obsahuje kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 17.1<td>
 
 ## <span id="anchor-69"></span><span id="anchor-70"></span>Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;
 
@@ -1103,7 +1103,7 @@ hodnotu.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#18-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec</a></td>
+<td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
@@ -1126,7 +1126,7 @@ hodnotu.</td>
 </tbody>
 </table>
 
-## <span id="anchor-72"></span><span id="anchor-71"></span>18-Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
+## <span id="anchor-72"></span><span id="anchor-71"></span>17.2-Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
 
 <td>Požadavek NSESSS, příloha 2, bod 1.6.</td>
 
@@ -1138,7 +1138,7 @@ hodnotu.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#19-SIP#element-metsmdwrap---kontrola-přítomnosti-atributů-a-jejich-hodnot">19</a></td>
+<td><a href="#1731-SIP#element-metsmdwrap---kontrola-přítomnosti-atributů-a-jejich-hodnot">1731</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:dmdSec&gt; neobsahuje dceřiný element
@@ -1161,7 +1161,7 @@ hodnotu.</td>
 </tbody>
 </table>
 
-## <span id="anchor-74"></span>19 Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a jejich hodnot
+## <span id="anchor-74"></span>17.3.1 Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a jejich hodnot
 
 Požadavek NSESSS, příloha 2, bod 1.7.
 
