@@ -1091,8 +1091,31 @@ hodnota je prázdný řetězec</td>
 
 <td>Požadavek NSESSS, příloha 2, bod 1.6.</td>
 
-
-
+<table>
+<tbody>
+<tr class="odd">
+<td>Element &lt;mets:mets&gt; obsahuje jeden dceřiný element&lt;mets:dmdSec&gt;</td>
+<td>v pořádku</td>
+<td></td>
+<td></td>
+<td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec>1.7.2</a></td>
+</tr>
+<tr class="even">
+<td>Element &lt;mets:mets&gt; neobsahuje dceřiný element&lt;mets:dmdSec&gt;.</td>
+<td>chyba</td>
+<td>423010</td>
+<td>Element &lt;mets:mets&gt; neobsahuje dceřiný element&lt;mets:dmdSec&gt;.</td>
+<td><a href="#30-konec">30</a></td>
+</tr>
+<tr class="odd">
+<td>Element &lt;mets:mets&gt; obsahuje více než jeden dceřiný element &lt;mets:dmdSec&gt;.</td>
+<td>chyba</td>
+<td>423020</td>
+<td>Element &lt;mets:mets&gt; obsahuje více než jeden dceřiný element &lt;mets:dmdSec&gt;.</td>
+<td><a href="#30-konec">30</a></td>
+</tr>
+</tbody>
+</table>
 
 ## <span id="anchor-72"></span><span id="anchor-71"></span>17.2 Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
 
