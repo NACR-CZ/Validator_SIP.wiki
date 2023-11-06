@@ -450,7 +450,7 @@ elementu &lt;ds:Object&gt;.</td>
 
 ## <span id="anchor-25"></span><span id="anchor-26"></span>13 Element &lt;mets:mets&gt; kontroly přítomnosti atributů a jejich hodnot
 
-<td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <a href="#131-kontrola-tributu-xsischemalocation">13.1</a><td>
+<td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <a href="#131-kontrola-atributu-xsischemalocation">13.1</a><td>
 
 ## <span id="anchor-27"></span><span id="anchor-28"></span>13.1 Kontrola atributu xsi:schemaLocation
 
@@ -472,7 +472,7 @@ elementu &lt;ds:Object&gt;.</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_2-kontrola-atributu-xmlnsnsesss">13_2</a></td>
+<td><a href="#132-kontrola-atributu-xmlnsnsesss">13.2</a></td>
 </tr>
 <tr class="even">
 <td>SchemaLocation se liší.</td>
@@ -496,7 +496,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-29"></span><span id="anchor-30"></span>13_2 Kontrola atributu xmlns:nsesss
+## <span id="anchor-29"></span><span id="anchor-30"></span>13.2 Kontrola atributu xmlns:nsesss
 
 <td>Atribut má mít hodnotu: "[http://www.mvcr.cz/nsesss/v4](https://www.mvcr.cz/nsesss/v4)".</td>
 <td>Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
@@ -515,7 +515,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_3-kontrola-atributu-xmlnsmets">13_3</a></td>
+<td><a href="#133-kontrola-atributu-xmlnsmets">13.3</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má jinou hodnotu</td>
@@ -535,7 +535,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-31"></span><span id="anchor-32"></span>13_3 Kontrola atributu xmlns:mets
+## <span id="anchor-31"></span><span id="anchor-32"></span>13.3 Kontrola atributu xmlns:mets
 
 <td>Atribut má mít hodnotu "<http://www.loc.gov/METS/>".</td>
 
@@ -555,7 +555,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_4-kontrola-atributu-xmlnstp">13_4</a></td>
+<td><a href="#134-kontrola-atributu-xmlnstp">13.4</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má jinou hodnotu</td>
@@ -575,7 +575,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-33"></span><span id="anchor-34"></span>13_4 Kontrola atributu xmlns:tp
+## <span id="anchor-33"></span><span id="anchor-34"></span>13.4 Kontrola atributu xmlns:tp
 
 > Atribut má mít hodnotu " <http://www.mvcr.cz/nsesss/2023/log>".
 
@@ -588,7 +588,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_5-kontrola-atributu-xmlnsxlink">13_5</a></td>
+<td><a href="#135-kontrola-atributu-xmlnsxlink">13.5</a></td>
 </tr>
 <tr class="even">
 <td>Atribut má jinou hodnotu</td>
@@ -607,7 +607,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-35"></span><span id="anchor-36"></span>13_5 Kontrola atributu xmlns:xlink
+## <span id="anchor-35"></span><span id="anchor-36"></span>13.5 Kontrola atributu xmlns:xlink
 
 <td>Atribut má mít hodnotu "<http://www.w3.org/1999/xlink>".</td>
 
@@ -620,7 +620,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_6-kontrola-atributu-label">13_6</a></td>
+<td><a href="#136-kontrola-atributu-label">13.6</a></td>
 </tr>
 <tr class="even">
 <td>Atribut má jinou hodnotu</td>
@@ -640,7 +640,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-37"></span><span id="anchor-38"></span>13_6 Kontrola atributu LABEL
+## <span id="anchor-37"></span><span id="anchor-38"></span>13.6 Kontrola atributu LABEL
 
 <td>Atribut má mít hodnotu „Datový balíček pro provedení skartačního řízení" nebo "Datový balíček pro předávání dokumentů a jejich metadat do archivu". Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
 
@@ -652,7 +652,7 @@ metadat do archivu"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_7-kontrola-atributu-objid">13_7</a></td>
+<td><a href="#137-kontrola-atributu-objid">13.7</a></td>
 </tr>
 <tr class="even">
 <td>Atribut má hodnotu „Datový balíček pro provedení skartačního řízení"
@@ -660,7 +660,7 @@ a jedná o posouzení SIPu pro skartační řízení</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#13_7-kontrola-atributu-objid">13_7</a></td>
+<td><a href="#137-kontrola-atributu-objid">13-7</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut má hodnotu „Datový balíček pro provedení skartačního řízení"
@@ -691,7 +691,7 @@ dokumentů a jejich metadat do archivu"</td>
 </tbody>
 </table>
 
-## <span id="anchor-39"></span><span id="anchor-40"></span>13_7 Kontrola atributu OBJID
+## <span id="anchor-39"></span><span id="anchor-40"></span>13.7 Kontrola atributu OBJID
 
 <td>OBJID identifikuje balíček SIP. Jde o jedinečný identifikátor balíčku v rámci původce. Jeho konstrukce není předepsána.</td>
 
