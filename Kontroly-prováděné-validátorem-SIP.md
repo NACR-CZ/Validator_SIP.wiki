@@ -1090,9 +1090,9 @@ obsahovat neprázdnou hodnotu.</td>
 
 <td>Kapitola obsahuje kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <a href="#171-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec>17.1</a></td>
 
-### <span id="anchor-69"></span><span id="anchor-70"></span>17.1 Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;
-
 <td>Požadavek NSESSS, příloha 2, bod 1.6.</td>
+
+## <span id="anchor-69"></span><span id="anchor-70"></span>17.1 Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;
 
 <table>
 <tbody>
