@@ -450,9 +450,9 @@ elementu &lt;ds:Object&gt;.</td>
 
 ## <span id="anchor-25"></span><span id="anchor-26"></span>13 Element &lt;mets:mets&gt; kontroly přítomnosti atributů a jejich hodnot
 
-<td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 13_1 Kontrola atributu xsi:schemaLocation<td>
+<td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <a href="#131-element-metsmets-kontroly-přítomnosti-atributů-a-jejich-hodnot">13.1</a>13_2-kontrola-atributu-xsischemaLocation.<td>
 
-## <span id="anchor-27"></span><span id="anchor-28"></span>13_1 Kontrola atributu xsi:schemaLocation
+## <span id="anchor-27"></span><span id="anchor-28"></span>13.1 Kontrola atributu xsi:schemaLocation
 
 <td>Dle přílohy NSESSS č. 2, bod 1.1. má být hodnota atributu:</td>
 
