@@ -490,8 +490,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>SchemaLocation není uvedeno</td>
 <td>chyba</td>
 <td>410020</td>
-<td>Atribut xsi:schemaLocation není v elementu &lt;mets:mets&gt;
-uveden</td>
+<td>Atribut xsi:schemaLocation není v elementu &lt;mets:mets&gt;uveden</td>
 <td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
