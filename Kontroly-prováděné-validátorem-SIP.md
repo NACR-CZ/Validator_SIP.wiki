@@ -1202,7 +1202,7 @@ hodnota je "NSESSS"</td>
 <td>chyba</td>
 <td>424040</td>
 <td>Atribut OTHERMDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut OTHERMDTYPE je v elementu &lt;mets:mdWrap&gt; uveden, ale
@@ -1228,8 +1228,7 @@ jeho hodnota není rovna "NSESSS".</td>
 <td>následující krok</td>
 </tr>
 <tr class="even">
-<td>Atribut MDTYPE je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodna
-je "OTHER"</td>
+<td>Atribut MDTYPE je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "OTHER"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
