@@ -1232,7 +1232,7 @@ jeho hodnota není rovna "NSESSS".</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#1734-kontrola-atributu-mimetype-zda-je-v-elementu-metsmdwrap-uveden-a-jeho-hodnota-je-textxml></a>17.3.4</td>
+<td><a href="#1734-kontrola-atributu-mimetype-zda-je-v-elementu-metsmdwrap-uveden-a-jeho-hodnota-je-textxml"></a>17.3.4</td>
 </tr>
 <tr class="odd">
 <td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden</td>
