@@ -1264,14 +1264,14 @@ hodnota je "text/xml"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="174-kontrola-zda-element-metsmdwrap-obsahuje-právě-jeden-dceřiný-element-metsxmldata"></a>17.4</td>
+<td><a href="#174-kontrola-zda-element-metsmdwrap-obsahuje-právě-jeden-dceřiný-element-metsxmldata"></a>17.4</td>
 </tr>
 <tr class="even">
 <td>Atribut MIMETYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
 <td>chyba</td>
 <td>424080</td>
 <td>Atribut MIMETYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut MIMETYPE je v elementu &lt;mets:mdWrap&gt; uveden, ale jeho
@@ -1280,7 +1280,7 @@ hodnota není rovna "text/xml".</td>
 <td>424090</td>
 <td>Atribut MIMETYPE je v elementu &lt;mets:mdWrap&gt; uveden, ale jeho
 hodnota není rovna "text/xml".</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
