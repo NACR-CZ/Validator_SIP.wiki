@@ -1085,9 +1085,9 @@ hodnota je prázdný řetězec</td>
 </tbody>
 </table>
 
-# <span id="anchor-67"></span><span id="anchor-68"></span>17 Kontroly logických chyb obsahu xml dokumentu
+## <span id="anchor-67"></span><span id="anchor-68"></span>17 Kontroly logických chyb obsahu xml dokumentu
 
-<td>Kapitola obsahuje kontroly dle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem<td><a href="#171-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdSec>17.1</a></td>kontrolou zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;</td>
+<td>Kapitola obsahuje kontroly dle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem<td><a href="#171-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdSec">17.1</a></td>kontrolou zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;</td>
 
 ## <span id="anchor-69"></span><span id="anchor-70"></span>17.1 Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;
 
@@ -1100,7 +1100,7 @@ hodnota je prázdný řetězec</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec>1.7.2</a></td>
+<td><a href="#172-kontrola-zda-element-metsmets-obsahuje-právě-jeden-dceřiný-element-metsdmdsec">1.7.2</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element&lt;mets:dmdSec&gt;.</td>
@@ -1158,12 +1158,11 @@ hodnota je prázdný řetězec</td>
 <table>
 <tbody>
 <tr class="odd">
-<td>Atribut MDTYPEVERSION je v elementu &lt;mets:mdWrap&gt; uveden a
-jeho hodnota je "4.0"</td>
+<td>Atribut MDTYPEVERSION je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "4.0"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>17.3.2</td>
+<td><a href="#172-kontrola-zda-element-metsdmdsec-obsahuje-právě-jeden-dceřiný-element-metsmdwrap">17.3.2</a></td>
 </tr>
 <tr class="even">
 <td>Atribut MDTYPEVERSION není v elementu &lt;mets:mdWrap&gt;
@@ -1172,7 +1171,7 @@ uveden.</td>
 <td>424020</td>
 <td>Atribut MDTYPEVERSION není v elementu &lt;mets:mdWrap&gt;
 uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut MDTYPEVERSION je v elementu &lt;mets:mdWrap&gt; uveden, ale
@@ -1181,7 +1180,7 @@ jeho hodnota není rovna "4.0".</td>
 <td>424030</td>
 <td>Atribut MDTYPEVERSION je v elementu &lt;mets:mdWrap&gt; uveden, ale
 jeho hodnota není rovna "4.0".</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
