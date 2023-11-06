@@ -620,8 +620,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>13.6</td>
-<td><a href="#13_6-kontrola-atributu-xmlnlabel">13_6</a></td>
+<td><a href="#13_6-kontrola-atributu-label">13_6</a></td>
 </tr>
 <tr class="even">
 <td>Atribut má jinou hodnotu</td>
@@ -694,10 +693,9 @@ dokumentů a jejich metadat do archivu"</td>
 
 ## <span id="anchor-39"></span><span id="anchor-40"></span>13_7 Kontrola atributu OBJID
 
-> OBJID identifikuje balíček SIP. Jde o jedinečný identifikátor balíčku
-> v rámci původce. Jeho konstrukce není předepsána.
+<td>OBJID identifikuje balíček SIP. Jde o jedinečný identifikátor balíčku v rámci původce. Jeho konstrukce není předepsána.</td>
 
-> Požadavek NSESSS, příloha č. 2, bod 1.1.
+<td>Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
 
 <table>
 <tbody>
@@ -713,26 +711,26 @@ dokumentů a jejich metadat do archivu"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>14</td>
+<td><a href="#14-kontrola-zda-potomci-elementumetsmets-kromě-elementu-nssessjineudaje-neobsahují-atribut-xmlns">14</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut je uveden, ale jeho hodnota je prázdná</td>
 <td>chyba</td>
 <td>410210</td>
 <td>Atribut OBJID je uveden, ale jeho hodnota je prázdná.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Atribut není uveden</td>
 <td>chyba</td>
 <td>410200</td>
 <td>Atribut OBJID není v elementu &lt;mets:mets&gt; uveden.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-# <span id="anchor-41"></span><span id="anchor-42"></span>Kontrola zda potomci elementu&lt;mets:mets&gt;, kromě elementu &lt;nssess:jineudaje&gt; neobsahují atribut xmlns
+# <span id="anchor-41"></span><span id="anchor-42"></span>14 Kontrola zda potomci elementu&lt;mets:mets&gt;, kromě elementu &lt;nssess:jineudaje&gt; neobsahují atribut xmlns
 
 <table>
 <tbody>
@@ -749,7 +747,7 @@ dokumentů a jejich metadat do archivu"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>15</td>
+<td><a href="#15-kontrola-validity-xml-dokumentu-proti-schématům-metsxsd-a-nsesssxsd">15</a></td>
 </tr>
 <tr class="odd">
 <td>Alespoň jeden potomek elementu &lt;mets:mets&gt;, kromě elementu
@@ -757,12 +755,12 @@ dokumentů a jejich metadat do archivu"</td>
 <td>chyba</td>
 <td>410500</td>
 <td>Element <em>jmenoElementu</em> nesmí obsahovat atribut xmlns.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-# <span id="anchor-43"></span><span id="anchor-44"></span>Kontrola validity xml dokumentu proti schématům mets.xsd a nsesss.xsd
+# <span id="anchor-43"></span><span id="anchor-44"></span>15 Kontrola validity xml dokumentu proti schématům mets.xsd a nsesss.xsd
 
 <table>
 <tbody>
@@ -778,7 +776,7 @@ dokumentů a jejich metadat do archivu"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>16</td>
+<td><a href="#16-kontroly-podle-pravidel-uvedených-v-příloze-č-2-jež-upravují-pravidla-uvedená-ve-schématu-metsxsd-a-další-kontroly-z-toho-vyplývající">16</a></td>
 </tr>
 <tr class="odd">
 <td>XML dokument není validní vůči xsd schématům</td>
@@ -786,7 +784,7 @@ dokumentů a jejich metadat do archivu"</td>
 <td>417010</td>
 <td>Text hlášení poskytne Microsoft validátor a liší se případ od
 případu.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Upozornění během validace XML dokumentu vůči xsd schématům</td>
@@ -794,7 +792,7 @@ případu.</td>
 <td>417015</td>
 <td>Text hlášení poskytne Microsoft validátor a liší se případ od
 případu.</td>
-<td>16</td>
+<td><a href="#16-kontroly-podle-pravidel-uvedených-v-příloze-č-2-jež-upravují-pravidla-uvedená-ve-schématu-metsxsd-a-další-kontroly-z-toho-vyplývající">16</a></td>
 </tr>
 <tr class="odd">
 <td>Digitální podpis XML dokument není validní vůči xsd schématům</td>
@@ -802,7 +800,7 @@ případu.</td>
 <td>417030</td>
 <td>Text hlášení poskytne Microsoft validátor a liší se případ od
 případu.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Upozornění během validace digitálního podpisu XML dokumentu vůči xsd
@@ -811,7 +809,7 @@ schématům</td>
 <td>417040</td>
 <td>Text hlášení poskytne Microsoft validátor a liší se případ od
 případu.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="odd">
 <td><p>Time out při kontrole v alidity xml</p>
@@ -820,20 +818,16 @@ případu.</td>
 <td>417020</td>
 <td><p>Time out při kontrole v alidity xml</p>
 <p>dokumentu proti schématům mets.xsd a nsesss.xsd</p></td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-# <span id="anchor-45"></span><span id="anchor-46"></span>Kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající
+# <span id="anchor-45"></span><span id="anchor-46"></span>16 Kontroly podle pravidel uvedených v příloze č. 2, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající
 
-> Kapitola obsahuje podle pravidel uvedených v příloze č. 3, jež
-> upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho
-> vyplývající. Kompletní testování může skončit dvěma výsledky a
-> zahajuje se testem 16.1 [Kontrola zda element &lt;mets:mets&gt;
-> obsahuje dceřiný element &lt;mets:metsHdr&gt;](#anchor-47).
+<td>Kapitola obsahuje podle pravidel uvedených v příloze č. 3, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem 16.1 [Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;](#anchor-47).<td>
 
-## <span id="anchor-48"></span><span id="anchor-47"></span>Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;
+## <span id="anchor-48"></span><span id="anchor-47"></span>16.1 Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.2.
 
