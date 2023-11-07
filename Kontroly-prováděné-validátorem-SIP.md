@@ -1381,7 +1381,7 @@ Požadavek NSESSS, příloha 2, bod 1.9
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-90">22</a></td>
+<td><a href="#181-kontrola-zda-je-atribut-id-elementu-metsamdsec-vyplněn">18.1</a></td>
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
@@ -1411,7 +1411,7 @@ Požadavek NSESSS, příloha 2, bod 1.9
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-92">23</a></td>
+<td><a href="#182-kontrola-zda-element-metsamdsec-obsahuje-právě-jeden-dceřiný-element-metsdigiprovmd">18.2</a></td>
 </tr>
 <tr class="odd">
 <td>Atribut ID TAGu &lt;mets:amdSec&gt; chybí nebo není vyplněn.</td>
@@ -1443,7 +1443,7 @@ Požadavek NSESSS, příloha 2, bod 1.10
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#anchor-94">23</a></td>
+<td><a href="#anchor-94">TBD</a></td>
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:amdSec&gt; neobsahuje dceřiný element
