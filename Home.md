@@ -11,7 +11,7 @@ Aktuální informace dostupné z [NArP](https://portal.nacr.cz/cro/kategorie/inf
 ## [Kontroly - detailní popis](kontroly-prováděné-validátorem-SIP)
 
 
-## <span id="anchor"></span>Změny ve validátoru NA
+### <span id="anchor"></span>Změny ve validátoru NA
 
 <table>
 <tbody>
