@@ -1397,7 +1397,7 @@ Požadavek NSESSS, příloha 2, bod 1.9
 </tbody>
 </table>
 
-## <span id="anchor-91"></span><span id="anchor-90"></span>18.1 Kontrola, zda je atribut ID elementu &lt;mets:amdSec&gt; vyplněn
+### <span id="anchor-91"></span><span id="anchor-90"></span>18.1 Kontrola, zda je atribut ID elementu &lt;mets:amdSec&gt; vyplněn
 
 <table>
 <tbody>
@@ -1426,7 +1426,7 @@ vyplněn.</td>
 </tbody>
 </table>
 
-#### <span id="anchor-92"></span><span id="anchor-93"></span>18.2 Kontrola, zda element &lt;mets:amdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:digiprovMD&gt;
+### <span id="anchor-92"></span><span id="anchor-93"></span>18.2 Kontrola, zda element &lt;mets:amdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:digiprovMD&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.10
 
