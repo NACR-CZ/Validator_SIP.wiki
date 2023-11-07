@@ -1303,7 +1303,7 @@ Požadavek NSESSS, příloha 2, bod 1.8.
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="P#175-kontrola-zda-element-metsxmldata-obsahuje-pouze-elementy-nsesssdokument-nebo-nsesssspis-nebo-nsesssdil">17.5</a></td>
+<td><a href="#175-kontrola-zda-element-metsxmldata-obsahuje-pouze-elementy-nsesssdokument-nebo-nsesssspis-nebo-nsesssdil">17.5</a></td>
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:mdWrap&gt; neobsahuje dceřiný element
