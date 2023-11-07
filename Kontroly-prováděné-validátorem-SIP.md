@@ -1195,7 +1195,7 @@ hodnota je "NSESSS"</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#1733-kontrola-atributu-mdtype-zda-je-jeho-hodnota-other"</a>17.3.3</td>
+<td><a href=""</a>17.3.3</td>
 </tr>
 <tr class="even">
 <td>Atribut OTHERMDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
@@ -1232,7 +1232,7 @@ jeho hodnota není rovna "NSESSS".</td>
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#1734-kontrola-atributu-mimetype-zda-je-v-elementu-metsmdwrap-uveden-a-jeho-hodnota-je-textxml"></a>17.3.4</td>
+<td><a href=""></a>17.3.4</td>
 </tr>
 <tr class="odd">
 <td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden</td>
@@ -1346,7 +1346,7 @@ než je &lt;nsesss:Dokument&gt; nebo &lt;nsesss:Spis&gt; nebo
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td><a href="#18-kontrola-zda-element-metsmets-obsahuje-alespoň-jeden-dceřiný-element-metsamdsec"><a/>18</td>
+<td><a href=""><a/>18</td>
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:xmlData&gt; obsahuje jiný typ elementu, než je
