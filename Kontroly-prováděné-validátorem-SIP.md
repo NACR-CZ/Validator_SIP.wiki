@@ -452,7 +452,7 @@ elementu &lt;ds:Object&gt;.</td>
 
 <td>Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <a href="#131-kontrola-atributu-xsischemalocation">13.1</a><td>
 
-## <span id="anchor-27"></span><span id="anchor-28"></span>13.1 Kontrola atributu xsi:schemaLocation
+### <span id="anchor-27"></span><span id="anchor-28"></span>13.1 Kontrola atributu xsi:schemaLocation
 
 <td>Dle přílohy NSESSS č. 2, bod 1.1. má být hodnota atributu:</td>
 
@@ -496,7 +496,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-29"></span><span id="anchor-30"></span>13.2 Kontrola atributu xmlns:nsesss
+### <span id="anchor-29"></span><span id="anchor-30"></span>13.2 Kontrola atributu xmlns:nsesss
 
 <td>Atribut má mít hodnotu: "[http://www.mvcr.cz/nsesss/v4](https://www.mvcr.cz/nsesss/v4)".</td>
 <td>Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
@@ -575,7 +575,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-33"></span><span id="anchor-34"></span>13.4 Kontrola atributu xmlns:tp
+### <span id="anchor-33"></span><span id="anchor-34"></span>13.4 Kontrola atributu xmlns:tp
 
 <td>Atribut má mít hodnotu " <http://www.mvcr.cz/nsesss/2023/log>". Požadavek NSESSS, příloha č. 2bod 1.1.<td>
 
@@ -605,7 +605,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-35"></span><span id="anchor-36"></span>13.5 Kontrola atributu xmlns:xlink
+### <span id="anchor-35"></span><span id="anchor-36"></span>13.5 Kontrola atributu xmlns:xlink
 
 <td>Atribut má mít hodnotu "<http://www.w3.org/1999/xlink>".</td>
 
@@ -638,7 +638,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-37"></span><span id="anchor-38"></span>13.6 Kontrola atributu LABEL
+### <span id="anchor-37"></span><span id="anchor-38"></span>13.6 Kontrola atributu LABEL
 
 <td>Atribut má mít hodnotu „Datový balíček pro provedení skartačního řízení" nebo "Datový balíček pro předávání dokumentů a jejich metadat do archivu". Požadavek NSESSS, příloha č. 2, bod 1.1.</td>
 
@@ -689,7 +689,7 @@ dokumentů a jejich metadat do archivu"</td>
 </tbody>
 </table>
 
-## <span id="anchor-39"></span><span id="anchor-40"></span>13.7 Kontrola atributu OBJID
+### <span id="anchor-39"></span><span id="anchor-40"></span>13.7 Kontrola atributu OBJID
 
 <td>OBJID identifikuje balíček SIP. Jde o jedinečný identifikátor balíčku v rámci původce. Jeho konstrukce není předepsána.</td>
 
@@ -825,7 +825,7 @@ případu.</td>
 
 <td>Kapitola obsahuje podle pravidel uvedených v příloze č. 3, jež upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho vyplývající. Kompletní testování může skončit dvěma výsledky a zahajuje se testem <td><a href="#161-kontrola-zda-element-metsmets-obsahuje-dceřiný-element-metsmetshdr">16.1</a></td> kontrolou zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;.<td>
 
-## <span id="anchor-48"></span><span id="anchor-47"></span>16.1 Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;
+### <span id="anchor-48"></span><span id="anchor-47"></span>16.1 Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element &lt;mets:metsHdr&gt;
 
 <td>Požadavek NSESSS, příloha 2, bod 1.2.</td>
 
@@ -856,11 +856,11 @@ případu.</td>
 </tbody>
 </table>
 
-### <span id="anchor-49"></span><span id="anchor-50"></span>16.1.1 Kontrola atributů v &lt;mets:metsHdr&gt;
+#### <span id="anchor-49"></span><span id="anchor-50"></span>16.1.1 Kontrola atributů v &lt;mets:metsHdr&gt;
 
 <td>Požadavek NSESSS, příloha 2, bod 1.2.</td>
 
-### <span id="anchor-51"></span><span id="anchor-52"></span>16.1.1 Kontrola atributu LASTMODDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
+#### <span id="anchor-51"></span><span id="anchor-52"></span>16.1.1 Kontrola atributu LASTMODDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
 
 <table>
 <tbody>
@@ -891,7 +891,7 @@ uveden.</td>
 </tbody>
 </table>
 
-### <span id="anchor-53"></span><span id="anchor-54"></span>16.1.2 Kontrola atributu CREATEDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
+#### <span id="anchor-53"></span><span id="anchor-54"></span>16.1.2 Kontrola atributu CREATEDATE, zda je v elementu &lt;mets:metsHdr&gt; uveden.
 
 <table>
 <tbody>
@@ -912,7 +912,7 @@ uveden.</td>
 </tbody>
 </table>
 
-### <span id="anchor-55"></span><span id="anchor-56"></span>16.1.3 Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo „INDIVIDUAL“
+#### <span id="anchor-55"></span><span id="anchor-56"></span>16.1.3 Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo „INDIVIDUAL“
 
 <td>Požadavek NSESSS, příloha 2, bod 1.3.</td>
 
@@ -945,7 +945,7 @@ uveden.</td>
 </tbody>
 </table>
 
-### <span id="anchor-57"></span><span id="anchor-58"></span>16.1.4 Kontrola atributu ROLE, že jeho hodnota je „CREATOR“
+#### <span id="anchor-57"></span><span id="anchor-58"></span>16.1.4 Kontrola atributu ROLE, že jeho hodnota je „CREATOR“
 
 <table>
 <tbody>
@@ -976,7 +976,7 @@ uveden.</td>
 </tbody>
 </table>
 
-### <span id="anchor-60"></span><span id="anchor-59"></span>16.1.5 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje právě jeden dceřiný element &lt;mets:agent&gt; s atributy TYPE=“ORGANIZATION“ a ROLE=“CREATOR“
+#### <span id="anchor-60"></span><span id="anchor-59"></span>16.1.5 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje právě jeden dceřiný element &lt;mets:agent&gt; s atributy TYPE=“ORGANIZATION“ a ROLE=“CREATOR“
 
 <table>
 <tbody>
@@ -1000,7 +1000,7 @@ uveden.</td>
 </tbody>
 </table>
 
-### <span id="anchor-62"></span><span id="anchor-61"></span>16.1.6 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje dceřiný element &lt;mets:agent&gt; s atributy TYPE=“INDIVIDUAL“ a ROLE=“CREATOR“
+#### <span id="anchor-62"></span><span id="anchor-61"></span>16.1.6 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje dceřiný element &lt;mets:agent&gt; s atributy TYPE=“INDIVIDUAL“ a ROLE=“CREATOR“
 
 <table>
 <tbody>
@@ -1031,7 +1031,7 @@ uveden.</td>
 </tbody>
 </table>
 
-### <span id="anchor-63"></span><span id="anchor-64"></span>16.1.7 Kontrola atributu ID, zda je v elementu &lt;mets:agent&gt; uveden a jeho hodnota není prázdný řetězec
+#### <span id="anchor-63"></span><span id="anchor-64"></span>16.1.7 Kontrola atributu ID, zda je v elementu &lt;mets:agent&gt; uveden a jeho hodnota není prázdný řetězec
 
 <table>
 <tbody>
@@ -1060,7 +1060,7 @@ hodnota je prázdný řetězec</td>
 </tbody>
 </table>
 
-### <span id="anchor-66"></span><span id="anchor-65"></span>16.1.8 Kontrola, zda element &lt;mets:name&gt; obsahuje hodnotu
+#### <span id="anchor-66"></span><span id="anchor-65"></span>16.1.8 Kontrola, zda element &lt;mets:name&gt; obsahuje hodnotu
 
 <td>Element &lt;mets:name&gt; je dle NSESSS povinný a jako takový by měl obsahovat neprázdnou hodnotu.</td>
 
@@ -1119,7 +1119,7 @@ hodnota je prázdný řetězec</td>
 </tbody>
 </table>
 
-## <span id="anchor-72"></span><span id="anchor-71"></span>17.2 Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
+### <span id="anchor-72"></span><span id="anchor-71"></span>17.2 Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
 
 <td>Požadavek NSESSS, příloha 2, bod 1.6.</td>
 
@@ -1149,11 +1149,11 @@ hodnota je prázdný řetězec</td>
 </tbody>
 </table>
 
-## <span id="anchor-74"></span>17.3 Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a jejich hodnot
+### <span id="anchor-74"></span>17.3 Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a jejich hodnot
 
 <td>Požadavek NSESSS, příloha 2, bod 1.7.</td>
 
-### <span id="anchor-73"></span><span id="anchor-75"></span>17.3.1 Kontrola atributu MDTYPEVERSION, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "4.0"
+#### <span id="anchor-73"></span><span id="anchor-75"></span>17.3.1 Kontrola atributu MDTYPEVERSION, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "4.0"
 
 <table>
 <tbody>
@@ -1185,7 +1185,7 @@ jeho hodnota není rovna "4.0".</td>
 </tbody>
 </table>
 
-### <span id="anchor-76"></span><span id="anchor-77"></span>17.3.2 Kontrola atributu OTHERMDTYPE, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "NSESSS"
+#### <span id="anchor-76"></span><span id="anchor-77"></span>17.3.2 Kontrola atributu OTHERMDTYPE, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "NSESSS"
 
 <table>
 <tbody>
@@ -1216,7 +1216,7 @@ jeho hodnota není rovna "NSESSS".</td>
 </tbody>
 </table>
 
-### <span id="anchor-78"></span><span id="anchor-79"></span>1.7.3.3 Kontrola atributu MDTYPE, zda je jeho hodnota "OTHER"
+#### <span id="anchor-78"></span><span id="anchor-79"></span>1.7.3.3 Kontrola atributu MDTYPE, zda je jeho hodnota "OTHER"
 
 <table>
 <tbody>
@@ -1253,7 +1253,7 @@ hodnota není rovna "OTHER".</td>
 </tbody>
 </table>
 
-### <span id="anchor-80"></span><span id="anchor-81"></span>17.3.4 Kontrola atributu MIMETYPE, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "text/xml"
+#### <span id="anchor-80"></span><span id="anchor-81"></span>17.3.4 Kontrola atributu MIMETYPE, zda je v elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "text/xml"
 
 <table>
 <tbody>
@@ -1284,7 +1284,7 @@ hodnota není rovna "text/xml".</td>
 </tbody>
 </table>
 
-## <span id="anchor-82"></span><span id="anchor-83"></span>17.4 Kontrola, zda element &lt;mets:mdWrap&gt; obsahuje právě jeden dceřiný element &lt;mets:xmlData&gt;
+### <span id="anchor-82"></span><span id="anchor-83"></span>17.4 Kontrola, zda element &lt;mets:mdWrap&gt; obsahuje právě jeden dceřiný element &lt;mets:xmlData&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.8.
 
@@ -1326,9 +1326,7 @@ Požadavek NSESSS, příloha 2, bod 1.8.
 </tbody>
 </table>
 
-## <span id="anchor-85"></span><span id="anchor-86"></span>
-
-## <span id="anchor-87"></span><span id="anchor-84"></span>17.5 Kontrola, zda element &lt;mets:xmlData&gt; obsahuje pouze elementy &lt;nsesss:Dokument&gt; nebo &lt;nsesss:Spis&gt; nebo &lt;nsesss:Dil&gt;
+### <span id="anchor-87"></span><span id="anchor-84"></span>17.5 Kontrola, zda element &lt;mets:xmlData&gt; obsahuje pouze elementy &lt;nsesss:Dokument&gt; nebo &lt;nsesss:Spis&gt; nebo &lt;nsesss:Dil&gt;
 
 Požadavek NSESSS, bod 1.4; příloha 2, bod 1.8.
 
