@@ -1312,7 +1312,7 @@ Požadavek NSESSS, příloha 2, bod 1.8.
 <td>425000</td>
 <td>Element &lt;mets:mdWrap&gt; neobsahuje dceřiný element
 &lt;mets:xmlData&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:mdWrap&gt; obsahuje více než jeden dceřiný element
@@ -1321,14 +1321,14 @@ Požadavek NSESSS, příloha 2, bod 1.8.
 <td>425010</td>
 <td>Element &lt;mets:mdWrap&gt; obsahuje více než jeden dceřiný element
 &lt;mets:xmlData&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
 ## <span id="anchor-85"></span><span id="anchor-86"></span>
 
-## <span id="anchor-87"></span><span id="anchor-84"></span>Kontrola, zda element &lt;mets:xmlData&gt; obsahuje pouze elementy &lt;nsesss:Dokument&gt; nebo &lt;nsesss:Spis&gt; nebo &lt;nsesss:Dil&gt;
+## <span id="anchor-87"></span><span id="anchor-84"></span>17.5 Kontrola, zda element &lt;mets:xmlData&gt; obsahuje pouze elementy &lt;nsesss:Dokument&gt; nebo &lt;nsesss:Spis&gt; nebo &lt;nsesss:Dil&gt;
 
 Požadavek NSESSS, bod 1.4; příloha 2, bod 1.8.
 
@@ -1359,12 +1359,12 @@ element typu &lt;nsesss:Dokument&gt;, &lt;nsesss:Spis&gt; nebo
 <td>Element &lt;mets:xmlData&gt; obsahuje jiný typ elementu, než je
 element typu &lt;nsesss:Dokument&gt;, &lt;nsesss:Spis&gt; nebo
 &lt;nsesss:Dil&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-# <span id="anchor-88"></span><span id="anchor-89"></span>Kontrola, zda element &lt;mets:mets&gt; obsahuje alespoň jeden dceřiný element &lt;mets:amdSec&gt;
+# <span id="anchor-88"></span><span id="anchor-89"></span>17.6 Kontrola, zda element &lt;mets:mets&gt; obsahuje alespoň jeden dceřiný element &lt;mets:amdSec&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.9
 
@@ -1392,12 +1392,12 @@ Požadavek NSESSS, příloha 2, bod 1.9
 <td>430010</td>
 <td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
 &lt;mets:amdSec&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-91"></span><span id="anchor-90"></span>Kontrola, zda je atribut ID elementu &lt;mets:amdSec&gt; vyplněn
+## <span id="anchor-91"></span><span id="anchor-90"></span>17.7 Kontrola, zda je atribut ID elementu &lt;mets:amdSec&gt; vyplněn
 
 <table>
 <tbody>
@@ -1421,12 +1421,12 @@ Požadavek NSESSS, příloha 2, bod 1.9
 <td>430020</td>
 <td>Atribut ID elementu &lt;mets:amdSec&gt; chybí nebo není
 vyplněn.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
 
-## <span id="anchor-92"></span><span id="anchor-93"></span>Kontrola, zda element &lt;mets:amdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:digiprovMD&gt;
+## <span id="anchor-92"></span><span id="anchor-93"></span>17.8 Kontrola, zda element &lt;mets:amdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:digiprovMD&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.10
 
@@ -1454,7 +1454,7 @@ Požadavek NSESSS, příloha 2, bod 1.10
 <td>431010</td>
 <td>Element &lt;mets:amdSec&gt; neobsahuje dceřiný element
 &lt;mets:digiprovMD&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 <tr class="even">
 <td>Element &lt;mets:amdSec&gt; obsahuje více než jeden dceřiný element
