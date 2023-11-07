@@ -535,7 +535,7 @@ https://www.mvcr.cz/nsesss/v4/nsesss-TrP.xsd“</td>
 </tbody>
 </table>
 
-## <span id="anchor-31"></span><span id="anchor-32"></span>13.3 Kontrola atributu xmlns:mets
+### <span id="anchor-31"></span><span id="anchor-32"></span>13.3 Kontrola atributu xmlns:mets
 
 <td>Atribut má mít hodnotu "<http://www.loc.gov/METS/>".</td>
 
