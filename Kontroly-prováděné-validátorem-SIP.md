@@ -1463,7 +1463,7 @@ Požadavek NSESSS, příloha 2, bod 1.10
 <td>431020</td>
 <td>Element &lt;mets:amdSec&gt; obsahuje více než jeden dceřiný element
 &lt;mets:digiprovMD&gt;.</td>
-<td>34</td>
+<td><a href="#30-konec">30</a></td>
 </tr>
 </tbody>
 </table>
