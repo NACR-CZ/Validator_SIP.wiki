@@ -1346,7 +1346,7 @@ než je &lt;nsesss:Dokument&gt; nebo &lt;nsesss:Spis&gt; nebo
 <td>v pořádku</td>
 <td></td>
 <td></td>
-<td>18</td>
+<td><a href="#18-kontrola-zda-element-metsmets-obsahuje-alespoň-jeden-dceřiný-element-metsamdsec"><a/>18</td>
 </tr>
 <tr class="odd">
 <td>Element &lt;mets:xmlData&gt; obsahuje jiný typ elementu, než je
