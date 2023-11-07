@@ -1364,7 +1364,7 @@ element typu &lt;nsesss:Dokument&gt;, &lt;nsesss:Spis&gt; nebo
 </tbody>
 </table>
 
-# <span id="anchor-88"></span><span id="anchor-89"></span>18 Kontrola, zda element &lt;mets:mets&gt; obsahuje alespoň jeden dceřiný element &lt;mets:amdSec&gt;
+## <span id="anchor-88"></span><span id="anchor-89"></span>18 Kontrola, zda element &lt;mets:mets&gt; obsahuje alespoň jeden dceřiný element &lt;mets:amdSec&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.9
 
@@ -1426,7 +1426,7 @@ vyplněn.</td>
 </tbody>
 </table>
 
-## <span id="anchor-92"></span><span id="anchor-93"></span>18.2 Kontrola, zda element &lt;mets:amdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:digiprovMD&gt;
+#### <span id="anchor-92"></span><span id="anchor-93"></span>18.2 Kontrola, zda element &lt;mets:amdSec&gt; obsahuje právě jeden dceřiný element &lt;mets:digiprovMD&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.10
 
