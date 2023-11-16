@@ -1,4 +1,3 @@
-
 Pravidla pro validaci SIP, verze 04.02.07
 
 **Obsah**
@@ -461,10 +460,78 @@ samostatnou komponentu s vyznačením formy uchování „*kontejner*“
 
 32 [Konec 71](#__RefNumPara__19244_1687973178)
 
+# Přehled změn
 
+<table>
+<colgroup>
+<col style="width: 8%" />
+<col style="width: 8%" />
+<col style="width: 82%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>verze</th>
+<th>datum</th>
+<th>popis změn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>45</td>
+<td></td>
+<td>Výchozí podoba nové verze určené pro validaci SIP podle NSeSSS verze
+4</td>
+</tr>
+<tr class="even">
+<td>‍45.04</td>
+<td></td>
+<td>Zaneseny podněty P. Nimrichtrové</td>
+</tr>
+<tr class="odd">
+<td>‍04.02.02</td>
+<td>15. 9. 2023</td>
+<td><p>Změna označování verze</p>
+<p>Upraveny kontroly do Kontrola zda potomci elementu&lt;mets:mets&gt;,
+kromě elementu &lt;nssess:jineudaje&gt; neobsahují atribut xmlns
+včetně.</p></td>
+</tr>
+<tr class="even">
+<td>‍04.02.03</td>
+<td>22. 9. 2023</td>
+<td>Přijaty starší změny. Doplněny nové úpravy do kapitoly 19.x
+včetně</td>
+</tr>
+<tr class="odd">
+<td>‍04.02.04</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>‍04.02.05</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>‍04.02.06</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>‍04.02.07</td>
+<td></td>
+<td>Odstraněny komentáře. Vypořádány změny.</td>
+</tr>
+<tr class="odd">
+<td>‍04.02.08</td>
+<td></td>
+<td>Upravena podmínka 25.6 Kontrola vyplnění jména ze jmenného
+rejstříku.</td>
+</tr>
+</tbody>
+</table>
 
 1.  <span id="__RefNumPara__51629_439631637"
-    class="anchor"></span>1. Kontrola, zda je posuzovaný SIP adresář nebo
+    class="anchor"></span>Kontrola, zda je posuzovaný SIP adresář nebo
     ZIP
 
 Kontroluje se, zda má posuzovaný SIP podobu adresáře nebo je zabalen
@@ -513,7 +580,7 @@ Požadavek NSESSS 9.2.11.
 </table>
 
 1.  <span id="__RefHeading___Toc11906_1604854354"
-    class="anchor"></span>2. Kontrola, zda lze ZIP rozbalit
+    class="anchor"></span>Kontrola, zda lze ZIP rozbalit
 
 Kontroluje se, zda je došlý soubor typu zip. Zároveň se kontroluje, zda
 přípona souboru odpovídá formátu.
@@ -552,7 +619,7 @@ přípona souboru odpovídá formátu.
 </table>
 
 1.  <span id="__RefHeading___Toc6501_2978758429"
-    class="anchor"></span>3. Kontrola, zda ZIP obsahuje právě jeden adresář
+    class="anchor"></span>Kontrola, zda ZIP obsahuje právě jeden adresář
 
 Požadavek NSESSS 9.2.11.
 
@@ -600,7 +667,7 @@ souboru až na extenzi. Není tomu tak.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc14361_189178154"
-    class="anchor"></span>4. Kontrola, zda SIP obsahuje soubor mets.xml
+    class="anchor"></span>Kontrola, zda SIP obsahuje soubor mets.xml
 
 Požadavek NSESSS 9.2.6.
 
@@ -638,7 +705,7 @@ Požadavek NSESSS 9.2.6.
 </table>
 
 1.  <span id="__RefHeading___Toc14364_189178154"
-    class="anchor"></span>5. Kontrola, zda SIP obsahuje mimo podadresář
+    class="anchor"></span>Kontrola, zda SIP obsahuje mimo podadresář
     komponenty jiný soubor než mets.xml
 
 Požadavek NSESSS 9.2.10.
@@ -680,7 +747,7 @@ mets.xml.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc13524_336557719"
-    class="anchor"></span>6. Kontrola zda SIP obsahuje pouze jeden
+    class="anchor"></span>Kontrola zda SIP obsahuje pouze jeden
     podadresář a zda se jmenuje komponenty
 
 Požadavek NSESSS 9.2.10.
@@ -727,7 +794,7 @@ komponenty.</td>
 </table>
 
 1.  <span id="__RefNumPara__51627_439631637_kopie_1"
-    class="anchor"></span>7. Kontrola, zda není použit BOM (Byte Order
+    class="anchor"></span>Kontrola, zda není použit BOM (Byte Order
     Mark)
 
 Dle NSeSSS je znakovou sadou souboru XML Unicode/UCS v kódování UTF 8
@@ -772,7 +839,7 @@ znakovou sadou souboru XML Unicode/UCS v kódování UTF 8 bez BOM.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc14311_2978758429"
-    class="anchor"></span>8. Zjištění verze NSeSSS dle XML
+    class="anchor"></span>Zjištění verze NSeSSS dle XML
 
 Zjišťuje se, zda je zaslaný SIP vytvořený dle verze 2, 3 či 4 NSESSS.
 Zjišťuje se výskyt řetězce
@@ -861,7 +928,7 @@ xmlns:nsesss=“http://www.mvcr.cz/nsesss/v4“</td>
 </table>
 
 1.  <span id="__RefHeading___Toc47755_1706364036_kopie"
-    class="anchor"></span>9. Kontrola délky názvu SIP
+    class="anchor"></span>Kontrola délky názvu SIP
 
 Kontrola názvu SIP, že obsahuje pouze pouze písmena latinské abecedy bez
 diakritiky, čísla a znaky „\_“ (podtržítko) a „–“ (pomlčka) a jeho délka
@@ -911,7 +978,7 @@ Požadavek NSESSS 9.2.12.
 </table>
 
 1.  <span id="__RefNumPara__8641_2978758429"
-    class="anchor"></span>10. Načtení XML
+    class="anchor"></span>Načtení XML
 
 Spolu s načtením dojde k validaci proti XSD. Pokud je ve schemaLocation
 správný odkaz, použijí se soubory z lokálního disku. V opačném případě
@@ -953,7 +1020,7 @@ se pokusí načíst soubory z odkazů.
 </table>
 
 1.  <span id="__RefNumPara__8711_2978758429"
-    class="anchor"></span>11. Kontrola, zda je deklarováno kódování (znaková
+    class="anchor"></span>Kontrola, zda je deklarováno kódování (znaková
     sada) xml dokumentu v UTF-8
 
 Požadavek 9.2.9
@@ -992,7 +1059,7 @@ Požadavek 9.2.9
 </table>
 
 1.  <span id="__RefHeading___Toc14319_2978758429"
-    class="anchor"></span>12. Kontrola, zda XML obsahuje právě jeden
+    class="anchor"></span>Kontrola, zda XML obsahuje právě jeden
     kořenový element &lt;mets:mets&gt;
 
 Požadavek NSESSS, příloha 2
@@ -1036,7 +1103,7 @@ elementu &lt;ds:Object&gt;.
 </table>
 
 1.  <span id="__RefHeading___Toc14321_2978758429"
-    class="anchor"></span>Element &lt;mets:mets&gt;13. kontroly přítomnosti
+    class="anchor"></span>Element &lt;mets:mets&gt; kontroly přítomnosti
     atributů a jejich hodnot
 
 Kapitola obsahuje testy atributů elementu &lt;mets:mets&gt;. Kompletní
@@ -1044,7 +1111,7 @@ testování může skončit dvěma výsledky a zahajuje se testem 13.1 Kontrola
 atributu xsi:schemaLocation.
 
 1.  <span id="__RefHeading___Toc14323_2978758429"
-    class="anchor"></span>13.1 Kontrola atributu xsi:schemaLocation
+    class="anchor"></span>Kontrola atributu xsi:schemaLocation
 
 Dle přílohy NSESSS č. 2, bod 1.1. má být hodnota atributu:
 
@@ -1105,7 +1172,7 @@ uveden</td>
 </table>
 
 1.  <span id="__RefHeading___Toc14325_2978758429"
-    class="anchor"></span>13.2 Kontrola atributu xmlns:nsesss
+    class="anchor"></span>Kontrola atributu xmlns:nsesss
 
 Atribut má mít hodnotu
 "[http://www.mvcr.cz/nsesss/v4](https://www.mvcr.cz/nsesss/v4)".
@@ -1154,7 +1221,7 @@ Požadavek NSESSS, příloha č. 2, bod 1.1.
 </table>
 
 1.  <span id="__RefHeading___Toc14327_2978758429"
-    class="anchor"></span>13.3 Kontrola atributu xmlns:mets
+    class="anchor"></span>Kontrola atributu xmlns:mets
 
 Atribut má mít hodnotu "<http://www.loc.gov/METS/>".
 
@@ -1202,7 +1269,7 @@ Požadavek NSESSS, příloha č. 2, bod 1.1.
 </table>
 
 1.  <span id="__RefHeading___Toc18691_2978758429"
-    class="anchor"></span>13.4 Kontrola atributu xmlns:tp
+    class="anchor"></span>Kontrola atributu xmlns:tp
 
 Atribut má mít hodnotu " <http://www.mvcr.cz/nsesss/2023/log>".
 
@@ -1252,7 +1319,7 @@ Požadavek NSESSS, příloha č. 2bod 1.1.
 </table>
 
 1.  <span id="__RefHeading___Toc18693_2978758429"
-    class="anchor"></span>13.5 Kontrola atributu xmlns:xlink
+    class="anchor"></span>Kontrola atributu xmlns:xlink
 
 Atribut má mít hodnotu "<http://www.w3.org/1999/xlink>".
 
@@ -1302,7 +1369,7 @@ Požadavek NSESSS, příloha č. 2,bod 1.1.
 </table>
 
 1.  <span id="__RefHeading___Toc18695_2978758429"
-    class="anchor"></span>13.6 Kontrola atributu LABEL
+    class="anchor"></span>Kontrola atributu LABEL
 
 Atribut má mít hodnotu „Datový balíček pro provedení skartačního řízení"
 nebo "Datový balíček pro předávání dokumentů a jejich metadat do
@@ -1372,7 +1439,7 @@ dokumentů a jejich metadat do archivu"</td>
 </table>
 
 1.  <span id="__RefHeading___Toc18697_2978758429"
-    class="anchor"></span>13.7 Kontrola atributu OBJID
+    class="anchor"></span>Kontrola atributu OBJID
 
 OBJID identifikuje balíček SIP. Jde o jedinečný identifikátor balíčku v
 rámci původce. Jeho konstrukce není předepsána.
@@ -1420,7 +1487,7 @@ Požadavek NSESSS, příloha č. 2, bod 1.1.
 </table>
 
 1.  <span id="__RefHeading___Toc14331_2978758429"
-    class="anchor"></span>14. Kontrola zda potomci
+    class="anchor"></span>Kontrola zda potomci
     elementu&lt;mets:mets&gt;, kromě elementu &lt;nssess:jineudaje&gt;
     neobsahují atribut xmlns
 
@@ -1460,7 +1527,7 @@ Požadavek NSESSS, příloha č. 2, bod 1.1.
 </table>
 
 1.  <span id="__RefNumPara__20222_1795861371"
-    class="anchor"></span>15. Kontrola validity xml dokumentu proti
+    class="anchor"></span>Kontrola validity xml dokumentu proti
     schématům mets.xsd a nsesss.xsd
 
 <table>
@@ -1532,7 +1599,7 @@ případu.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc14335_2978758429"
-    class="anchor"></span>16. Kontroly podle pravidel uvedených v příloze č.
+    class="anchor"></span>Kontroly podle pravidel uvedených v příloze č.
     2, jež upravují pravidla uvedená ve schématu mets.xsd a další
     kontroly z toho vyplývající
 
@@ -1543,7 +1610,7 @@ se testem 16.1 Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný
 element &lt;mets:metsHdr&gt;.
 
 1.  <span id="__RefNumPara__9296_2978758429"
-    class="anchor"></span>16.1 Kontrola zda element &lt;mets:mets&gt;
+    class="anchor"></span>Kontrola zda element &lt;mets:mets&gt;
     obsahuje dceřiný element &lt;mets:metsHdr&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.2.
@@ -1583,12 +1650,12 @@ Požadavek NSESSS, příloha 2, bod 1.2.
 </table>
 
 1.  <span id="__RefHeading___Toc18699_2978758429"
-    class="anchor"></span>16.2 Kontrola atributů v &lt;mets:metsHdr&gt;
+    class="anchor"></span>Kontrola atributů v &lt;mets:metsHdr&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.2.
 
 1.  <span id="__RefNumPara__25021_2009956519"
-    class="anchor"></span>16.2.1 Kontrola atributu LASTMODDATE, zda je v
+    class="anchor"></span>Kontrola atributu LASTMODDATE, zda je v
     elementu &lt;mets:metsHdr&gt; uveden.
 
 <table>
@@ -1628,7 +1695,7 @@ uveden.</td>
 </table>
 
 1.  <span id="__RefNumPara__25019_2009956519"
-    class="anchor"></span>16.2.2 Kontrola atributu CREATEDATE, zda je v
+    class="anchor"></span>Kontrola atributu CREATEDATE, zda je v
     elementu &lt;mets:metsHdr&gt; uveden.
 
 <table>
@@ -1668,7 +1735,7 @@ je validní dle normy ISO 8601</td>
 </table>
 
 1.  <span id="__RefHeading___Toc68423_439631637"
-    class="anchor"></span>16.3 Kontrola atributu TYPE, že jeho hodnota je
+    class="anchor"></span>Kontrola atributu TYPE, že jeho hodnota je
     „ORGANIZATION“ nebo „INDIVIDUAL“
 
 Požadavek NSESSS, příloha 2, bod 1.3.
@@ -1710,7 +1777,7 @@ Požadavek NSESSS, příloha 2, bod 1.3.
 </table>
 
 1.  <span id="__RefHeading___Toc68425_439631637"
-    class="anchor"></span>16.4 Kontrola atributu ROLE, že jeho hodnota je
+    class="anchor"></span>Kontrola atributu ROLE, že jeho hodnota je
     „CREATOR“
 
 <table>
@@ -1750,7 +1817,7 @@ Požadavek NSESSS, příloha 2, bod 1.3.
 </table>
 
 1.  <span id="__RefNumPara__25023_2009956519"
-    class="anchor"></span>16.5 Kontrola, zda element &lt;mets:metsHdr&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:metsHdr&gt;
     obsahuje právě jeden dceřiný element &lt;mets:agent&gt; s atributy
     TYPE=“ORGANIZATION“ a ROLE=“CREATOR“
 
@@ -1793,7 +1860,7 @@ Požadavek NSESSS, příloha 2, bod 1.3.
 </table>
 
 1.  <span id="__RefNumPara__34767_584926172"
-    class="anchor"></span>16.6 Kontrola, zda element &lt;mets:metsHdr&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:metsHdr&gt;
     obsahuje dceřiný element &lt;mets:agent&gt; s atributy
     TYPE=“INDIVIDUAL“ a ROLE=“CREATOR“
 
@@ -1834,7 +1901,7 @@ Požadavek NSESSS, příloha 2, bod 1.3.
 </table>
 
 1.  <span id="__RefNumPara__25025_2009956519"
-    class="anchor"></span>16.7 Kontrola atributu ID, zda je v elementu
+    class="anchor"></span>Kontrola atributu ID, zda je v elementu
     &lt;mets:agent&gt; uveden a jeho hodnota není prázdný řetězec
 
 <table>
@@ -1872,7 +1939,7 @@ hodnota je prázdný řetězec</td>
 </table>
 
 1.  <span id="__RefNumPara__26878_2009956519"
-    class="anchor"></span>16.8 Kontrola, zda element &lt;mets:name&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:name&gt;
     obsahuje hodnotu
 
 Element &lt;mets:name&gt; je dle NSESSS povinný a jako takový by měl
@@ -1917,7 +1984,7 @@ hodnotu.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc14339_2978758429"
-    class="anchor"></span>17. Kontroly logických chyb obsahu xml dokumentu
+    class="anchor"></span>Kontroly logických chyb obsahu xml dokumentu
 
 Kapitola obsahuje kontroly podle pravidel uvedených v příloze č. 2, jež
 upravují pravidla uvedená ve schématu mets.xsd a další kontroly z toho
@@ -1925,7 +1992,7 @@ vyplývající. Kompletní testování může skončit dvěma výsledky a zahaju
 se testem [20](#__RefHeading___Toc33975_584926172)
 
 1.  <span id="__RefHeading___Toc33975_584926172"
-    class="anchor"></span>17.1 Kontrola, zda element &lt;mets:mets&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:mets&gt;
     obsahuje právě jeden dceřiný element &lt;mets:dmdSec&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.6.
@@ -1978,7 +2045,7 @@ Požadavek NSESSS, příloha 2, bod 1.6.
 </table>
 
 1.  <span id="__RefNumPara__15285_584926172"
-    class="anchor"></span>17.2 Kontrola, zda element &lt;mets:dmdSec&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:dmdSec&gt;
     obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.6.
@@ -2019,7 +2086,7 @@ Požadavek NSESSS, příloha 2, bod 1.6.
 <td>32</td>
 </tr>
 <tr class="odd">
-<td>Element &lt;mets:dmdSec&gt; obsahuje více než jeden dceřiný element
+<td>‍Element &lt;mets:dmdSec&gt; obsahuje více než jeden dceřiný element
 &lt;mets:mdWrap&gt;</td>
 <td>chyba</td>
 <td>424010</td>
@@ -2031,13 +2098,13 @@ Požadavek NSESSS, příloha 2, bod 1.6.
 </table>
 
 1.  <span id="__RefHeading___Toc33979_584926172"
-    class="anchor"></span>17.3 Element &lt;mets:mdWrap&gt; - kontrola
+    class="anchor"></span>Element &lt;mets:mdWrap&gt; - kontrola
     přítomnosti atributů a jejich hodnot
 
 Požadavek NSESSS, příloha 2, bod 1.7.
 
 1.  <span id="__RefHeading___Toc33981_584926172"
-    class="anchor"></span>17.3.1 Kontrola atributu MDTYPEVERSION, zda je v
+    class="anchor"></span>Kontrola atributu MDTYPEVERSION, zda je v
     elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "4.0"
 
 <table>
@@ -2088,7 +2155,7 @@ jeho hodnota není rovna "4.0".</td>
 </table>
 
 1.  <span id="__RefHeading___Toc27166_2721303823"
-    class="anchor"></span>17.3.2 Kontrola atributu OTHERMDTYPE, zda je v
+    class="anchor"></span>Kontrola atributu OTHERMDTYPE, zda je v
     elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "NSESSS"
 
 <table>
@@ -2137,7 +2204,7 @@ jeho hodnota není rovna "NSESSS".</td>
 </table>
 
 1.  <span id="__RefHeading___Toc27168_2721303823"
-    class="anchor"></span>17.3.3 Kontrola atributu MDTYPE, zda je jeho hodnota
+    class="anchor"></span>Kontrola atributu MDTYPE, zda je jeho hodnota
     "OTHER"
 
 <table>
@@ -2165,7 +2232,7 @@ je "OTHER"</td>
 <td>17.3.4</td>
 </tr>
 <tr class="odd">
-<td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden</td>
+<td>‍Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden</td>
 <td>chyba</td>
 <td>424060</td>
 <td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
@@ -2184,7 +2251,7 @@ hodnota není rovna "OTHER".</td>
 </table>
 
 1.  <span id="__RefHeading___Toc28643_2721303823"
-    class="anchor"></span>17.3.4 Kontrola atributu MIMETYPE, zda je v elementu
+    class="anchor"></span>Kontrola atributu MIMETYPE, zda je v elementu
     &lt;mets:mdWrap&gt; uveden a jeho hodnota je "text/xml"
 
 <table>
@@ -2233,7 +2300,7 @@ hodnota není rovna "text/xml".</td>
 </table>
 
 1.  <span id="__RefHeading___Toc28645_2721303823"
-    class="anchor"></span>17.4. Kontrola, zda element &lt;mets:mdWrap&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:mdWrap&gt;
     obsahuje právě jeden dceřiný element &lt;mets:xmlData&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.8.
@@ -2272,7 +2339,7 @@ Požadavek NSESSS, příloha 2, bod 1.8.
 <td>32</td>
 </tr>
 <tr class="even">
-<td>Element &lt;mets:mdWrap&gt; obsahuje více než jeden dceřiný element
+<td>‍Element &lt;mets:mdWrap&gt; obsahuje více než jeden dceřiný element
 &lt;mets:xmlData&gt;.</td>
 <td>chyba</td>
 <td>425010</td>
@@ -2284,7 +2351,7 @@ Požadavek NSESSS, příloha 2, bod 1.8.
 </table>
 
 1.  <span id="__RefNumPara__35337_2057745147"
-    class="anchor"></span>17.5 Kontrola, zda element &lt;mets:xmlData&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:xmlData&gt;
     obsahuje pouze elementy &lt;nsesss:Dokument&gt; nebo
     &lt;nsesss:Spis&gt; nebo &lt;nsesss:Dil&gt;
 
@@ -2330,7 +2397,7 @@ element typu &lt;nsesss:Dokument&gt;, &lt;nsesss:Spis&gt; nebo
 </table>
 
 1.  <span id="__RefNumPara__17559_2706622409"
-    class="anchor"></span>18 Kontrola, zda element &lt;mets:mets&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:mets&gt;
     obsahuje alespoň jeden dceřiný element &lt;mets:amdSec&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.9
@@ -2372,7 +2439,7 @@ Požadavek NSESSS, příloha 2, bod 1.9
 </table>
 
 1.  <span id="__RefNumPara__17561_2706622409"
-    class="anchor"></span>18.1 Kontrola, zda je atribut ID elementu
+    class="anchor"></span>Kontrola, zda je atribut ID elementu
     &lt;mets:amdSec&gt; vyplněn
 
 <table>
@@ -2410,7 +2477,7 @@ vyplněn.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc21297_2706622409"
-    class="anchor"></span>18.2 Kontrola, zda element &lt;mets:amdSec&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:amdSec&gt;
     obsahuje právě jeden dceřiný element &lt;mets:digiprovMD&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.10
@@ -2461,7 +2528,7 @@ Požadavek NSESSS, příloha 2, bod 1.10
 </table>
 
 1.  <span id="__RefNumPara__13406_1010860644"
-    class="anchor"></span>18.3 Kontrola, zda element &lt;mets:digiprovMD&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:digiprovMD&gt;
     obsahuje právě jeden dceřiný element &lt;mets:mdWrap&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.11
@@ -2500,7 +2567,7 @@ Požadavek NSESSS, příloha 2, bod 1.11
 <td>32</td>
 </tr>
 <tr class="even">
-<td>Element &lt;mets:digiprovMD&gt; obsahuje více než jeden dceřiný
+<td>‍Element &lt;mets:digiprovMD&gt; obsahuje více než jeden dceřiný
 element &lt;mets:mdWrap&gt;.</td>
 <td>chyba</td>
 <td>432010</td>
@@ -2512,7 +2579,7 @@ element &lt;mets:mdWrap&gt;.</td>
 </table>
 
 1.  <span id="__RefNumPara__13408_1010860644"
-    class="anchor"></span>18.3.1 Kontrola atributu MDTYPEVERSION, zda je v
+    class="anchor"></span>Kontrola atributu MDTYPEVERSION, zda je v
     elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "4.0"
 
 <table>
@@ -2561,7 +2628,7 @@ jeho hodnota není rovna "4.0".</td>
 </table>
 
 1.  <span id="__RefNumPara__13410_1010860644"
-    class="anchor"></span>18.3.2 Kontrola atributu OTHERMDTYPE, zda je v
+    class="anchor"></span>Kontrola atributu OTHERMDTYPE, zda je v
     elementu &lt;mets:mdWrap&gt; uveden a jeho hodnota je "TP"
 
 <table>
@@ -2612,7 +2679,7 @@ jeho hodnota není rovna "TP".</td>
 </table>
 
 1.  <span id="__RefNumPara__13412_1010860644"
-    class="anchor"></span>18.3.3 Kontrola atributu MDTYPE, zda je jeho hodnota
+    class="anchor"></span>Kontrola atributu MDTYPE, zda je jeho hodnota
     "OTHER"
 
 <table>
@@ -2640,7 +2707,7 @@ je "OTHER".</td>
 <td>18.3.4</td>
 </tr>
 <tr class="odd">
-<td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
+<td>‍Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
 <td>chyba</td>
 <td>432060</td>
 <td>Atribut MDTYPE není v elementu &lt;mets:mdWrap&gt; uveden.</td>
@@ -2659,7 +2726,7 @@ hodnota není rovna "OTHER".</td>
 </table>
 
 1.  <span id="__RefNumPara__13414_1010860644"
-    class="anchor"></span>18.3.4 Kontrola atributu MIMETYPE, zda je v elementu
+    class="anchor"></span>Kontrola atributu MIMETYPE, zda je v elementu
     &lt;mets:mdWrap&gt; uveden a jeho hodnota je "text/xml"
 
 <table>
@@ -2706,7 +2773,7 @@ hodnota není rovna "text/xml".</td>
 </table>
 
 1.  <span id="__RefNumPara__13416_1010860644"
-    class="anchor"></span>18.4 Kontrola, zda je obsažen transakční protokol
+    class="anchor"></span>Kontrola, zda je obsažen transakční protokol
 
 Požadavek NSESSS, příloha 2, bod 1.12
 
@@ -2750,7 +2817,7 @@ jednou.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc68431_439631637"
-    class="anchor"></span>19. Kontrola, zda se v &lt;mets:mets&gt; vyskytuje
+    class="anchor"></span>Kontrola, zda se v &lt;mets:mets&gt; vyskytuje
     element &lt;mets:fileSec&gt;
 
 Požadavek NSESSS, kapitola 6.2 Skartační řízení; příloha 2, bod 1.13
@@ -2821,7 +2888,7 @@ hodnotou "ano" a element nsesss:Komponenta.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc17060_4091241178"
-    class="anchor"></span>19.1 Kontrola, zda element &lt;mets:fileGrp&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:fileGrp&gt;
     obsahuje alespoň jeden element &lt;mets:file&gt;
 
 Požadavek NSESSS, příloha 2, body 1.14 a 1.15
@@ -2863,7 +2930,7 @@ element &lt;mets:file&gt;.</td>
 </table>
 
 1.  <span id="__RefNumPara__16376_1010860644"
-    class="anchor"></span>19.1.1 Kontrola atributu ID elementu
+    class="anchor"></span>Kontrola atributu ID elementu
     &lt;mets:file&gt;
 
 <table>
@@ -2904,7 +2971,7 @@ FILEID elementů &lt;mets:fptr&gt;.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc17064_4091241178"
-    class="anchor"></span>19.1.2 Kontrola atributu DMDID elementu
+    class="anchor"></span>Kontrola atributu DMDID elementu
     &lt;mets:file&gt;
 
 Hodnotě atributu DMDID právě jednoho elementu &lt;mets:file&gt; musí
@@ -2969,7 +3036,7 @@ prázdný.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc17066_4091241178"
-    class="anchor"></span>19.1.3 Kontrola atributu MIMETYPE elementu
+    class="anchor"></span>Kontrola atributu MIMETYPE elementu
     &lt;mets:file&gt;
 
 Použitý mimetype musí být registrován IANA
@@ -3033,7 +3100,7 @@ existuje..</td>
 </table>
 
 1.  <span id="__RefHeading___Toc68433_439631637"
-    class="anchor"></span>19.1.4 Kontrola atributu CHECKSUMTYPE elementu
+    class="anchor"></span>Kontrola atributu CHECKSUMTYPE elementu
     &lt;mets:file&gt;
 
 Povoleny jsou pouze hodnoty SHA-256 a SHA-512.
@@ -3084,7 +3151,7 @@ hodnota neodpovídá hodnotě SHA-256 nebo SHA-512.</td>
 </table>
 
 1.  <span id="__RefNumPara__30570_2706622409"
-    class="anchor"></span>19.1.5 Kontrola atributu CHECKSUM elementu
+    class="anchor"></span>Kontrola atributu CHECKSUM elementu
     &lt;mets:file&gt;
 
 <table>
@@ -3121,7 +3188,7 @@ hodnota neodpovídá hodnotě SHA-256 nebo SHA-512.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc17072_4091241178"
-    class="anchor"></span>19.1.6 Kontrola atributu SIZE elementu
+    class="anchor"></span>Kontrola atributu SIZE elementu
     &lt;mets:file&gt;
 
 <table>
@@ -3158,7 +3225,7 @@ hodnota neodpovídá hodnotě SHA-256 nebo SHA-512.</td>
 </table>
 
 1.  <span id="__RefNumPara__31351_2706622409"
-    class="anchor"></span>19.1.7 Kontrola atributu CREATED elementu
+    class="anchor"></span>Kontrola atributu CREATED elementu
     &lt;mets:file&gt;
 
 <table>
@@ -3195,7 +3262,7 @@ hodnota neodpovídá hodnotě SHA-256 nebo SHA-512.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc17076_4091241178"
-    class="anchor"></span>19.2 Kontrola, zda element &lt;mets:file&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:file&gt;
     obsahuje právě jeden dceřiný element &lt;mets:FLocat&gt;
 
 Element &lt;mets:file&gt; musí obsahovat právě jeden dceřiný element a
@@ -3249,7 +3316,7 @@ Požadavek NSESSS, příloha 2, bod 1.16
 </table>
 
 1.  <span id="__RefHeading___Toc17078_4091241178"
-    class="anchor"></span>19.2.1 Kontrola atributu xlink:type
+    class="anchor"></span>Kontrola atributu xlink:type
 
 <table>
 <colgroup>
@@ -3292,7 +3359,7 @@ Požadavek NSESSS, příloha 2, bod 1.16
 </table>
 
 1.  <span id="__RefHeading___Toc17080_4091241178"
-    class="anchor"></span>19.2.2 Kontrola atributu xlink:href
+    class="anchor"></span>Kontrola atributu xlink:href
 
 Ověřuje se, zda je atribut uveden, zda obsahuje hodnotu a zda neobsahuje
 znaky nedovolené specifikací XSD:anyURI
@@ -3354,7 +3421,7 @@ Zakázané sekvence: ../, ./, //
 </table>
 
 1.  <span id="__RefHeading___Toc17082_4091241178"
-    class="anchor"></span>19.2.3 Kontrola atributu LOCTYPE
+    class="anchor"></span>Kontrola atributu LOCTYPE
 
 <table>
 <colgroup>
@@ -3382,10 +3449,10 @@ Zakázané sekvence: ../, ./, //
 <td>19.3</td>
 </tr>
 <tr class="even">
-<td>Atribut LOCTYPE není uveden.</td>
+<td>‍Atribut LOCTYPE není uveden.</td>
 <td>chyba</td>
 <td>443010</td>
-<td>Atribut LOCTYPE není uveden.</td>
+<td>‍Atribut LOCTYPE není uveden.</td>
 <td>32</td>
 </tr>
 <tr class="odd">
@@ -3399,7 +3466,7 @@ Zakázané sekvence: ../, ./, //
 </table>
 
 1.  <span id="__RefNumPara__34471_2706622409"
-    class="anchor"></span>19.3 Kontrola, zda soubor uvedený v atributu
+    class="anchor"></span>Kontrola, zda soubor uvedený v atributu
     xlink:href elementu FLocat existuje
 
 Jako oddělovač v cestě k souboru se akceptuje pouze znak slash „/“.
@@ -3445,7 +3512,7 @@ neexistuje</td>
 </table>
 
 1.  <span id="__RefHeading___Toc17086_4091241178"
-    class="anchor"></span>19.4 Kontrola, zda je na soubor v adresáři
+    class="anchor"></span>Kontrola, zda je na soubor v adresáři
     komponenty odkazováno v atributu xlink:href některého z elementů
     &lt;mets:FLocat&gt;
 
@@ -3489,7 +3556,7 @@ xlink:href elementu FLocat.</td>
 </table>
 
 1.  <span id="__RefNumPara__36053_2706622409"
-    class="anchor"></span>19.5 Ověření kontrolních součtů souborů
+    class="anchor"></span>Ověření kontrolních součtů souborů
 
 Kontrolní součet uvedený v atributu CHECKSUM se porovná s kontrolním
 součtem spočítaným metodou uvedenou v atributu CHECKSUMTYPE.
@@ -3530,7 +3597,7 @@ Požadavek NSESSS, příloha 2, bod 1.15
 </table>
 
 1.  <span id="__RefHeading___Toc17090_4091241178"
-    class="anchor"></span>19.6 Ověření, zda je velikost souboru shodná s
+    class="anchor"></span>Ověření, zda je velikost souboru shodná s
     hodnotou v atributu SIZE
 
 Požadavek NSESSS, příloha 2, bod 1.16
@@ -3570,7 +3637,7 @@ v atributu SIZE.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc17092_4091241178"
-    class="anchor"></span>19.7 Ověření, zda formát souboru odpovídá mimetype
+    class="anchor"></span>Ověření, zda formát souboru odpovídá mimetype
 
 Pomocí DROID se ověří, zda formát souboru odpovídá mimetype uvedené v
 atributu MIMETYPE.
@@ -3612,7 +3679,7 @@ v atributu MIMETYPE.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc33983_584926172"
-    class="anchor"></span>20 Kontrola, zda element &lt;mets:mets&gt;
+    class="anchor"></span>Kontrola, zda element &lt;mets:mets&gt;
     obsahuje právě jeden dceřiný element &lt;mets:structMap&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.1
@@ -3642,7 +3709,7 @@ Požadavek NSESSS, příloha 2, bod 1.1
 <td>20.1</td>
 </tr>
 <tr class="odd">
-<td>Element &lt;mets:mets&gt; neobsahuje dceřiný element
+<td>‍Element &lt;mets:mets&gt; neobsahuje dceřiný element
 &lt;mets:structMap&gt;</td>
 <td>chyba</td>
 <td>451000</td>
@@ -3663,7 +3730,7 @@ Požadavek NSESSS, příloha 2, bod 1.1
 </table>
 
 1.  <span id="__RefNumPara__21695_1010860644"
-    class="anchor"></span>20.1 Kontrola, zda je v elementu &lt;mets:div&gt;
+    class="anchor"></span>Kontrola, zda je v elementu &lt;mets:div&gt;
     obsažen atribut DMDID
 
 Element &lt;mets:div&gt; musí obsahovat atribut DMDID. Hodnota DMDID
@@ -3726,7 +3793,7 @@ hodnotě ID objektu v části &lt;dmdSec&gt;.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc21324_2706622409"
-    class="anchor"></span>20.2 Kontrola, zda je v elementu &lt;mets:div&gt;
+    class="anchor"></span>Kontrola, zda je v elementu &lt;mets:div&gt;
     obsažen atribut ADMID a jeho hodnoty
 
 Kontrola, zda ID uvedené v ADMID odpovídá ID některému z elementů
@@ -3786,7 +3853,7 @@ hodnotě ID amdSecu.</td>
 </table>
 
 1.  <span id="__RefNumPara__21328_2706622409"
-    class="anchor"></span>20.3 Kontrola, zda je v elementu &lt;mets:div&gt;
+    class="anchor"></span>Kontrola, zda je v elementu &lt;mets:div&gt;
     obsažen atribut Type a obsahuje přípustnou hodnotu "spisový plán",
     "věcná skupina", "typový spis", "součást", "dil", "spis",
     "dokument", "komponenta"
@@ -3857,7 +3924,7 @@ na který je odkazováno. Hodnota atributu TYPE je …, ale objekt je
 </table>
 
 1.  <span id="__RefHeading___Toc25238_527687288"
-    class="anchor"></span>20.4 Kontrola, zda mateřskou entitou elementu
+    class="anchor"></span>Kontrola, zda mateřskou entitou elementu
     &lt;mets:fprt&gt; je element &lt;mets:div&gt; s atributem
     Type=“komponenta“
 
@@ -3902,7 +3969,7 @@ Požadavek NSESSS, příloha 2, bod 1.19
 </table>
 
 1.  <span id="__RefHeading___Toc17054_4091241178"
-    class="anchor"></span>20.5 Kontrola atributu FILEID v elementu
+    class="anchor"></span>Kontrola atributu FILEID v elementu
     &lt;mets:fptr&gt;
 
 Požadavek NSESSS, příloha 2, bod 1.19
@@ -3960,7 +4027,7 @@ jediného elementu &lt;mets:file&gt;</td>
 </table>
 
 1.  <span id="__RefNumPara__21291_2706622409"
-    class="anchor"></span>21 Kontrola, zda zanoření elementů v sekci
+    class="anchor"></span>Kontrola, zda zanoření elementů v sekci
     &lt;mets:structMap&gt; odpovídá NS. Spisový plán má více věcných
     skupin. Věcné skupiny maj spisy nebo typové spisy nebo dokumenty.
     Typové spisy mají díly. Spisy a díly mají dokumenty. Dokumenty mají
@@ -4209,7 +4276,7 @@ dceřiný element jiného typu než &lt;mets:fptr&gt;.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc68435_439631637"
-    class="anchor"></span>22 Kontrola, zda element &lt;nsesss:Dokument&gt;,
+    class="anchor"></span>Kontrola, zda element &lt;nsesss:Dokument&gt;,
     jehož předkem je element &lt;nsesss:Spis&gt; nebo &lt;nsesss:Dil&gt;
     neobsahuje v sekci &lt;nsesss:Trideni&gt; element
     &lt;nsesss:MaterskeEntity&gt;
@@ -4260,7 +4327,7 @@ atributu ID elementu &lt;nsesss:Dokument&gt; je ...</td>
 </table>
 
 1.  <span id="__RefHeading___Toc68437_439631637"
-    class="anchor"></span>23 Porovnání zda část spisového plánu od entity
+    class="anchor"></span>Porovnání zda část spisového plánu od entity
     spisový plán po entitu dokument uvedená v sekci
     &lt;mets:structMap&gt; se shoduje s částí spisového plánu uvedeného
     ve jmenném prostoru nsesss v sekci &lt;mets:dmdSec&gt;
@@ -4349,7 +4416,7 @@ DMDID=... v části structMap není.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc53729_1795861371"
-    class="anchor"></span>24 Kontrola, zda přiložený soubor uvedený v sekci
+    class="anchor"></span>Kontrola, zda přiložený soubor uvedený v sekci
     &lt;mets:file&gt; patří do stejné nsesss:Komponenta jako jeho obraz
     uveden ve strukturální mapě v tagu &lt;mets:div&gt;
 
@@ -4396,7 +4463,7 @@ dokumentu jako její obraz uvedený ve strukturální mapě v elementu
 </table>
 
 1.  <span id="__RefHeading___Toc19712_1687973178"
-    class="anchor"></span>25 Testy obsahu
+    class="anchor"></span>Testy obsahu
 
 Kapitola obsahuje testy faktického vyplnění některých elementů.
 Kompletní testování může skončit dvěma výsledky a zahajuje se testem
@@ -4438,7 +4505,7 @@ Požadavek NSESSS, bod 2.7.1.
 </table>
 
 1.  <span id="__RefHeading___Toc1829_1121532968"
-    class="anchor"></span>25.1 Kontrola duplicity identifikátorů (včetně
+    class="anchor"></span>Kontrola duplicity identifikátorů (včetně
     zdroje)
 
 V SIPu se nesmí vyskytovat dvě entity, které mají stejný identifikátor
@@ -4489,7 +4556,7 @@ obsah.</td>
 </table>
 
 1.  <span id="__RefNumPara__16020_2978758429"
-    class="anchor"></span>25.2 Kontrola vyplnění identifikátorů
+    class="anchor"></span>Kontrola vyplnění identifikátorů
 
 Každá entita ve spisové službě musí mít jedinečný identifikátor.
 
@@ -4530,7 +4597,7 @@ hodnotu.</td>
 </table>
 
 1.  <span id="__RefNumPara__17921_2978758429"
-    class="anchor"></span>25.3 Kontrola vyplnění zdroje u
+    class="anchor"></span>Kontrola vyplnění zdroje u
     &lt;nsesss:Identifikator&gt;
 
 U každého identifikátoru by měl být vyplněn zdroj.
@@ -4579,7 +4646,7 @@ zdroj.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc47763_1706364036"
-    class="anchor"></span>25.4 Kontrola vyplnění evidenčního čísla spisu a
+    class="anchor"></span>Kontrola vyplnění evidenčního čísla spisu a
     dokumentu.
 
 Evidenční číslo může být vynecháno pro spisy uzavřené před 1. 8. 2012.
@@ -4628,7 +4695,7 @@ komentář prvku &lt;EvidencniCislo&gt;
 </table>
 
 1.  <span id="__RefHeading___Toc47765_1706364036"
-    class="anchor"></span>25.5 Kontrola vyplnění pořadového čísla dokumentu,
+    class="anchor"></span>Kontrola vyplnění pořadového čísla dokumentu,
     pod nímž je evidován v elektronickém systému spisové služby
 
 Pořadové číslo musí být vyplněno, pokud se nejedná o samostatnou
@@ -4677,7 +4744,7 @@ Požadavek Vyhlášky 259/2012 Sb., § 10 odst. 1 písm. a), příloha 2
 </table>
 
 1.  <span id="__RefHeading___Toc47769_1706364036"
-    class="anchor"></span>25.6 Kontrola vyplnění jména ze jmenného rejstříku
+    class="anchor"></span>Kontrola vyplnění jména ze jmenného rejstříku
 
 -   
 
@@ -4734,7 +4801,7 @@ identifikátor</td>
 </table>
 
 1.  <span id="__RefNumPara__36744_2057745147"
-    class="anchor"></span>25.7 Kontrola ukládací jednotky u analogových
+    class="anchor"></span>Kontrola ukládací jednotky u analogových
     dokumentů
 
 Je-li dokument označen jako analogový, musí být uvedena ukládací
@@ -4788,7 +4855,7 @@ Požadavek NSESSS, příloha 2 (ManipulaceDokumentu/UkladaciJednotka )
 </table>
 
 1.  <span id="__RefHeading___Toc23966_527687288"
-    class="anchor"></span>25.8 Kontrola umístění u spisu
+    class="anchor"></span>Kontrola umístění u spisu
 
 Pokud jsou ve spisu analogové dokumenty, včásti
 Spis/EvidencniUdaje/Manipulace se vprvku &lt;nsesss: Umisteni“&gt;
@@ -4854,7 +4921,7 @@ Spis/evidencniUdaje/Manipulace uveden a je vyplněn</td>
 </table>
 
 1.  <span id="__RefNumPara__16443_2978758429"
-    class="anchor"></span>25.9 Dokument bez komponent musí být označen jako
+    class="anchor"></span>Dokument bez komponent musí být označen jako
     analogový
 
 Neobsahuje-li dokument žádné komponenty, musí být analogový dokument =
@@ -4900,7 +4967,7 @@ analogový.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc1837_1121532968"
-    class="anchor"></span>25.10 Seskupení obsahující analogový dokument musí
+    class="anchor"></span>Seskupení obsahující analogový dokument musí
     mít element &lt;nsesss:AnalogovyDokument&gt; s hodnotou ano
 
 Obsahuje-li seskupení (věcná skupina, spis, typový spis, součást a díl)
@@ -4966,7 +5033,7 @@ analogové</td>
 </table>
 
 1.  <span id="__RefNumPara__66258_439631637"
-    class="anchor"></span>25.11 Kontrola komponent u digitálního dokumentu
+    class="anchor"></span>Kontrola komponent u digitálního dokumentu
 
 Pokud element &lt;nsesss:Dokument&gt; obsahuje v hierarchii dětských
 elementů &lt;nsesss:EvidencniUdaje&gt;, &lt;nsesss:Manipulace&gt;
@@ -5064,7 +5131,7 @@ odkazy z &lt;mets:div&gt; TYPE=”komponenta”, kterému není podřízen
 </table>
 
 1.  <span id="__RefHeading___Toc19720_1687973178"
-    class="anchor"></span>26 Kontroly související se skartační lhůtou
+    class="anchor"></span>Kontroly související se skartační lhůtou
 
     1.  <span id="__RefHeading___Toc53733_1795861371"
         class="anchor"></span>Kontrola, zda je u základní entity uveden
@@ -5109,7 +5176,7 @@ Datace vyřazení musí být jen u základní entity (Díl/Spis/Dokument)
 </table>
 
 1.  <span id="__RefHeading___Toc19722_1687973178"
-    class="anchor"></span>26.1 Kontrola, zda je správně uveden rok skartační
+    class="anchor"></span>Kontrola, zda je správně uveden rok skartační
     operace Dokumentu
 
 V hierarchii dětských elementů &lt;nsesss:Dokument&gt;,
@@ -5161,7 +5228,7 @@ události + 1 + skartační lhůta).</td>
 </table>
 
 1.  <span id="__RefNumPara__85019_1786938960"
-    class="anchor"></span>26.2 Kontrola, zda je správně uveden rok skartační
+    class="anchor"></span>Kontrola, zda je správně uveden rok skartační
     operace Dílu nebo Spisu
 
 Pokud je základní entitou díl (&lt;nsesss:Dil&gt;) nebo spis
@@ -5215,7 +5282,7 @@ skartační operace u dokumentů - záleží na tom, co je vyšší)</td>
 </table>
 
 1.  <span id="__RefHeading___Toc19726_1687973178"
-    class="anchor"></span>26.3 Kontrola, zda nastal rok skartační operace
+    class="anchor"></span>Kontrola, zda nastal rok skartační operace
     základní entity
 
 Pokud je základní entitou díl (&lt;nsesss:Dil&gt;), spis
@@ -5262,10 +5329,10 @@ ještě nenadešel uváděný rok skartační operace.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc53735_1795861371"
-    class="anchor"></span>27 Kontroly související se skartačním řízením
+    class="anchor"></span>Kontroly související se skartačním řízením
 
     1.  <span id="__RefHeading___Toc19728_1687973178"
-        class="anchor"></span>27.1 Kontrola, zda jsou vyřešeny konflikty
+        class="anchor"></span>Kontrola, zda jsou vyřešeny konflikty
         skartačních režimů – skartační znaky
 
 Pokud je základní entitou díl (&lt;nsesss:Dil&gt;) nebo spis
@@ -5318,7 +5385,7 @@ podle nejvyššího skartačního znaku dokumentu).</td>
 </table>
 
 1.  <span id="__RefHeading___Toc19730_1687973178"
-    class="anchor"></span>27.2 Kontrola, zda mateřská entita obsahuje
+    class="anchor"></span>Kontrola, zda mateřská entita obsahuje
     skartační režim
 
 Entita věcná skupina (&lt;nsesss:VecnaSkupina&gt;), která je rodičovskou
@@ -5367,7 +5434,7 @@ elementu &lt;nsesss:Vyrazovani&gt; element
 </table>
 
 1.  <span id="__RefHeading___Toc19732_1687973178"
-    class="anchor"></span>27.3 Kontrola, zda dokument jako základní entita
+    class="anchor"></span>Kontrola, zda dokument jako základní entita
     obsahuje element Vyřízení
 
 Pokud je základní entitou dokument (&lt;nsesss:Dokument&gt;), potom její
@@ -5412,7 +5479,7 @@ elementu &lt;nsesss:EvidencniUdaje&gt; element
 </table>
 
 1.  <span id="__RefHeading___Toc19734_1687973178"
-    class="anchor"></span>27.4 Kontrola souslednosti data otevření a uzavření
+    class="anchor"></span>Kontrola souslednosti data otevření a uzavření
     entity
 
 V elementu &lt;nsesss:Manipulace&gt; obsahuje dětský element
@@ -5461,7 +5528,7 @@ věcné skupiny, typového spisu, součásti, dílu nebo spisu.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc19736_1687973178"
-    class="anchor"></span>27.5 Kontrola použití elementu SkartacniRizeni u
+    class="anchor"></span>Kontrola použití elementu SkartacniRizeni u
     základní entity
 
 Element &lt;nsesss:SkartacniRizeni&gt; je uveden v hierarchii dětských
@@ -5521,7 +5588,7 @@ díl)</td>
 </table>
 
 1.  <span id="__RefHeading___Toc19738_1687973178"
-    class="anchor"></span>27.6. Kontrola souladu datace elementu
+    class="anchor"></span>Kontrola souladu datace elementu
     SkartacniRizeni vs. RokSkartacniOperace
 
 V elementu &lt;nsesss:SkartacniRizeni&gt; obsahuje element
@@ -5570,7 +5637,7 @@ operace.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc19740_1687973178"
-    class="anchor"></span>27.7 Kontrola roku skartačního řízení
+    class="anchor"></span>Kontrola roku skartačního řízení
 
 V elementu &lt;nsesss:SkartacniRizeni&gt; obsahuje element
 &lt;nsesss:Datum&gt; hodnotu, která je menší nebo rovna aktuálnímu roku.
@@ -5615,11 +5682,11 @@ rodičovského elementu &lt;nsesss:DataceVyrazeni&gt; stejné entity.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc19742_1687973178"
-    class="anchor"></span>27.8 Kontrola časových údajů Určeného časového
+    class="anchor"></span>Kontrola časových údajů Určeného časového
     období
 
     1.  <span id="__RefNumPara__62218_3243952077"
-        class="anchor"></span>27.8.1 Pokud je v elementu
+        class="anchor"></span>Pokud je v elementu
         &lt;nsesss:UrceneCasoveObdobi&gt; uveden dětský element
         &lt;nsesss:DatumDo&gt;, potom je jeho hodnota větší než
         &lt;nsesss:DatumOd&gt;.
@@ -5664,7 +5731,7 @@ element &lt;nsesss:DatumDo&gt;, jeho hodnota není větší než
 </table>
 
 1.  <span id="__RefNumPara__63003_3243952077"
-    class="anchor"></span>27.8.2 Pokud je v elementu
+    class="anchor"></span>Pokud je v elementu
     &lt;nsesss:UrceneCasoveObdobi&gt; uveden dětský element
     &lt;nsesss:MesicDo&gt;, potom je jeho hodnota větší než
     &lt;nsesss:MesicOd&gt;.
@@ -5707,7 +5774,7 @@ element &lt;nsesss:MesicDo&gt;, jeho hodnota není větší než
 </table>
 
 1.  <span id="__RefNumPara__63005_3243952077"
-    class="anchor"></span>27.8.3 Pokud je v elementu
+    class="anchor"></span>Pokud je v elementu
     &lt;nsesss:UrceneCasoveObdobi&gt; uveden dětský element
     &lt;nsesss:RokDo&gt;, potom je jeho hodnota větší než
     &lt;nsesss:RokOd&gt;.
@@ -5752,7 +5819,7 @@ element &lt;nsesss:RokDo&gt;, jeho hodnota není větší než
 </table>
 
 1.  <span id="__RefHeading___Toc19746_1687973178"
-    class="anchor"></span>27.9 Kontrola, zda je Dokument jako základní entita
+    class="anchor"></span>Kontrola, zda je Dokument jako základní entita
     zatříděn
 
 Pokud je základní entitou dokument (&lt;nsesss:Dokument&gt;), obsahuje v
@@ -5797,14 +5864,14 @@ hierarchii dětských elementů &lt;nsesss:EvidencniUdaje&gt;,
 </table>
 
 1.  <span id="__RefHeading___Toc19748_1687973178"
-    class="anchor"></span>27.10 Kontrola vyplnění příjemce u odeslaného
+    class="anchor"></span>Kontrola vyplnění příjemce u odeslaného
     dokumentu
 
 Kontrola se neprovádí pokud byla základní entita vyřízena/uzavřena do
 31. 7. 2012 včetně.
 
 1.  <span id="__RefNumPara__63011_3243952077"
-    class="anchor"></span>27.10.1 Pokud existuje element &lt;nsesss:Vyrizeni&gt;
+    class="anchor"></span>Pokud existuje element &lt;nsesss:Vyrizeni&gt;
     a obsahuje dětský element &lt;nsesss:DatumOdeslani&gt;, pak současně
     obsahuje i element &lt;nsesss:Prijemce&gt;.
 
@@ -5844,7 +5911,7 @@ Kontrola se neprovádí pokud byla základní entita vyřízena/uzavřena do
 </table>
 
 1.  <span id="__RefNumPara__63013_3243952077"
-    class="anchor"></span>27.10.2 Pokud existuje element &lt;nsesss:Vyrizeni&gt;
+    class="anchor"></span>Pokud existuje element &lt;nsesss:Vyrizeni&gt;
     a obsahuje dětský element &lt;nsesss:Prijemce&gt;, je uveden i
     element &lt;nsesss:DatumOdeslani&gt;.
 
@@ -5884,13 +5951,13 @@ Kontrola se neprovádí pokud byla základní entita vyřízena/uzavřena do
 </table>
 
 1.  <span id="__RefHeading___Toc19756_1687973178"
-    class="anchor"></span>27.11 Kontrola ověření autentizačních prvků
+    class="anchor"></span>Kontrola ověření autentizačních prvků
 
 Kontrola se neprovádí pokud byla základní entita vyřízena/uzavřena do
 31. 7. 2012 včetně.
 
 1.  <span id="__RefNumPara__63023_3243952077"
-    class="anchor"></span>27.11.1 Kontrola přítomnosti strojového zápisu času
+    class="anchor"></span>Kontrola přítomnosti strojového zápisu času
     opatření komponenty (počítačového souboru) elektronickým podpisem,
     elektronickou značkou nebo časovým razítkem.
 
@@ -5930,7 +5997,7 @@ razítkem.</td>
 </table>
 
 1.  <span id="__RefNumPara__63025_3243952077"
-    class="anchor"></span>27.11.2 Kontrola přítomnosti strojový zápis času
+    class="anchor"></span>Kontrola přítomnosti strojový zápis času
     ověření elektronického podpisu, elektronické značky nebo časového
     razítka.
 
@@ -5969,7 +6036,7 @@ elektronické značky nebo časového razítka.</td>
 </table>
 
 1.  <span id="__RefNumPara__63027_3243952077"
-    class="anchor"></span>27.11.3 Kontrola přítomnosti strojového zápisu času, k
+    class="anchor"></span>Kontrola přítomnosti strojového zápisu času, k
     němuž je vztaženo posuzování platnosti elektronického podpisu,
     elektronické značky nebo časového razítka.
 
@@ -6010,7 +6077,7 @@ elektronického podpisu, elektronické značky nebo časového razítka.</td>
 </table>
 
 1.  <span id="__RefNumPara__63029_3243952077"
-    class="anchor"></span>27.11.4 Kontrola souladu rozsahu platnosti certifikátu
+    class="anchor"></span>Kontrola souladu rozsahu platnosti certifikátu
     elektronického podpisu, elektronické značky nebo časového razítka.
 
 <table>
@@ -6052,7 +6119,7 @@ elektronické značky nebo časového razítka.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc19760_1687973178"
-    class="anchor"></span>27.12 Kontrola vyplnění hodnot názvu
+    class="anchor"></span>Kontrola vyplnění hodnot názvu
 
 Tag &lt;nsesss:nazev&gt; musí být vyplněn – u entit Komponenta,
 Dokument, Spis, Věcná skupina, Skartační režim, Spisový plán, Typový
@@ -6097,7 +6164,7 @@ nebo objektu vystihující jejich stručný obsah).</td>
 </table>
 
 1.  <span id="__RefHeading___Toc19762_1687973178"
-    class="anchor"></span>27.13 Upozornění na použití prvku neevidence
+    class="anchor"></span>Upozornění na použití prvku neevidence
 
 Použití elementu &lt;nsesss:neevidence&gt; je možné pouze ve výjimečných
 případech: „Sada elementů pro popis entit, které neprošly evidencí
@@ -6139,7 +6206,7 @@ neevidovaných entit.“
 </table>
 
 1.  <span id="__RefHeading___Toc19764_1687973178"
-    class="anchor"></span>27.14 Kontrola, zda jsou vyřešeny konflikty
+    class="anchor"></span>Kontrola, zda jsou vyřešeny konflikty
     skartačních režimů – skartační lhůty
 
 Pokud je základní entitou díl (&lt;nsesss:Dil&gt;) nebo spis
@@ -6188,7 +6255,7 @@ rovna nejvyšší skartační lhutě entity dokument
 </table>
 
 1.  <span id="__RefHeading___Toc19766_1687973178"
-    class="anchor"></span>27.15 Kontrola spisových znaků v seskupení
+    class="anchor"></span>Kontrola spisových znaků v seskupení
 
 Pokud je základní entitou díl (&lt;nsesss:Dil&gt;) nebo spis
 (&lt;nsesss:Spis&gt;), potom v hierarchii dětských elementů
@@ -6239,7 +6306,7 @@ neshodují s příslušnými hodnotami dětské entity dokument
 </table>
 
 1.  <span id="__RefHeading___Toc199151_1622069679"
-    class="anchor"></span>28 Kontrola spisového znaku
+    class="anchor"></span>Kontrola spisového znaku
 
 Při kontrole spisového znaku je uzavřená množina oddělovačů
 
@@ -6261,7 +6328,7 @@ součet délek řetězců A a B. U nejvýše postavené věcné skupiny je spiso
 znak roven jednoduchému spisovému znaku.
 
 1.  <span id="__RefHeading___Toc199153_1622069679"
-    class="anchor"></span>28.1 Kontrola vyplnění jednoduchého spisového znaku
+    class="anchor"></span>Kontrola vyplnění jednoduchého spisového znaku
     u věcných skupin
 
 Element &lt;nsesss:JednoduchySpisovyZnak&gt; a nesmí být prázdný.
@@ -6302,11 +6369,11 @@ zelementů &lt;nsesss:JednoduchySpisovyZnak&gt; není vyplněn).</td>
 </table>
 
 1.  <span id="__RefHeading___Toc199155_1622069679"
-    class="anchor"></span>28.2 Kontrola plně určeného spisového znaku u věcné
+    class="anchor"></span>Kontrola plně určeného spisového znaku u věcné
     skupiny
 
     1.  <span id="__RefHeading___Toc26936_4049285487"
-        class="anchor"></span>28.2.1 Kontrola spisového znaku u nejvýše
+        class="anchor"></span>Kontrola spisového znaku u nejvýše
         postavené věcné skupiny
 
 Jednoduchý spisový znak musí být roven spisovému znaku.
@@ -6346,7 +6413,7 @@ postavení v hierarchické struktuře spisového plánu.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc26938_4049285487"
-    class="anchor"></span>28.2.2 Kontrola spisového znaku dceřiné věcné skupiny
+    class="anchor"></span>Kontrola spisového znaku dceřiné věcné skupiny
 
 Pro každou dceřinou věcnou skupinu uvedenou ve strukturální mapě musí
 spisový znak vyhovovat následujícím podmínkám:
@@ -6394,7 +6461,7 @@ postavení v hierarchické struktuře spisového plánu.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc199157_1622069679"
-    class="anchor"></span>28.3 Kontrola struktury spisového znaku u součásti
+    class="anchor"></span>Kontrola struktury spisového znaku u součásti
 
 Pro každou součást uvedenou ve strukturální mapě musí spisový znak
 vyhovovat následujícím podmínkám:
@@ -6442,7 +6509,7 @@ postavení v hierarchické struktuře spisového plánu.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc199159_1622069679"
-    class="anchor"></span>28.4 Kontrola spisového znaku u typového spisu
+    class="anchor"></span>Kontrola spisového znaku u typového spisu
 
 Jednoduchý spisový znak a spisový znak typového spisu musí být shodný se
 spisovým znakem a jednoduchým spisovým znakem nejbližší nadřazené věcné
@@ -6485,7 +6552,7 @@ se liší.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc23968_527687288"
-    class="anchor"></span>28.5 Kontrola přítomnosti tagu UrcenoProTypovéSpisy
+    class="anchor"></span>Kontrola přítomnosti tagu UrcenoProTypovéSpisy
 
 Jedná-li se o věcnou skupinu určenou pro typové spisy, musí být uveden v
 hierarchnii VecnaSkupina/EvidencniUdaje atribut
@@ -6528,7 +6595,7 @@ nebo dokumenty.</td>
 <td>32</td>
 </tr>
 <tr class="even">
-<td>Ve věcné skupině jsou typové spisy a není označena tagem
+<td>‍Ve věcné skupině jsou typové spisy a není označena tagem
 &lt;UrcenoProTypoveSpisy&gt;</td>
 <td>chyba</td>
 <td>nová</td>
@@ -6539,7 +6606,7 @@ nebo dokumenty.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc199161_1622069679"
-    class="anchor"></span>28.6 Kontrola spisového znaku u základní entity
+    class="anchor"></span>Kontrola spisového znaku u základní entity
 
 Jednoduchý spisový znak a spisový znak základní entity musí být shodný
 se spisovým znakem a jednoduchým spisovým znakem nejbližší nadřazené
@@ -6582,7 +6649,7 @@ liší.</td>
 </table>
 
 1.  <span id="__RefNumPara__14706_2589438302"
-    class="anchor"></span>28.7 Kontrola existence křížového odkazu
+    class="anchor"></span>Kontrola existence křížového odkazu
 
 Dle NSESSS, ustanovení 9.2.2. , obsahuje balíček SIP mimo jiné všechny
 pevnými křížovými odkazy propojené spisy. Je proto třeba ověřit, zda
@@ -6648,7 +6715,7 @@ spisů.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc26425_2995305414"
-    class="anchor"></span>28.8 Kontrola spisového znaku entit spojených
+    class="anchor"></span>Kontrola spisového znaku entit spojených
     křížovým odkazem
 
 ESSL nejpozději při uzavření spisu obsahujícího pevný křížový odkaz
@@ -6693,7 +6760,7 @@ znak</td>
 </table>
 
 1.  <span id="__RefHeading___Toc31671_2037256604"
-    class="anchor"></span>29 Kontrola komponent
+    class="anchor"></span>Kontrola komponent
 
 Při validaci probíhá kontrola přiložených komponent z hlediska popisných
 metadat a identifikovaných datových formátů.
@@ -6706,7 +6773,7 @@ typ dokumentu existuje, nebo ve formátu nativním ev. ve formátu
 doporučeném Formátovými pravidly NA.
 
 1.  <span id="__RefHeading___Toc31673_2037256604"
-    class="anchor"></span>29.1 Pořadí komponent
+    class="anchor"></span>Pořadí komponent
 
 Pořadí komponent v rámci jednoho dokumentu tvoří vzestupnou a souvislou
 řadu počínaje 1. Nuly na začátku se tolerují.
@@ -6751,7 +6818,7 @@ archiválií i pro předání do archivu.
 </table>
 
 1.  <span id="__RefHeading___Toc31675_2037256604"
-    class="anchor"></span>29.2 Pořadí a verze komponenty
+    class="anchor"></span>Pořadí a verze komponenty
 
 Všechny verze jedné komponenty musí mít stejné číslo pořadí.
 
@@ -6799,7 +6866,7 @@ hodnotou atributu "poradi", které se neliší hodnotou atributu
 </table>
 
 1.  <span id="__RefHeading___Toc31677_2037256604"
-    class="anchor"></span>29.3 Pořadí a druh komponenty
+    class="anchor"></span>Pořadí a druh komponenty
 
 Všechny komponenty se stejným číslem pořadí jsou označeny shodným textem
 druhu komponenty. Druh komponenty musí být vyplněn.
@@ -6855,7 +6922,7 @@ hodnotou atributu „poradi“ a různými hodnotami atributu
 </table>
 
 1.  <span id="__RefHeading___Toc31679_2037256604"
-    class="anchor"></span>29.4 Forma uchování a identifikace Výstupních
+    class="anchor"></span>Forma uchování a identifikace Výstupních
     datových formátů
 
 Nejedná-li se o formu uchování „*kontejner*“ nebo „*digitalizát*“
@@ -6922,7 +6989,7 @@ hodnota Individuální posouzení archivářem. Archiv musí posoudit hodnost
 uložení komponenty v předloženém formátu ad hoc.
 
 1.  <span id="__RefHeading___Toc25240_527687288"
-    class="anchor"></span>29.4.1 Kontejnerové formáty v
+    class="anchor"></span>Kontejnerové formáty v
     SIPUK<u>o</u>ntejnerovými formáty jsou např. ASiC, FO/ZFO, EML,
     ISDOCX, ZIP, PDF/A a lze je přidávat do SIP jako samostatnou
     komponentu s vyznačením formy uchování <u>„*kontejner*“</u>
@@ -6965,7 +7032,7 @@ formát (srv. Formátová pravidla NA)</td>
 <td>32</td>
 </tr>
 <tr class="odd">
-<td>Komponenta má formu uchování „<em>kontejner</em>“ a v dokumentu je
+<td>‍Komponenta má formu uchování „<em>kontejner</em>“ a v dokumentu je
 alespoň jedna další komponenta s jiným pořadím, formou uchování
 „<em>Originál</em>“ nebo „<em>Originál ve výstupním datovém
 formátu</em>“</td>
@@ -6975,7 +7042,7 @@ formátu</em>“</td>
 <td>Přeskočit u „kontejneru kontroly Chyba: zdroj odkazu nenalezen</td>
 </tr>
 <tr class="even">
-<td>Komponenta má formu uchování „<em>kontejner</em>“ a v dokumentu není
+<td>‍‍Komponenta má formu uchování „<em>kontejner</em>“ a v dokumentu není
 alespoň jedna další komponenta s jiným pořadím, formou uchování
 „<em>Originál</em>“ nebo „<em>Originál ve výstupním datovém
 formátu</em>“</td>
@@ -6988,7 +7055,7 @@ formátu</em>“</td>
 </table>
 
 1.  <span id="__RefHeading___Toc25242_527687288"
-    class="anchor"></span>29.4.2 Kontrola formy uchování
+    class="anchor"></span>Kontrola formy uchování
 
 <table style="width:100%;">
 <colgroup>
@@ -7067,7 +7134,7 @@ výstupním datovém formátu" v dokumentu není.</p>
 <td>32</td>
 </tr>
 <tr class="even">
-<td>Hodnota atributu &lt;forma_uchovani&gt; je „<em>digitalizát“,</em>
+<td>‍Hodnota atributu &lt;forma_uchovani&gt; je „<em>digitalizát“,</em>
 příslušný soubor neodpovídá Formátovým pravidlům a k dané komponentě
 existuje vyšší verze s &lt;formou_uchování&gt; <em>digitalizát</em> nebo
 <em>Originál ve výstupním datovém formátu</em>, která odpovídá
@@ -7078,7 +7145,7 @@ Formátovým pravidlům</td>
 <td>31</td>
 </tr>
 <tr class="odd">
-<td>Hodnota atributu &lt;forma_uchovani&gt; je „<em>digitalizát“,</em>
+<td>‍Hodnota atributu &lt;forma_uchovani&gt; je „<em>digitalizát“,</em>
 příslušný soubor neodpovídá Formátovým pravidlům a k dané komponentě
 existuje vyšší verze s &lt;formou_uchování&gt; d<em>igitalizát</em> nebo
 <em>Originál ve výstupním datovém formátu</em>, která odpovídá
@@ -7122,13 +7189,13 @@ individuální posouzení archivářem.</td>
 </table>
 
 1.  <span id="__RefHeading___Toc31655_2721303823"
-    class="anchor"></span>30 Validace pro potřeby skartačního řízení
+    class="anchor"></span>Validace pro potřeby skartačního řízení
 
 Samostatná validace pro potřeby skartačního řízení vypuštěna. Odchylky
 od celé validace byly zapracovány do existujících testů.
 
-1.  <span id="__RefNumPara__63037_3243952077" class="anchor"></span>31 SIP
+1.  <span id="__RefNumPara__63037_3243952077" class="anchor"></span>SIP
     je validní
 
 2.  <span id="__RefNumPara__19244_1687973178"
-    class="anchor"></span>32 Konec
+    class="anchor"></span>Konec
