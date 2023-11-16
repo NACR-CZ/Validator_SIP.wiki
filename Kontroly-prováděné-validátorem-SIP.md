@@ -4,195 +4,195 @@ Pravidla pro validaci SIP, verze 04.02.07
 
 [Přehled změn 7](#přehled-změn)
 
-1 [1Kontrola, zda je posuzovaný SIP adresář nebo ZIP
+1 [Kontrola, zda je posuzovaný SIP adresář nebo ZIP
 8](#__RefNumPara__51629_439631637)
 
-2 [2 Kontrola, zda lze ZIP rozbalit
+2 [Kontrola, zda lze ZIP rozbalit
 8](#__RefHeading___Toc11906_1604854354)
 
-3 [3 Kontrola, zda ZIP obsahuje právě jeden adresář
+3 [Kontrola, zda ZIP obsahuje právě jeden adresář
 8](#__RefHeading___Toc6501_2978758429)
 
-4 [4 Kontrola, zda SIP obsahuje soubor mets.xml
+4 [Kontrola, zda SIP obsahuje soubor mets.xml
 9](#__RefHeading___Toc14361_189178154)
 
-5 [5 Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než
+5 [Kontrola, zda SIP obsahuje mimo podadresář komponenty jiný soubor než
 mets.xml 9](#__RefHeading___Toc14364_189178154)
 
-6 [6 Kontrola zda SIP obsahuje pouze jeden podadresář a zda se jmenuje
+6 [Kontrola zda SIP obsahuje pouze jeden podadresář a zda se jmenuje
 komponenty 9](#__RefHeading___Toc13524_336557719)
 
-7 [7 Kontrola, zda není použit BOM (Byte Order Mark)
+7 [Kontrola, zda není použit BOM (Byte Order Mark)
 9](#__RefNumPara__51627_439631637_kopie_1)
 
-8 [8 Zjištění verze NSeSSS dle XML
+8 [Zjištění verze NSeSSS dle XML
 10](#__RefHeading___Toc14311_2978758429)
 
-9 [9 Kontrola délky názvu SIP
+9 [Kontrola délky názvu SIP
 11](#__RefHeading___Toc47755_1706364036_kopie)
 
-10 [10 Načtení XML 11](#__RefNumPara__8641_2978758429)
+10 [Načtení XML 11](#__RefNumPara__8641_2978758429)
 
-11 [11 Kontrola, zda je deklarováno kódování (znaková sada) xml dokumentu v
+11 [Kontrola, zda je deklarováno kódování (znaková sada) xml dokumentu v
 UTF-8 12](#__RefNumPara__8711_2978758429)
 
-12 [12 Kontrola, zda XML obsahuje právě jeden kořenový element
+12 [Kontrola, zda XML obsahuje právě jeden kořenový element
 &lt;mets:mets&gt; 12](#__RefHeading___Toc14319_2978758429)
 
-13 [13 Element &lt;mets:mets&gt; kontroly přítomnosti atributů a jejich
+13 [Element &lt;mets:mets&gt; kontroly přítomnosti atributů a jejich
 hodnot 12](#__RefHeading___Toc14321_2978758429)
 
-13.1 [13.1 Kontrola atributu xsi:schemaLocation
+13.1 [Kontrola atributu xsi:schemaLocation
 12](#__RefHeading___Toc14323_2978758429)
 
-13.2 [13.2 Kontrola atributu xmlns:nsesss
+13.2 [Kontrola atributu xmlns:nsesss
 13](#__RefHeading___Toc14325_2978758429)
 
-13.3 [13.3 Kontrola atributu xmlns:mets
+13.3 [Kontrola atributu xmlns:mets
 13](#__RefHeading___Toc14327_2978758429)
 
-13.4 [13.4 Kontrola atributu xmlns:tp
+13.4 [Kontrola atributu xmlns:tp
 14](#__RefHeading___Toc18691_2978758429)
 
-13.5 [13.5 Kontrola atributu xmlns:xlink
+13.5 [Kontrola atributu xmlns:xlink
 14](#__RefHeading___Toc18693_2978758429)
 
-13.6 [13.6 Kontrola atributu LABEL 14](#__RefHeading___Toc18695_2978758429)
+13.6 [Kontrola atributu LABEL 14](#__RefHeading___Toc18695_2978758429)
 
-13.7 [13.7 Kontrola atributu OBJID 15](#__RefHeading___Toc18697_2978758429)
+13.7 [Kontrola atributu OBJID 15](#__RefHeading___Toc18697_2978758429)
 
-14 [14 Kontrola zda potomci elementu&lt;mets:mets&gt;, kromě elementu
+14 [Kontrola zda potomci elementu&lt;mets:mets&gt;, kromě elementu
 &lt;nssess:jineudaje&gt; neobsahují atribut xmlns
 15](#__RefHeading___Toc14331_2978758429)
 
-15 [15 Kontrola validity xml dokumentu proti schématům mets.xsd a
+15 [Kontrola validity xml dokumentu proti schématům mets.xsd a
 nsesss.xsd 16](#__RefNumPara__20222_1795861371)
 
-16 [16 Kontroly podle pravidel uvedených v příloze č. 2, jež upravují
+16 [Kontroly podle pravidel uvedených v příloze č. 2, jež upravují
 pravidla uvedená ve schématu mets.xsd a další kontroly z toho
 vyplývající 16](#__RefHeading___Toc14335_2978758429)
 
-16.1 [16.1 Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element
+16.1 [Kontrola zda element &lt;mets:mets&gt; obsahuje dceřiný element
 &lt;mets:metsHdr&gt; 17](#__RefNumPara__9296_2978758429)
 
-16.2 [16.2 Kontrola atributů v &lt;mets:metsHdr&gt;
+16.2 [Kontrola atributů v &lt;mets:metsHdr&gt;
 17](#__RefHeading___Toc18699_2978758429)
 
-16.2.1 [16.2.1 Kontrola atributu LASTMODDATE, zda je v elementu
+16.2.1 [Kontrola atributu LASTMODDATE, zda je v elementu
 &lt;mets:metsHdr&gt; uveden. 17](#__RefNumPara__25021_2009956519)
 
-16.2.2 [16.2.2 Kontrola atributu CREATEDATE, zda je v elementu
+16.2.2 [Kontrola atributu CREATEDATE, zda je v elementu
 &lt;mets:metsHdr&gt; uveden. 17](#__RefNumPara__25019_2009956519)
 
-16.3 [16.3 Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo
+16.3 [Kontrola atributu TYPE, že jeho hodnota je „ORGANIZATION“ nebo
 „INDIVIDUAL“ 18](#__RefHeading___Toc68423_439631637)
 
-16.4 [16.4 Kontrola atributu ROLE, že jeho hodnota je „CREATOR“
+16.4 [Kontrola atributu ROLE, že jeho hodnota je „CREATOR“
 18](#__RefHeading___Toc68425_439631637)
 
-16.5 [16.5 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje právě jeden
+16.5 [Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje právě jeden
 dceřiný element &lt;mets:agent&gt; s atributy TYPE=“ORGANIZATION“ a
 ROLE=“CREATOR“ 18](#__RefNumPara__25023_2009956519)
 
-16.6 [16.6 Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje dceřiný
+16.6 [Kontrola, zda element &lt;mets:metsHdr&gt; obsahuje dceřiný
 element &lt;mets:agent&gt; s atributy TYPE=“INDIVIDUAL“ a ROLE=“CREATOR“
 18](#__RefNumPara__34767_584926172)
 
-16.7 [16.7 Kontrola atributu ID, zda je v elementu &lt;mets:agent&gt; uveden
+16.7 [Kontrola atributu ID, zda je v elementu &lt;mets:agent&gt; uveden
 a jeho hodnota není prázdný řetězec 19](#__RefNumPara__25025_2009956519)
 
-16.8 [16.8 Kontrola, zda element &lt;mets:name&gt; obsahuje hodnotu
+16.8 [Kontrola, zda element &lt;mets:name&gt; obsahuje hodnotu
 19](#__RefNumPara__26878_2009956519)
 
-17 [17 Kontroly logických chyb obsahu xml dokumentu
+17 [Kontroly logických chyb obsahu xml dokumentu
 19](#__RefHeading___Toc14339_2978758429)
 
-17.1 [17.1 Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden
+17.1 [Kontrola, zda element &lt;mets:mets&gt; obsahuje právě jeden
 dceřiný element &lt;mets:dmdSec&gt;
 20](#__RefHeading___Toc33975_584926172)
 
-17.2 [17.2 Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden
+17.2 [Kontrola, zda element &lt;mets:dmdSec&gt; obsahuje právě jeden
 dceřiný element &lt;mets:mdWrap&gt; 20](#__RefNumPara__15285_584926172)
 
-17.3 [17.3 Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a
+17.3 [Element &lt;mets:mdWrap&gt; - kontrola přítomnosti atributů a
 jejich hodnot 20](#__RefHeading___Toc33979_584926172)
 
-17.3.1 [17.3.1 Kontrola atributu MDTYPEVERSION, zda je v elementu
+17.3.1 [Kontrola atributu MDTYPEVERSION, zda je v elementu
 &lt;mets:mdWrap&gt; uveden a jeho hodnota je "4.0"
 20](#__RefHeading___Toc33981_584926172)
 
-17.3.2 [17.3.2 Kontrola atributu OTHERMDTYPE, zda je v elementu
+17.3.2 [Kontrola atributu OTHERMDTYPE, zda je v elementu
 &lt;mets:mdWrap&gt; uveden a jeho hodnota je "NSESSS"
 21](#__RefHeading___Toc27166_2721303823)
 
-17.3.3 [17.3.3 Kontrola atributu MDTYPE, zda je jeho hodnota "OTHER"
+17.3.3 [Kontrola atributu MDTYPE, zda je jeho hodnota "OTHER"
 21](#__RefHeading___Toc27168_2721303823)
 
-17.3.4 [17.3.4 Kontrola atributu MIMETYPE, zda je v elementu
+17.3.4 [Kontrola atributu MIMETYPE, zda je v elementu
 &lt;mets:mdWrap&gt; uveden a jeho hodnota je "text/xml"
 21](#__RefHeading___Toc28643_2721303823)
 
-17.4 [17.4 Kontrola, zda element &lt;mets:mdWrap&gt; obsahuje právě jeden
+17.4 [Kontrola, zda element &lt;mets:mdWrap&gt; obsahuje právě jeden
 dceřiný element &lt;mets:xmlData&gt;
 22](#__RefHeading___Toc28645_2721303823)
 
-17.5 [17.5 Kontrola, zda element &lt;mets:xmlData&gt; obsahuje pouze elementy
+17.5 [Kontrola, zda element &lt;mets:xmlData&gt; obsahuje pouze elementy
 &lt;nsesss:Dokument&gt; nebo &lt;nsesss:Spis&gt; nebo &lt;nsesss:Dil&gt;
 22](#__RefNumPara__35337_2057745147)
 
-18 [18 Kontrola, zda element &lt;mets:mets&gt; obsahuje alespoň jeden
+18 [Kontrola, zda element &lt;mets:mets&gt; obsahuje alespoň jeden
 dceřiný element &lt;mets:amdSec&gt; 23](#__RefNumPara__17559_2706622409)
 
-18.1 [18.1 Kontrola, zda je atribut ID elementu &lt;mets:amdSec&gt; vyplněn
+18.1 [Kontrola, zda je atribut ID elementu &lt;mets:amdSec&gt; vyplněn
 23](#__RefNumPara__17561_2706622409)
 
-18.2 [18.2 Kontrola, zda element &lt;mets:amdSec&gt; obsahuje právě jeden
+18.2 [Kontrola, zda element &lt;mets:amdSec&gt; obsahuje právě jeden
 dceřiný element &lt;mets:digiprovMD&gt;
 23](#__RefHeading___Toc21297_2706622409)
 
-18.3 [18.3 Kontrola, zda element &lt;mets:digiprovMD&gt; obsahuje právě jeden
+18.3 [Kontrola, zda element &lt;mets:digiprovMD&gt; obsahuje právě jeden
 dceřiný element &lt;mets:mdWrap&gt; 24](#__RefNumPara__13406_1010860644)
 
-18.3.1 [18.3.1 Kontrola atributu MDTYPEVERSION, zda je v elementu
+18.3.1 [Kontrola atributu MDTYPEVERSION, zda je v elementu
 &lt;mets:mdWrap&gt; uveden a jeho hodnota je "4.0"
 24](#__RefNumPara__13408_1010860644)
 
-18.3.2 [18.3.2 Kontrola atributu OTHERMDTYPE, zda je v elementu
+18.3.2 [Kontrola atributu OTHERMDTYPE, zda je v elementu
 &lt;mets:mdWrap&gt; uveden a jeho hodnota je "TP"
 24](#__RefNumPara__13410_1010860644)
 
-18.3.3 [18.3.3 Kontrola atributu MDTYPE, zda je jeho hodnota "OTHER"
+18.3.3 [Kontrola atributu MDTYPE, zda je jeho hodnota "OTHER"
 25](#__RefNumPara__13412_1010860644)
 
-18.3.4 [18.3.4 Kontrola atributu MIMETYPE, zda je v elementu
+18.3.4 [Kontrola atributu MIMETYPE, zda je v elementu
 &lt;mets:mdWrap&gt; uveden a jeho hodnota je "text/xml"
 25](#__RefNumPara__13414_1010860644)
 
-18.4 [18.4 Kontrola, zda je obsažen transakční protokol
+18.4 [Kontrola, zda je obsažen transakční protokol
 26](#__RefNumPara__13416_1010860644)
 
-19 [19 Kontrola, zda se v &lt;mets:mets&gt; vyskytuje element
+19 [Kontrola, zda se v &lt;mets:mets&gt; vyskytuje element
 &lt;mets:fileSec&gt; 26](#__RefHeading___Toc68431_439631637)
 
-19.1 [19.1 Kontrola, zda element &lt;mets:fileGrp&gt; obsahuje alespoň jeden
+19.1 [Kontrola, zda element &lt;mets:fileGrp&gt; obsahuje alespoň jeden
 element &lt;mets:file&gt; 27](#__RefHeading___Toc17060_4091241178)
 
-19.1.1 [19.1.1 Kontrola atributu ID elementu &lt;mets:file&gt;
+19.1.1 [Kontrola atributu ID elementu &lt;mets:file&gt;
 27](#__RefNumPara__16376_1010860644)
 
-19.1.2 [19.1.2 Kontrola atributu DMDID elementu &lt;mets:file&gt;
+19.1.2 [Kontrola atributu DMDID elementu &lt;mets:file&gt;
 28](#__RefHeading___Toc17064_4091241178)
 
-19.1.3 [19.1.3 Kontrola atributu MIMETYPE elementu &lt;mets:file&gt;
+19.1.3 [Kontrola atributu MIMETYPE elementu &lt;mets:file&gt;
 28](#__RefHeading___Toc17066_4091241178)
 
-19.1.4 [19.1.4 Kontrola atributu CHECKSUMTYPE elementu &lt;mets:file&gt;
+19.1.4 [Kontrola atributu CHECKSUMTYPE elementu &lt;mets:file&gt;
 29](#__RefHeading___Toc68433_439631637)
 
-19.1.5 [19.1.5 Kontrola atributu CHECKSUM elementu &lt;mets:file&gt;
+19.1.5 [Kontrola atributu CHECKSUM elementu &lt;mets:file&gt;
 29](#__RefNumPara__30570_2706622409)
 
-19.1.6 [19.1.6 Kontrola atributu SIZE elementu &lt;mets:file&gt;
+19.1.6 [Kontrola atributu SIZE elementu &lt;mets:file&gt;
 30](#__RefHeading___Toc17072_4091241178)
 
 19.1.7 [Kontrola atributu CREATED elementu &lt;mets:file&gt;
