@@ -11,7 +11,7 @@ Připravovaná verze 04_02 - pravidla dle NSESSS 2023 (SIP 4)
 
 Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/NACR-CZ/Validator_SIP/issues). K nahlášení akutních problémů validátoru nebo Národního archivního portálu slouží helpdesk [helpnda(at)nacr.cz](mailto:helpnda@nacr.cz)
 
-Aktuální informace dostupné z [NArP](https://portal.nacr.cz/cro/kategorie/informace-a-oznameni/)
+Aktuální informace k Národnímu archivnímu portálu jsou dostupné z [NArP](https://portal.nacr.cz/cro/kategorie/informace-a-oznameni/)
 
 
 
