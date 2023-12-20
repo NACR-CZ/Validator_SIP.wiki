@@ -9,7 +9,7 @@ Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/
 
 Aktuální informace dostupné z [NArP](https://portal.nacr.cz/cro/kategorie/informace-a-oznameni/)
 
-##[Pravidla validace SIP 4 - verze 04_02_09_publik01](https://github.com/NACR-CZ/Validator_SIP/files/13725889/Validace_SIP_II_v04_02_09_publik01.pdf)
+[Pravidla validace SIP 4 - verze 04_02_09_publik01](https://github.com/NACR-CZ/Validator_SIP/files/13725889/Validace_SIP_II_v04_02_09_publik01.pdf)
 
 
 ### <span id="anchor"></span>Změny ve validátoru NA
