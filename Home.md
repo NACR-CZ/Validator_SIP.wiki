@@ -1,6 +1,7 @@
 # Vítejte na wiki stránce Validátoru SIP Národního archivu!
 
-Aktuální verze 44.6
+Aktuální verze 44.6 - pravidla dle NSESSS 2017
+Připravovaná verze 04_02 - pravidla dle NSESSS 2023
 
 ## Upozornění
 
@@ -21,11 +22,6 @@ Aktuální informace dostupné z [NArP](https://portal.nacr.cz/cro/kategorie/inf
 <td>Výchozí podoba nové verze určené pro validaci SIP podle NSeSSS verze
 4</td>
 </tr>
-<tr class="even">
-<td>‍45_04</td>
-<td></td>
-<td>Zaneseny podněty P. Nimrichtrové</td>
-</tr>
 <tr class="odd">
 <td>‍04_02_02</td>
 <td>15. 9. 2023</td>
@@ -39,6 +35,11 @@ včetně.</p></td>
 <td>22. 9. 2023</td>
 <td>Přijaty starší změny. Doplněny nové úpravy do kapitoly 19.x
 včetně</td>
+</tr>
+<tr class="even">
+<td>‍04_02_03</td>
+<td>15. 12. 2023</td>
+<td>Dokončeny obsahové kontroly</td>
 </tr>
 </tbody>
 </table>
