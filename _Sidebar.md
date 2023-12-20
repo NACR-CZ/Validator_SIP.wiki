@@ -1,12 +1,12 @@
 ## Užitečné odkazy
 
-### [Národní archiv web](https://www.nacr.cz/)
+### [Validátor SIP - produkční](https://validatorsip.nacr.cz/)
 
-### [Digi badatelna NA](https://www.nacr.cz/verejnost/badatelna/digitalni-badatelna)
+### [Validátor SIP - testovací](https://validatorsip.nacr.cz/test)
 
 ### [Národní archivní portál](https://portal.nacr.cz/cro)
 
-### [Archivní portál - školící instance](https://portaltest.nacr.cz/cro)
+### [Národní archivní portál - testovací instance](https://portaltest.nacr.cz/cro)
 
 ### [Národní standard pro elektronické systémy spisové služby](https://www.mvcr.cz/clanek/narodni-standard-pro-elektronicke-systemy-spisove-sluzby.aspx)
 
@@ -14,7 +14,10 @@
 
 ### [Nástroje digi archivu NA](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/nastroje-narodniho-digitalniho-archivu)
 
-### [Předarchivní péče](https://www.nacr.cz/verejnost/2-predarchivni-pece)
-
 ### [INFORMAČNÍ LIST pro otázky elektronické spisové služby a dokumentů v digitální podobě](https://www.nacr.cz/verejnost/2-predarchivni-pece/verejnopravni-puvodci/informacni-list)
 
+### [Předarchivní péče](https://www.nacr.cz/verejnost/2-predarchivni-pece)
+
+### [Národní archiv web](https://www.nacr.cz/)
+
+### [Digitální badatelna Národního archivu](https://www.nacr.cz/verejnost/badatelna/digitalni-badatelna)
