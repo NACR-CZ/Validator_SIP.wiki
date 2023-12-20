@@ -1,6 +1,7 @@
-# Vítejte na wiki stránce Validátoru SIP Národního archivu!
+# Vítejte na wiki stránce Validátoru SIP Národního archivu
 
 Aktuální verze 44.6 - pravidla dle NSESSS 2017
+
 Připravovaná verze 04_02 - pravidla dle NSESSS 2023
 
 ## Upozornění
