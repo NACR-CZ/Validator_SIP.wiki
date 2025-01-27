@@ -2,7 +2,7 @@
 
 ### [Validátor SIP - produkční](https://validatorsip.nacr.cz/)
 
-### [Validátor SIP - testovací](https://validatorsip.nacr.cz/test)
+### [Validátor SIP - testovací](https://validatorsip.nacr.cz/test/)
 
 ### [Národní archivní portál](https://portal.nacr.cz/cro)
 
