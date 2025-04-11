@@ -1,10 +1,10 @@
 # Vítejte na wiki stránce Validátoru SIP Národního archivu
 
-Aktuální verze 44.6 - pravidla dle NSESSS 2017 (SIP 3)
+Aktuální verze 44.6 - pravidla dle NSESSS 2017 (SIP 3, zveřejněno v čá Věstníku MV 57/2017 )
 
-Připravovaná verze 04_02 - pravidla dle NSESSS 2023 (SIP 4)
+Připravovaná verze 04_02 - pravidla dle NSESSS 2024 (SIP 4, zveřejněno v čá Věstníku MV 62/2024)
 
-[Pravidla validace dle NSESSS 2023 (SIP 4) - verze 04_02_09_publik01 (PDF 1,6 MB)](https://github.com/NACR-CZ/Validator_SIP/files/13725889/Validace_SIP_II_v04_02_09_publik01.pdf)
+[Pravidla validace dle NSESSS 2024 (SIP 4) - verze 04_02_09_publik01 (PDF 1,6 MB)](https://github.com/NACR-CZ/Validator_SIP/files/13725889/Validace_SIP_II_v04_02_09_publik01.pdf)
 
 
 ## Upozornění
