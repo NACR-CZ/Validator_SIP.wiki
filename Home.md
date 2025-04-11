@@ -44,5 +44,10 @@ včetně</td>
 <td>15. 12. 2023</td>
 <td>Dokončeny obsahové kontroly</td>
 </tr>
+<tr class="even">
+<td>‍04_02_09</td>
+<td>11. 04. 2025</td>
+<td>Použití v produkci (validátor SIP, Národní archivní portál)</td>
+</tr>
 </tbody>
 </table>
