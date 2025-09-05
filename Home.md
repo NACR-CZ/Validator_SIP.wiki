@@ -55,7 +55,7 @@ včetně</td>
 <td><p>Použití v testovací instanci validátoru - https://validatorsip.nacr.cz/test/)</p>
 <p>Úpravy: </p>
 <p>1. ošetřena interní chyba -1 při chybějícím schemalocation</p>
-<p>1. ošetřeno chybné vyhodnocování neevidovaného dokumentu</p>
+<p>2. ošetřeno chybné vyhodnocování neevidovaného dokumentu</p>
 
 Provedené úpravy nemají dopad na pravidla validace.
 </td>
