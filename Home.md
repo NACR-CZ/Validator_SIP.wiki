@@ -49,5 +49,16 @@ včetně</td>
 <td>11. 04. 2025</td>
 <td>Použití v produkci (validátor SIP, Národní archivní portál)</td>
 </tr>
+<tr class="even">
+<td>‍04.2.250711 test</td>
+<td>22. 08. 2025</td>
+<td>Použití  testovací instanci validátoru - https://validatorsip.nacr.cz/test/);
+Úpravy: 
+1. ošetřena interní chyba -1 při chybějícím schemalocation
+1. ošetřeno chybné vyhodnocování neevidovaného dokumentu 
+
+Provedené úpravy nemají dopad na pravidla validace.
+</td>
+</tr>
 </tbody>
 </table>
