@@ -52,10 +52,10 @@ včetně</td>
 <tr class="even">
 <td>‍04.2.250711 test</td>
 <td>22. 08. 2025</td>
-<td>Použití  testovací instanci validátoru - https://validatorsip.nacr.cz/test/);
-Úpravy: 
-1. ošetřena interní chyba -1 při chybějícím schemalocation
-1. ošetřeno chybné vyhodnocování neevidovaného dokumentu 
+<td><p>Použití  testovací instanci validátoru - https://validatorsip.nacr.cz/test/)</p>
+<p>Úpravy: </p>
+<p>1. ošetřena interní chyba -1 při chybějícím schemalocation</p>
+<p>1. ošetřeno chybné vyhodnocování neevidovaného dokumentu</p>
 
 Provedené úpravy nemají dopad na pravidla validace.
 </td>
