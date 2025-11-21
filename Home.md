@@ -68,7 +68,7 @@ Provedené úpravy nemají dopad na pravidla validace.
 <p>Úpravy: </p>
 <p>1. ošetřena interní chyba -1 při chybějícím schemalocation</p>
 <p>2. ošetřeno chybné vyhodnocování neevidovaného dokumentu</p>
-<p>odstraněno během provozu na testovací instanci - chybné hlášení nevyplnění ukládací jednotky (kód 471130)</p>
+<p>3. odstraněno během provozu na testovací instanci - chybné hlášení nevyplnění ukládací jednotky (kód 471130)</p>
 
 Provedené úpravy nemají dopad na pravidla validace.
 </td>
