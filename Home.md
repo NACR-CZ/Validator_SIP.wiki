@@ -60,8 +60,7 @@ včetně</td>
 Provedené úpravy nemají dopad na pravidla validace.
 </td>
 </tr>
-</tbody>
-</table>
+
 <tr class="even">
 <td>‍04.2.251113</td>
 <td>20. 11. 2025</td>
