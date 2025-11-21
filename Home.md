@@ -62,3 +62,17 @@ Provedené úpravy nemají dopad na pravidla validace.
 </tr>
 </tbody>
 </table>
+<tr class="even">
+<td>‍04.2.251113</td>
+<td>20. 11. 2025</td>
+<td>
+<p>Úpravy: </p>
+<p>1. ošetřena interní chyba -1 při chybějícím schemalocation</p>
+<p>2. ošetřeno chybné vyhodnocování neevidovaného dokumentu</p>
+<p>odstraněno během provozu na testovací instanci - chybné hlášení nevyplnění ukládací jednotky (kód 471130)</p>
+
+Provedené úpravy nemají dopad na pravidla validace.
+</td>
+</tr>
+</tbody>
+</table>
