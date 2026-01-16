@@ -3,7 +3,7 @@
 ### [Validátor SIP - produkční](https://validatorsip.nacr.cz/)
 
 ### [Validátor SIP - testovací](https://validatorsip.nacr.cz/test/)
-
+### [Dřívější Pravidla validace SIP podle NSESSS](https://validatorsip.nacr.cz/)
 ### [Národní archivní portál](https://portal.nacr.cz/cro)
 
 ### [Národní archivní portál - testovací instance](https://portaltest.nacr.cz/cro)
