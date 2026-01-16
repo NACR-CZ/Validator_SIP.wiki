@@ -7,6 +7,8 @@ Aktuální verze 04_02_09 - pravidla dle NSESSS 2024 (SIP 4, zveřejněno v čá
 [Pravidla validace dle NSESSS 2024 (SIP 4) - verze 04_02_09_publik01 (PDF 1,6 MB)](https://github.com/NACR-CZ/Validator_SIP/files/13725889/Validace_SIP_II_v04_02_09_publik01.pdf)
 
 
+
+
 ## Upozornění
 
 Pro připomínkování validátoru jsou k dispozici [Issues](https://github.com/NACR-CZ/Validator_SIP/issues). K nahlášení akutních problémů validátoru nebo Národního archivního portálu slouží helpdesk [helpnda(at)nacr.cz](mailto:helpnda@nacr.cz)
