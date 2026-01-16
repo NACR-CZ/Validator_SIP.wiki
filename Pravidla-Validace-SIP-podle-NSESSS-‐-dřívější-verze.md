@@ -1,0 +1,1 @@
+Dřívější verze Pravidel validace[text](url)
