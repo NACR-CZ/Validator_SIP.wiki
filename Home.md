@@ -7,7 +7,7 @@ Aktuální verze 04_02_09 - pravidla dle NSESSS 2024 (SIP 4, zveřejněno v čá
 [Pravidla validace dle NSESSS 2024 (SIP 4) - verze 04_02_09_publik01 (PDF 1,6 MB)](https://github.com/NACR-CZ/Validator_SIP/files/13725889/Validace_SIP_II_v04_02_09_publik01.pdf)
 
 
-Znění návrhu [pravidel](https://github.com/NACR-CZ/Validator_SIP/blob/main/Validace_SIPv04_3_26_0108.pdf) pro verzi 04_3_26_0108.pdf; od 16.1.2026 ve [validator/test](https://validatorsip.nacr.cz/test/)](https://github.com/NACR-CZ/Validator_SIP/blob/main/Validace_SIPv04_3_26_0108.pdf)
+Znění návrhu [pravidel pro verzi 04_3_26_0108](https://github.com/NACR-CZ/Validator_SIP/blob/main/Validace_SIPv04_3_26_0108.pdf); od 16.1.2026 v instanci validátoru [validator/test](https://validatorsip.nacr.cz/test/)]
 
 
 
