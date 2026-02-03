@@ -75,5 +75,20 @@ Provedené úpravy nemají dopad na pravidla validace.
 Provedené úpravy nemají dopad na pravidla validace.
 </td>
 </tr>
+
+<tr class="even">
+<td>‍04.3.26.0108</td>
+<td>2. 2. 2026</td>
+<td>
+<p>Změna v pravidlech</p>
+<p>V kontrolách 21 a 28.3. V souladu s NSESSS se u dílu typového spisu navíc počítá s možností zanoření součásti do součásti </p>
+<p>Úpravy:</p>
+<p>1. ošetřeno chybné vyhodnocování výstupních datových formátů při práci s kontejnerovými formáty</p>
+<p>2. ošetřeno chybné vyhodnocování výstupních datových formátů u komponent bez přípony</p>
+<p>3. ošetřeno chybné vyhodnocování uvedeného MIMETYPE (příp. neuvádění MIMETYPE v případech, kdy neexistuje).</p>
+</td>
+</tr>
+
+
 </tbody>
 </table>
