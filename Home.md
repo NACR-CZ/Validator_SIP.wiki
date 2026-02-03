@@ -4,9 +4,6 @@ Verze 44.6 - pravidla dle NSESSS 2017 (SIP 3, zveřejněno v čá Věstníku MV 
 
 Aktuální verze 04_02_09 - pravidla dle NSESSS 2024 (SIP 4, zveřejněno v čá Věstníku MV [85/2024](https://mv.gov.cz/clanek/vestnik-ministerstva-vnitra-vestnik-ministerstva-vnitra.aspx)
 
-[Pravidla validace dle NSESSS 2024 (SIP 4) - verze 04_02_09_publik01 (PDF 1,6 MB)](https://github.com/NACR-CZ/Validator_SIP/files/13725889/Validace_SIP_II_v04_02_09_publik01.pdf)
-
-
 [Pravidla validace dle NSESSS 2024 (SIP 4) - verze 4.3.26.0108](https://github.com/NACR-CZ/Validator_SIP/blob/main/Validace_SIPv04_3_26_0108.pdf)
 
 
